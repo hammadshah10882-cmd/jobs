@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:58:41.901931+00:00",
+ "updated": "2026-11-29T04:55:53.192488+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -799,42 +799,6 @@
    "first_seen": "2026-11-26T23:26:10.821560+00:00"
   },
   {
-   "id": "8af1ee059b5e",
-   "title": "Kfz-Mechatroniker:in / Kfz-Mechaniker:in (m/w/d) – Campervan-Flotte Stuttgart/Karlsruhe/Heidelberg",
-   "company": "Roadsurfer",
-   "location": "Stuttgart",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-stuttgart-karlsruhe-heidelberg-korntal-munchingen-277566",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-28T00:40:14+00:00",
-   "first_seen": "2026-11-28T02:25:50.681456+00:00"
-  },
-  {
-   "id": "dc3c4a3a211c",
-   "title": "Kfz-Mechatroniker:in / Kfz-Mechaniker:in (m/w/d) – Campervan-Flotte Nürnberg/Regensburg",
-   "company": "Roadsurfer",
-   "location": "Nürnberg",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-nurnberg-regensburg-furth-26622",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-28T00:40:14+00:00",
-   "first_seen": "2026-11-28T02:25:50.681456+00:00"
-  },
-  {
    "id": "41ed2eaa7975",
    "title": "Senior Legal Counsel: Infrastructure and Construction",
    "company": "Firmus",
@@ -853,24 +817,6 @@
    "first_seen": "2026-11-28T02:25:50.681456+00:00"
   },
   {
-   "id": "6172a28fb10f",
-   "title": "[VO2 Force] - Chef de projet Senior (Luxe/ Retail)",
-   "company": "VO2 Group",
-   "location": "Paris, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-chef-de-projet-senior-luxe-retail-paris-france-67284",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-28T03:07:36+00:00",
-   "first_seen": "2026-11-28T13:48:40.336707+00:00"
-  },
-  {
    "id": "a9b374d9ff35",
    "title": "(Senior) Logistics Lead - 3PL Management",
    "company": "Axelera AI",
@@ -886,6 +832,60 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-11-28T06:40:15+00:00",
+   "first_seen": "2026-11-28T13:48:40.336707+00:00"
+  },
+  {
+   "id": "8af1ee059b5e",
+   "title": "Kfz-Mechatroniker:in / Kfz-Mechaniker:in (m/w/d) – Campervan-Flotte Stuttgart/Karlsruhe/Heidelberg",
+   "company": "Roadsurfer",
+   "location": "Stuttgart",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-stuttgart-karlsruhe-heidelberg-korntal-munchingen-277566",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-11-28T00:40:14+00:00",
+   "first_seen": "2026-11-28T02:25:50.681456+00:00"
+  },
+  {
+   "id": "dc3c4a3a211c",
+   "title": "Kfz-Mechatroniker:in / Kfz-Mechaniker:in (m/w/d) – Campervan-Flotte Nürnberg/Regensburg",
+   "company": "Roadsurfer",
+   "location": "Nürnberg",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-nurnberg-regensburg-furth-26622",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-11-28T00:40:14+00:00",
+   "first_seen": "2026-11-28T02:25:50.681456+00:00"
+  },
+  {
+   "id": "6172a28fb10f",
+   "title": "[VO2 Force] - Chef de projet Senior (Luxe/ Retail)",
+   "company": "VO2 Group",
+   "location": "Paris, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-chef-de-projet-senior-luxe-retail-paris-france-67284",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-11-28T03:07:36+00:00",
    "first_seen": "2026-11-28T13:48:40.336707+00:00"
   },
   {
@@ -1283,24 +1283,6 @@
    ],
    "posted": "2026-11-22T03:07:41+00:00",
    "first_seen": "2026-11-22T12:58:25.911203+00:00"
-  },
-  {
-   "id": "697d4a2833a9",
-   "title": "Senior AI Platform Engineer - Data Factory (f/m/d)",
-   "company": "Decathlontechnology",
-   "location": "Paris, Paris; Villeneuve-d'Ascq, Nord",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-ai-platform-engineer-data-factory-paris-paris-villeneuve-dascq-nord-441555",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-21T18:55:33+00:00",
-   "first_seen": "2026-11-22T00:00:19.262199+00:00"
   }
  ],
  "expired": {
@@ -1499,6 +1481,7 @@
   "0149915097cc": "2026-11-28T21:58:41.901931+00:00",
   "0910a9a55a92": "2026-11-28T21:58:41.901931+00:00",
   "a572bca5869d": "2026-11-28T21:58:41.901931+00:00",
-  "5442bc87ec5d": "2026-11-28T21:58:41.901931+00:00"
+  "5442bc87ec5d": "2026-11-28T21:58:41.901931+00:00",
+  "697d4a2833a9": "2026-11-29T04:55:53.192488+00:00"
  }
 }
