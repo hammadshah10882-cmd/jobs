@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:55:53.192488+00:00",
+ "updated": "2026-11-29T13:56:13.801257+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -275,78 +275,6 @@
    ],
    "posted": "2026-11-24T09:55:17+00:00",
    "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "5cbd16b37f00",
-   "title": "Retention & CLV Operator (all genders)",
-   "company": "Glow25",
-   "location": "Remote - Europe Only",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/glow25/remote-retention-clv-operator-all-genders-388619",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-22T03:43:11+00:00",
-   "first_seen": "2026-11-22T12:58:25.911203+00:00"
-  },
-  {
-   "id": "0c2068abeacf",
-   "title": "Growth Acquisition Operator (all genders)",
-   "company": "Glow25",
-   "location": "Remote - Europe Only",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/glow25/remote-growth-acquisition-operator-all-genders-455935",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-22T03:43:11+00:00",
-   "first_seen": "2026-11-22T12:58:25.911203+00:00"
-  },
-  {
-   "id": "6dc77fcaaa26",
-   "title": "Senior Mechanical Engineer (f/m/d)",
-   "company": "isaraerospace",
-   "location": "Parsdorf, Bavaria",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-mechanical-engineer-parsdorf-bavaria-69004",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-22T00:55:23+00:00",
-   "first_seen": "2026-11-22T12:58:25.911203+00:00"
-  },
-  {
-   "id": "d1dfd596b4a0",
-   "title": "Senior Warehouse Design Manager (all genders)",
-   "company": "hellofresh",
-   "location": "Magdeburg, Saxony-Anhalt",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-warehouse-design-manager-all-genders-magdeburg-saxony-anhalt-399090",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-22T00:55:23+00:00",
-   "first_seen": "2026-11-22T12:58:25.911203+00:00"
   },
   {
    "id": "d990fbace07f",
@@ -817,6 +745,24 @@
    "first_seen": "2026-11-28T02:25:50.681456+00:00"
   },
   {
+   "id": "48de8c32569f",
+   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+   "company": "databricks",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-london-156311",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-29T12:55:22+00:00",
+   "first_seen": "2026-11-29T13:56:13.801257+00:00"
+  },
+  {
    "id": "a9b374d9ff35",
    "title": "(Senior) Logistics Lead - 3PL Management",
    "company": "Axelera AI",
@@ -826,10 +772,10 @@
    "field": "Warehouse & Logistics",
    "url": "https://www.arbeitnow.nl/jobs/companies/axelera-ai/senior-logistics-lead-3pl-management-eindhoven-169286",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-11-28T06:40:15+00:00",
    "first_seen": "2026-11-28T13:48:40.336707+00:00"
@@ -1265,24 +1211,6 @@
    ],
    "posted": "2026-11-23T10:01:07+00:00",
    "first_seen": "2026-11-23T21:50:59.931382+00:00"
-  },
-  {
-   "id": "df197d6d1878",
-   "title": "Intern AI Researcher: Anomaly Detection for Predictive Maintenance in Distributed Storage",
-   "company": "Scality",
-   "location": "Paris, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/scality/intern-ai-researcher-anomaly-detection-for-predictive-maintenance-in-distributed-storage-paris-france-483265",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-22T03:07:41+00:00",
-   "first_seen": "2026-11-22T12:58:25.911203+00:00"
   }
  ],
  "expired": {
@@ -1482,6 +1410,11 @@
   "0910a9a55a92": "2026-11-28T21:58:41.901931+00:00",
   "a572bca5869d": "2026-11-28T21:58:41.901931+00:00",
   "5442bc87ec5d": "2026-11-28T21:58:41.901931+00:00",
-  "697d4a2833a9": "2026-11-29T04:55:53.192488+00:00"
+  "697d4a2833a9": "2026-11-29T04:55:53.192488+00:00",
+  "5cbd16b37f00": "2026-11-29T13:56:13.801257+00:00",
+  "0c2068abeacf": "2026-11-29T13:56:13.801257+00:00",
+  "6dc77fcaaa26": "2026-11-29T13:56:13.801257+00:00",
+  "d1dfd596b4a0": "2026-11-29T13:56:13.801257+00:00",
+  "df197d6d1878": "2026-11-29T13:56:13.801257+00:00"
  }
 }
