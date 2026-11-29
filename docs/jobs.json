@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:56:13.801257+00:00",
+ "updated": "2026-11-29T21:58:45.295311+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -123,6 +123,25 @@
    ],
    "posted": "2026-11-24T03:33:00+00:00",
    "first_seen": "2026-11-24T07:51:34.796057+00:00"
+  },
+  {
+   "id": "7da5811a9d67",
+   "title": "Project Security Officer",
+   "company": "The Exploration Company",
+   "location": "Bordeaux, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/project-security-officer-bordeaux-199297",
+   "source": "Arbeitnow",
+   "score": 80,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-29T18:40:15+00:00",
+   "first_seen": "2026-11-29T21:58:45.295311+00:00"
   },
   {
    "id": "91766a53b7a2",
@@ -275,42 +294,6 @@
    ],
    "posted": "2026-11-24T09:55:17+00:00",
    "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "d990fbace07f",
-   "title": "Bauleiter / Projektleiter Innenausbau - Hotelbau/Hospitality (m/w/d)",
-   "company": "Marwio GmbH",
-   "location": "Hamm",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.com/jobs/companies/marwio-gmbh/bauleiter-projektleiter-innenausbau-hotelbau-hospitality-hamm-256579",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-22T15:01:01+00:00",
-   "first_seen": "2026-11-22T20:53:35.299512+00:00"
-  },
-  {
-   "id": "28792d5a0cf5",
-   "title": "Servicetechniker (m/w/d) Elektroniker / Elektriker / Elektrofachkraft München",
-   "company": "ACU Prüfservice Knut Simon",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/acu-prufservice-knut-simon/servicetechniker-elektroniker-elektriker-elektrofachkraft-munchen-munich-293622",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-22T15:00:46+00:00",
-   "first_seen": "2026-11-22T20:53:35.299512+00:00"
   },
   {
    "id": "c1d488743c5f",
@@ -761,6 +744,60 @@
    ],
    "posted": "2026-11-29T12:55:22+00:00",
    "first_seen": "2026-11-29T13:56:13.801257+00:00"
+  },
+  {
+   "id": "afb6b115911b",
+   "title": "Bereichsleitung Bau - Head of Construction (m/w/d)",
+   "company": "CON Management Consultants",
+   "location": "Mannheim",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Construction",
+   "url": "https://www.arbeitnow.com/jobs/companies/con-management-consultants/bereichsleitung-bau-head-of-construction-mannheim-33079",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-29T20:30:44+00:00",
+   "first_seen": "2026-11-29T21:58:45.295311+00:00"
+  },
+  {
+   "id": "bacd559dc86b",
+   "title": "Nail Technician | Nail Stylist | Nagel Styliste",
+   "company": "Ezoncs Beauty Salon Amsterdam",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/ezoncs-beauty-salon-amsterdam/nail-technician-nail-stylist-nagel-styliste-amsterdam-291848",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-29T17:30:44+00:00",
+   "first_seen": "2026-11-29T21:58:45.295311+00:00"
+  },
+  {
+   "id": "e47d8c538cb2",
+   "title": "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d)",
+   "company": "Ewor",
+   "location": "Rotterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-rotterdam-484611",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-29T15:55:34+00:00",
+   "first_seen": "2026-11-29T21:58:45.295311+00:00"
   },
   {
    "id": "a9b374d9ff35",
@@ -1415,6 +1452,8 @@
   "0c2068abeacf": "2026-11-29T13:56:13.801257+00:00",
   "6dc77fcaaa26": "2026-11-29T13:56:13.801257+00:00",
   "d1dfd596b4a0": "2026-11-29T13:56:13.801257+00:00",
-  "df197d6d1878": "2026-11-29T13:56:13.801257+00:00"
+  "df197d6d1878": "2026-11-29T13:56:13.801257+00:00",
+  "d990fbace07f": "2026-11-29T21:58:45.295311+00:00",
+  "28792d5a0cf5": "2026-11-29T21:58:45.295311+00:00"
  }
 }
