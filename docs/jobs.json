@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:34:16.249785+00:00",
+ "updated": "2026-11-30T23:02:01.999563+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -134,11 +134,11 @@
    "field": "Security",
    "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/project-security-officer-bordeaux-199297",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-11-29T18:40:15+00:00",
    "first_seen": "2026-11-29T21:58:45.295311+00:00"
@@ -294,24 +294,6 @@
    ],
    "posted": "2026-11-24T09:55:17+00:00",
    "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "c1d488743c5f",
-   "title": "Vehicle Integration Technician",
-   "company": "Hive Autonomy",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hive-autonomy/vehicle-integration-technician-london-158781",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-23T15:40:28+00:00",
-   "first_seen": "2026-11-23T21:50:59.931382+00:00"
   },
   {
    "id": "0403f17c8417",
@@ -764,6 +746,114 @@
    "first_seen": "2026-11-29T21:58:45.295311+00:00"
   },
   {
+   "id": "a8438f9b5bda",
+   "title": "Stage - Assistant(e) Chef de Produit (F/H/X)",
+   "company": "Jimmy Fairly SAS",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jimmy-fairly-sas/stage-assistante-chef-de-produit-paris-45793",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-30T09:00:51+00:00",
+   "first_seen": "2026-11-30T23:02:01.999563+00:00"
+  },
+  {
+   "id": "bec7fc4da25b",
+   "title": "THE DUCHESS - Senior Chef de Partie",
+   "company": "THE ENTOURAGE GROUP",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.nl/jobs/companies/the-entourage-group/the-duchess-senior-chef-de-partie-amsterdam-61730",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-30T15:31:27+00:00",
+   "first_seen": "2026-11-30T23:02:01.999563+00:00"
+  },
+  {
+   "id": "0bf211d795bf",
+   "title": "MR PORTER AMSTERDAM - Senior Chef de Partie",
+   "company": "THE ENTOURAGE GROUP",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.nl/jobs/companies/the-entourage-group/mr-porter-amsterdam-senior-chef-de-partie-207824",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-30T15:31:27+00:00",
+   "first_seen": "2026-11-30T23:02:01.999563+00:00"
+  },
+  {
+   "id": "938ed4247648",
+   "title": "Senior Mechanical Engineer",
+   "company": "Zwart Techniek B.V.",
+   "location": "IJmuiden, Noord-Holland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/zwart-techniek-bv/senior-mechanical-engineer-ijmuiden-90116",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-30T09:31:43+00:00",
+   "first_seen": "2026-11-30T23:02:01.999563+00:00"
+  },
+  {
+   "id": "7e9eafb797d6",
+   "title": "Senior Backend Engineer - Operator Team",
+   "company": "Fastned",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.nl/jobs/companies/fastned/senior-backend-engineer-operator-team-amsterdam-353294",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-30T09:31:43+00:00",
+   "first_seen": "2026-11-30T23:02:01.999563+00:00"
+  },
+  {
+   "id": "f1b60629845f",
+   "title": "Mechanical Engineer (Senior of Junior)",
+   "company": "Profilplast BV",
+   "location": "Sittard, Limburg, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/profilplast-bv/mechanical-engineer-senior-of-junior-sittard-119835",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-30T09:31:39+00:00",
+   "first_seen": "2026-11-30T23:02:01.999563+00:00"
+  },
+  {
    "id": "bacd559dc86b",
    "title": "Nail Technician | Nail Stylist | Nagel Styliste",
    "company": "Ezoncs Beauty Salon Amsterdam",
@@ -773,10 +863,10 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.nl/jobs/companies/ezoncs-beauty-salon-amsterdam/nail-technician-nail-stylist-nagel-styliste-amsterdam-291848",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-11-29T17:30:44+00:00",
    "first_seen": "2026-11-29T21:58:45.295311+00:00"
@@ -791,10 +881,10 @@
    "field": "Warehouse & Logistics",
    "url": "https://www.arbeitnow.nl/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-rotterdam-484611",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-11-29T15:55:34+00:00",
    "first_seen": "2026-11-29T21:58:45.295311+00:00"
@@ -809,10 +899,10 @@
    "field": "Cleaning & Laundry",
    "url": "https://www.arbeitnow.com/jobs/companies/53acht-gmbh/spezialistin-reinigung-hygiene-lebensmittelindustrie-varel-311136",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-11-29T22:30:39+00:00",
    "first_seen": "2026-11-30T05:34:16.249785+00:00"
@@ -827,10 +917,10 @@
    "field": "Warehouse & Logistics",
    "url": "https://www.arbeitnow.com/jobs/companies/zekju-gmbh/senior-solutions-engineer-shape-the-future-of-logistics-tech-munich-279936",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-11-29T22:00:48+00:00",
    "first_seen": "2026-11-30T05:34:16.249785+00:00"
@@ -845,10 +935,10 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.fr/jobs/companies/groupe-abysse/stage-6-mois-assistante-methodes-industrielles-maintenance-la-rochelle-495164",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-11-29T22:30:48+00:00",
    "first_seen": "2026-11-30T05:34:16.249785+00:00"
@@ -863,10 +953,10 @@
    "field": "Warehouse & Logistics",
    "url": "https://www.arbeitnow.com/jobs/companies/recht-kontraktlogistik-gmbh/teamlead-warehouse-systems-nettetal-208798",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-11-29T22:00:43+00:00",
    "first_seen": "2026-11-30T05:34:16.249785+00:00"
@@ -1266,60 +1356,6 @@
    ],
    "posted": "2026-11-24T03:33:01+00:00",
    "first_seen": "2026-11-24T07:51:34.796057+00:00"
-  },
-  {
-   "id": "09ed34f20d16",
-   "title": "Lab Technician",
-   "company": "Halo",
-   "location": "Bristol, UK",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/halo/lab-technician-bristol-334101",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-23T18:40:21+00:00",
-   "first_seen": "2026-11-23T21:50:59.931382+00:00"
-  },
-  {
-   "id": "606e1fe4ae58",
-   "title": "Stage - Assistant(e) Chef de Projet Event France (H/F)",
-   "company": "Sezane 3",
-   "location": "Paris, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sezane-3/stage-assistante-chef-de-projet-event-france-h-f-paris-109007",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-23T20:20:03+00:00",
-   "first_seen": "2026-11-23T21:50:59.931382+00:00"
-  },
-  {
-   "id": "6455d17d3cf6",
-   "title": "Chef de Projet senior Data Center",
-   "company": "XERUS CONSEIL",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/xerus-conseil/chef-de-projet-senior-data-center-paris-19056",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-23T10:01:07+00:00",
-   "first_seen": "2026-11-23T21:50:59.931382+00:00"
   }
  ],
  "expired": {
@@ -1526,6 +1562,10 @@
   "d1dfd596b4a0": "2026-11-29T13:56:13.801257+00:00",
   "df197d6d1878": "2026-11-29T13:56:13.801257+00:00",
   "d990fbace07f": "2026-11-29T21:58:45.295311+00:00",
-  "28792d5a0cf5": "2026-11-29T21:58:45.295311+00:00"
+  "28792d5a0cf5": "2026-11-29T21:58:45.295311+00:00",
+  "c1d488743c5f": "2026-11-30T23:02:01.999563+00:00",
+  "09ed34f20d16": "2026-11-30T23:02:01.999563+00:00",
+  "606e1fe4ae58": "2026-11-30T23:02:01.999563+00:00",
+  "6455d17d3cf6": "2026-11-30T23:02:01.999563+00:00"
  }
 }
