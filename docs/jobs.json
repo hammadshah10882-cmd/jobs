@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:58:45.295311+00:00",
+ "updated": "2026-11-30T05:34:16.249785+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -798,6 +798,78 @@
    ],
    "posted": "2026-11-29T15:55:34+00:00",
    "first_seen": "2026-11-29T21:58:45.295311+00:00"
+  },
+  {
+   "id": "0ed00e97c2fb",
+   "title": "Spezialist:in Reinigung & Hygiene - Lebensmittelindustrie (m/w/d)",
+   "company": "53acht GmbH",
+   "location": "Varel",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Cleaning & Laundry",
+   "url": "https://www.arbeitnow.com/jobs/companies/53acht-gmbh/spezialistin-reinigung-hygiene-lebensmittelindustrie-varel-311136",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-29T22:30:39+00:00",
+   "first_seen": "2026-11-30T05:34:16.249785+00:00"
+  },
+  {
+   "id": "f68044d77e52",
+   "title": "Senior Solutions Engineer (m/f/d) – Shape the Future of Logistics Tech",
+   "company": "ZeKju GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/zekju-gmbh/senior-solutions-engineer-shape-the-future-of-logistics-tech-munich-279936",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-29T22:00:48+00:00",
+   "first_seen": "2026-11-30T05:34:16.249785+00:00"
+  },
+  {
+   "id": "a5d251dd23e2",
+   "title": "Stage 6 mois - Assistant(e) Méthodes Industrielles & Maintenance",
+   "company": "Groupe ABYSSE",
+   "location": "La Rochelle",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-abysse/stage-6-mois-assistante-methodes-industrielles-maintenance-la-rochelle-495164",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-29T22:30:48+00:00",
+   "first_seen": "2026-11-30T05:34:16.249785+00:00"
+  },
+  {
+   "id": "260ed63cae1e",
+   "title": "Teamlead Warehouse Systems",
+   "company": "Recht Kontraktlogistik GmbH",
+   "location": "Nettetal",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/recht-kontraktlogistik-gmbh/teamlead-warehouse-systems-nettetal-208798",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-11-29T22:00:43+00:00",
+   "first_seen": "2026-11-30T05:34:16.249785+00:00"
   },
   {
    "id": "a9b374d9ff35",
