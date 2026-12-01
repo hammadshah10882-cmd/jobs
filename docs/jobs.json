@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:02:01.999563+00:00",
+ "updated": "2026-12-01T13:30:46.729403+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -68,14 +68,14 @@
    "first_seen": "2026-11-28T02:25:50.681456+00:00"
   },
   {
-   "id": "b1d719bfabae",
-   "title": "Quality Control Technician – Semiconductor (m/f/d)",
-   "company": "Esmc",
-   "location": "Dresden",
+   "id": "84447d6d5079",
+   "title": "Software Engineer (Java) - Warehouse Automation",
+   "company": "Teampicnic",
+   "location": "Amsterdam",
    "country": "Germany",
    "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/esmc/quality-control-technician-semiconductor-dresden-185833",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/software-engineer-java-warehouse-automation-amsterdam-381121",
    "source": "Arbeitnow",
    "score": 80,
    "sponsor": true,
@@ -83,46 +83,8 @@
     "Sponsorship/relocation likha hai",
     "Bilkul nayi (24 ghante)"
    ],
-   "posted": "2026-11-24T03:33:00+00:00",
-   "first_seen": "2026-11-24T07:51:34.796057+00:00"
-  },
-  {
-   "id": "337f38db4c68",
-   "title": "Quality Assurance & Documentation Technician (m/f/d)",
-   "company": "Esmc",
-   "location": "Dresden",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/esmc/quality-assurance-documentation-technician-dresden-375755",
-   "source": "Arbeitnow",
-   "score": 80,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-24T03:33:00+00:00",
-   "first_seen": "2026-11-24T07:51:34.796057+00:00"
-  },
-  {
-   "id": "6c6d6b7ed15c",
-   "title": "Chemical Lab Technician – Semiconductor (m/f/d)",
-   "company": "Esmc",
-   "location": "Dresden",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/esmc/chemical-lab-technician-semiconductor-dresden-429927",
-   "source": "Arbeitnow",
-   "score": 80,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-24T03:33:00+00:00",
-   "first_seen": "2026-11-24T07:51:34.796057+00:00"
+   "posted": "2026-12-01T03:55:25+00:00",
+   "first_seen": "2026-12-01T13:30:46.729403+00:00"
   },
   {
    "id": "7da5811a9d67",
@@ -182,6 +144,27 @@
    "first_seen": "2026-11-24T20:26:58.022315+00:00"
   },
   {
+   "id": "89edbb1507ab",
+   "title": "Construction Manager",
+   "company": "Stealthrocketrystartup",
+   "location": "Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Construction",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/construction-manager-germany-488527",
+   "source": "Arbeitnow",
+   "score": 70,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)",
+    "Zubaan ki shart (German/Polish wagaira)"
+   ],
+   "posted": "2026-12-01T09:40:12+00:00",
+   "first_seen": "2026-12-01T13:30:46.729403+00:00"
+  },
+  {
    "id": "d0283d1c78cb",
    "title": "Senior Threat Research Engineer, Security Factory: Threat Research",
    "company": "gitlab",
@@ -218,6 +201,44 @@
    ],
    "posted": "2026-11-26T03:43:06+00:00",
    "first_seen": "2026-11-26T14:38:29.506721+00:00"
+  },
+  {
+   "id": "86a2b9d2cdcf",
+   "title": "Staff Software Engineer, Security Factory: Static Analysis",
+   "company": "gitlab",
+   "location": "Remote",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-software-engineer-security-factory-static-analysis-94728",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T06:55:17+00:00",
+   "first_seen": "2026-12-01T13:30:46.729403+00:00"
+  },
+  {
+   "id": "35e1ccc769c3",
+   "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management",
+   "company": "gitlab",
+   "location": "Remote",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-intermediate-software-engineer-security-factory-vulnerability-management-214881",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T06:55:17+00:00",
+   "first_seen": "2026-12-01T13:30:46.729403+00:00"
   },
   {
    "id": "448e1e726140",
@@ -294,42 +315,6 @@
    ],
    "posted": "2026-11-24T09:55:17+00:00",
    "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "0403f17c8417",
-   "title": "Product Owner AI & Construction Software (m/w/d)",
-   "company": "Tawo Gmbh",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.com/jobs/companies/tawo-gmbh/product-owner-ai-construction-software-berlin-126731",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-24T03:33:02+00:00",
-   "first_seen": "2026-11-24T07:51:34.796057+00:00"
-  },
-  {
-   "id": "c1cd5331e7fa",
-   "title": "Graduate Mechanical/Biomedical Engineer (2027 start)",
-   "company": "Cambridgeconsultantslimited",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridgeconsultantslimited/graduate-mechanical-biomedical-engineer-2027-start-319378",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-23T21:55:34+00:00",
-   "first_seen": "2026-11-24T07:51:34.796057+00:00"
   },
   {
    "id": "3306d85ac083",
@@ -746,24 +731,6 @@
    "first_seen": "2026-11-29T21:58:45.295311+00:00"
   },
   {
-   "id": "a8438f9b5bda",
-   "title": "Stage - Assistant(e) Chef de Produit (F/H/X)",
-   "company": "Jimmy Fairly SAS",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jimmy-fairly-sas/stage-assistante-chef-de-produit-paris-45793",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-30T09:00:51+00:00",
-   "first_seen": "2026-11-30T23:02:01.999563+00:00"
-  },
-  {
    "id": "bec7fc4da25b",
    "title": "THE DUCHESS - Senior Chef de Partie",
    "company": "THE ENTOURAGE GROUP",
@@ -851,6 +818,96 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-11-30T09:31:39+00:00",
+   "first_seen": "2026-11-30T23:02:01.999563+00:00"
+  },
+  {
+   "id": "c5e67a8330ed",
+   "title": "Métreur Poseur futur Chef d'équipe H/F (77)",
+   "company": "UNAFERM",
+   "location": "Fontainebleau, Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-h-f-77-fontainebleau-469645",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T06:51:58+00:00",
+   "first_seen": "2026-12-01T13:30:46.729403+00:00"
+  },
+  {
+   "id": "711f16dcd074",
+   "title": "Chef d'équipe métreur poseur (68) H/F",
+   "company": "UNAFERM",
+   "location": "Haut-Rhin, Grand Est, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/chef-dequipe-metreur-poseur-68-h-f-haut-rhin-53620",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T06:51:58+00:00",
+   "first_seen": "2026-12-01T13:30:46.729403+00:00"
+  },
+  {
+   "id": "8473f7858145",
+   "title": "Métreur Poseur futur Chef d'équipe (25) H/F",
+   "company": "UNAFERM",
+   "location": "Doubs, Bourgogne-Franche-Comté, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-25-h-f-doubs-491117",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T06:51:58+00:00",
+   "first_seen": "2026-12-01T13:30:46.729403+00:00"
+  },
+  {
+   "id": "f51a232a0fa2",
+   "title": "Senior Mechanical Engineer (Zürich, 100%)",
+   "company": "Loki",
+   "location": "Zürich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/loki/senior-mechanical-engineer-zurich-100-215040",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T03:42:59+00:00",
+   "first_seen": "2026-12-01T13:30:46.729403+00:00"
+  },
+  {
+   "id": "a8438f9b5bda",
+   "title": "Stage - Assistant(e) Chef de Produit (F/H/X)",
+   "company": "Jimmy Fairly SAS",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jimmy-fairly-sas/stage-assistante-chef-de-produit-paris-45793",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-11-30T09:00:51+00:00",
    "first_seen": "2026-11-30T23:02:01.999563+00:00"
   },
   {
@@ -1320,42 +1377,6 @@
    ],
    "posted": "2026-11-24T15:40:17+00:00",
    "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "db7fd2be5ca8",
-   "title": "Mechanical Engineer",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/mechanical-engineer-lausanne-432234",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-24T00:40:11+00:00",
-   "first_seen": "2026-11-24T07:51:34.796057+00:00"
-  },
-  {
-   "id": "790baf2ba251",
-   "title": "Senior Mechanical Analysis Engineer",
-   "company": "Thorizon",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/thorizon/senior-mechanical-analysis-engineer-amsterdam-192466",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-24T03:33:01+00:00",
-   "first_seen": "2026-11-24T07:51:34.796057+00:00"
   }
  ],
  "expired": {
@@ -1566,6 +1587,13 @@
   "c1d488743c5f": "2026-11-30T23:02:01.999563+00:00",
   "09ed34f20d16": "2026-11-30T23:02:01.999563+00:00",
   "606e1fe4ae58": "2026-11-30T23:02:01.999563+00:00",
-  "6455d17d3cf6": "2026-11-30T23:02:01.999563+00:00"
+  "6455d17d3cf6": "2026-11-30T23:02:01.999563+00:00",
+  "b1d719bfabae": "2026-12-01T13:30:46.729403+00:00",
+  "337f38db4c68": "2026-12-01T13:30:46.729403+00:00",
+  "6c6d6b7ed15c": "2026-12-01T13:30:46.729403+00:00",
+  "0403f17c8417": "2026-12-01T13:30:46.729403+00:00",
+  "c1cd5331e7fa": "2026-12-01T13:30:46.729403+00:00",
+  "db7fd2be5ca8": "2026-12-01T13:30:46.729403+00:00",
+  "790baf2ba251": "2026-12-01T13:30:46.729403+00:00"
  }
 }
