@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:30:46.729403+00:00",
+ "updated": "2026-12-02T12:48:46.569932+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -87,6 +87,25 @@
    "first_seen": "2026-12-01T13:30:46.729403+00:00"
   },
   {
+   "id": "fbd006f27098",
+   "title": "Junior Mechanical Engineer",
+   "company": "Arcticrd",
+   "location": "Calmsden, Cirencester",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/arcticrd/junior-mechanical-engineer-cirencester-401351",
+   "source": "Arbeitnow",
+   "score": 80,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-02T09:40:13+00:00",
+   "first_seen": "2026-12-02T12:48:46.569932+00:00"
+  },
+  {
    "id": "7da5811a9d67",
    "title": "Project Security Officer",
    "company": "The Exploration Company",
@@ -123,25 +142,6 @@
    ],
    "posted": "2026-11-26T03:43:07+00:00",
    "first_seen": "2026-11-26T14:38:29.506721+00:00"
-  },
-  {
-   "id": "cd65a83e1265",
-   "title": "Software Engineer — Drivers & Virtualization",
-   "company": "Arago",
-   "location": "Paris Office",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Driving & Transport",
-   "url": "https://www.arbeitnow.fr/jobs/companies/arago/software-engineer-drivers-virtualization-paris-255776",
-   "source": "Arbeitnow",
-   "score": 72,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-24T18:40:15+00:00",
-   "first_seen": "2026-11-24T20:26:58.022315+00:00"
   },
   {
    "id": "89edbb1507ab",
@@ -241,6 +241,25 @@
    "first_seen": "2026-12-01T13:30:46.729403+00:00"
   },
   {
+   "id": "9a1ee7e9d121",
+   "title": "Transport & Logistics Executive",
+   "company": "Motorway",
+   "location": "Brighton",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/transport-logistics-executive-brighton-367308",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-02T09:40:11+00:00",
+   "first_seen": "2026-12-02T12:48:46.569932+00:00"
+  },
+  {
    "id": "448e1e726140",
    "title": "Flight Mechanics Engineer - System Identification",
    "company": "Harmattan Ai",
@@ -296,133 +315,6 @@
    ],
    "posted": "2026-11-25T21:40:18+00:00",
    "first_seen": "2026-11-26T02:35:31.252102+00:00"
-  },
-  {
-   "id": "3cdbde778c8f",
-   "title": "Senior Software Engineer - Autonomous Ops & Maintenance (ATOM)",
-   "company": "Datadog",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/datadog/senior-software-engineer-autonomous-ops-maintenance-atom-paris-164344",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-24T09:55:17+00:00",
-   "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "3306d85ac083",
-   "title": "Senior Hardware Engineer – Mechanics",
-   "company": "pplwise",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/pplwise/senior-hardware-engineer-mechanics-munich-469087",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-24T18:40:12+00:00",
-   "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "76a5fe3c4364",
-   "title": "Senior Mechanical Engineer – Product Development",
-   "company": "pplwise",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/pplwise/senior-mechanical-engineer-product-development-munich-447772",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-24T18:40:12+00:00",
-   "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "10693dddceaf",
-   "title": "Produktionsmitarbeiter  (m/w/d)",
-   "company": "GALVANY",
-   "location": "Blankenfelde-Mahlow",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/galvany/produktionsmitarbeiter-blankenfelde-mahlow-497440",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-24T18:40:12+00:00",
-   "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "06938cdef386",
-   "title": "Chef de Projet Formation & Développement des compétences Senior H/F (CDD de remplacement)",
-   "company": "Agence du Numérique en Santé",
-   "location": "Paris, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/agence-du-numerique-en-sante/chef-de-projet-formation-developpement-des-competences-senior-h-f-cdd-de-remplacement-paris-68246",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-24T09:31:38+00:00",
-   "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "845985ec3d8f",
-   "title": "Head of Fulfillment & Logistics Europe (all genders)",
-   "company": "Tonies",
-   "location": "Düsseldorf",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/tonies/head-of-fulfillment-logistics-europe-all-genders-dusseldorf-81722",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-24T09:40:11+00:00",
-   "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "885f7a6260ed",
-   "title": "Test Technician",
-   "company": "Proxima Fusion GmbH",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/test-technician-munich-484450",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-24T21:40:15+00:00",
-   "first_seen": "2026-11-25T06:25:16.897135+00:00"
   },
   {
    "id": "d99b0cbfbcff",
@@ -821,6 +713,96 @@
    "first_seen": "2026-11-30T23:02:01.999563+00:00"
   },
   {
+   "id": "c1647814e7ca",
+   "title": "Chef de Projet déploiement",
+   "company": "Tandem Health",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/tandem-health/chef-de-projet-deploiement-paris-399285",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T18:40:15+00:00",
+   "first_seen": "2026-12-02T12:48:46.569932+00:00"
+  },
+  {
+   "id": "c8b21e68c00b",
+   "title": "Responsable Maintenance H/F – Industrie agroalimentaire",
+   "company": "E-Consullting RH",
+   "location": "Le Controis-en-sologne, Centre-Val de Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/e-consullting-rh/responsable-maintenance-h-f-industrie-agroalimentaire-le-controis-en-sologne-105938",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T18:32:02+00:00",
+   "first_seen": "2026-12-02T12:48:46.569932+00:00"
+  },
+  {
+   "id": "bf2c3c35cb27",
+   "title": "Responsable atelier maintenance - poids lourds et engins H/F",
+   "company": "RH Partners",
+   "location": "Créon , Nouvelle-Aquitaine, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/responsable-atelier-maintenance-poids-lourds-et-engins-h-f-creon-498176",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T18:32:02+00:00",
+   "first_seen": "2026-12-02T12:48:46.569932+00:00"
+  },
+  {
+   "id": "25f3062766a9",
+   "title": "Warehouse Teamleiter (m/w/d)",
+   "company": "Rohlik",
+   "location": "Bischofsheim bei Frankfurt, Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/rohlik/warehouse-teamleiter-bischofsheim-91296",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T18:40:14+00:00",
+   "first_seen": "2026-12-02T12:48:46.569932+00:00"
+  },
+  {
+   "id": "74d29edab51d",
+   "title": "Principal Data Engineer, Data Warehouse",
+   "company": "engelhart",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/engelhart/principal-data-engineer-data-warehouse-london-45626",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-01T21:55:30+00:00",
+   "first_seen": "2026-12-02T12:48:46.569932+00:00"
+  },
+  {
    "id": "c5e67a8330ed",
    "title": "Métreur Poseur futur Chef d'équipe H/F (77)",
    "company": "UNAFERM",
@@ -830,10 +812,10 @@
    "field": "Hospitality & Kitchen",
    "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-h-f-77-fontainebleau-469645",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-01T06:51:58+00:00",
    "first_seen": "2026-12-01T13:30:46.729403+00:00"
@@ -848,10 +830,10 @@
    "field": "Hospitality & Kitchen",
    "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/chef-dequipe-metreur-poseur-68-h-f-haut-rhin-53620",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-01T06:51:58+00:00",
    "first_seen": "2026-12-01T13:30:46.729403+00:00"
@@ -866,10 +848,10 @@
    "field": "Hospitality & Kitchen",
    "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-25-h-f-doubs-491117",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-01T06:51:58+00:00",
    "first_seen": "2026-12-01T13:30:46.729403+00:00"
@@ -884,10 +866,10 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.ch/jobs/companies/loki/senior-mechanical-engineer-zurich-100-215040",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-01T03:42:59+00:00",
    "first_seen": "2026-12-01T13:30:46.729403+00:00"
@@ -1307,24 +1289,6 @@
    "first_seen": "2026-11-26T02:35:31.252102+00:00"
   },
   {
-   "id": "203dfa93728c",
-   "title": "Data Engineer Logistics",
-   "company": "Royal Den Hartogh Logistics",
-   "location": "Rotterdam, Zuid-Holland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/royal-den-hartogh-logistics/data-engineer-logistics-rotterdam-317897",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-25T03:31:46+00:00",
-   "first_seen": "2026-11-25T06:25:16.897135+00:00"
-  },
-  {
    "id": "2c1af0e07cf2",
    "title": "Warehouse Executive (Netherlands) - Entry Level/No Experience Required",
    "company": "Nivoda",
@@ -1343,40 +1307,22 @@
    "first_seen": "2026-11-25T19:41:56.105547+00:00"
   },
   {
-   "id": "b69c379992c3",
-   "title": "Robotics Operations Technician H/F",
-   "company": "Marsorobotics",
-   "location": "Cambrai",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/marsorobotics/robotics-operations-technician-h-f-cambrai-274305",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-24T15:40:17+00:00",
-   "first_seen": "2026-11-24T20:26:58.022315+00:00"
-  },
-  {
-   "id": "bccb337cb34c",
-   "title": "Senior Mechanical Engineer H/F",
-   "company": "Marsorobotics",
+   "id": "399a3a2e91b4",
+   "title": "Chef de projet digital (H/F Stage)",
+   "company": "PUSH.",
    "location": "Paris",
    "country": "Germany",
    "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/marsorobotics/senior-mechanical-engineer-h-f-paris-394797",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/push/chef-de-projet-digital-h-f-stage-paris-207885",
    "source": "Arbeitnow",
    "score": 32,
    "sponsor": false,
    "reasons": [
     "Nayi (3 din)"
    ],
-   "posted": "2026-11-24T15:40:17+00:00",
-   "first_seen": "2026-11-24T20:26:58.022315+00:00"
+   "posted": "2026-12-01T12:30:48+00:00",
+   "first_seen": "2026-12-02T12:48:46.569932+00:00"
   }
  ],
  "expired": {
@@ -1594,6 +1540,17 @@
   "0403f17c8417": "2026-12-01T13:30:46.729403+00:00",
   "c1cd5331e7fa": "2026-12-01T13:30:46.729403+00:00",
   "db7fd2be5ca8": "2026-12-01T13:30:46.729403+00:00",
-  "790baf2ba251": "2026-12-01T13:30:46.729403+00:00"
+  "790baf2ba251": "2026-12-01T13:30:46.729403+00:00",
+  "cd65a83e1265": "2026-12-02T12:48:46.569932+00:00",
+  "3cdbde778c8f": "2026-12-02T12:48:46.569932+00:00",
+  "3306d85ac083": "2026-12-02T12:48:46.569932+00:00",
+  "76a5fe3c4364": "2026-12-02T12:48:46.569932+00:00",
+  "10693dddceaf": "2026-12-02T12:48:46.569932+00:00",
+  "06938cdef386": "2026-12-02T12:48:46.569932+00:00",
+  "845985ec3d8f": "2026-12-02T12:48:46.569932+00:00",
+  "885f7a6260ed": "2026-12-02T12:48:46.569932+00:00",
+  "203dfa93728c": "2026-12-02T12:48:46.569932+00:00",
+  "b69c379992c3": "2026-12-02T12:48:46.569932+00:00",
+  "bccb337cb34c": "2026-12-02T12:48:46.569932+00:00"
  }
 }
