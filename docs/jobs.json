@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:03:59.891493+00:00",
+ "updated": "2026-12-04T22:16:04.471837+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -220,6 +220,25 @@
    ],
    "posted": "2026-12-02T09:40:11+00:00",
    "first_seen": "2026-12-02T12:48:46.569932+00:00"
+  },
+  {
+   "id": "004bdd85883b",
+   "title": "Data Center IT Technician",
+   "company": "Nebius",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/data-center-it-technician-london-470094",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-04T18:55:24+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
   },
   {
    "id": "448e1e726140",
@@ -508,24 +527,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-03T12:40:15+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "1323cb4f44fe",
-   "title": "Test Technician (m/w/d) – 80–100 %",
-   "company": "two.jobs",
-   "location": "Wetzikon",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/twojobs/test-technician-80-100-wetzikon-402155",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T14:17:41+00:00",
    "first_seen": "2026-12-03T16:59:11.565719+00:00"
   },
   {
@@ -871,24 +872,6 @@
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
-   "id": "9078d87c78bd",
-   "title": "Mechanical & Thermal Engineer",
-   "company": "Proxima Fusion GmbH",
-   "location": "Zurich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/proxima-fusion-gmbh/mechanical-thermal-engineer-zurich-124559",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T18:40:14+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
    "id": "d51c75f2c62f",
    "title": "Senior Information Security Officer (ISO)",
    "company": "IG&H",
@@ -922,24 +905,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-04T06:31:12+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "ea0d9406e0ff",
-   "title": "Junior Logistics Specialist",
-   "company": "Andercore",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/andercore/junior-logistics-specialist-berlin-481514",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T18:40:19+00:00",
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
@@ -1030,6 +995,150 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-03T21:51:49+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
+  },
+  {
+   "id": "212af94df11b",
+   "title": "Assistent/in der Hoteldirektion – Management & Hotelkoordination (m/w/d)",
+   "company": "Parkhotel Engelsburg",
+   "location": "Recklinghausen",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.com/jobs/companies/parkhotel-engelsburg/assistent-in-der-hoteldirektion-management-hotelkoordination-recklinghausen-459722",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-04T14:31:09+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "93b9cf558f7b",
+   "title": "Stage - Chef de projet événementiel",
+   "company": "Pennylane SAS",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/stage-chef-de-projet-evenementiel-paris-170426",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-04T18:40:21+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "418fc99bdb57",
+   "title": "Assistant.e chef de projet marketing F/H/NB - The Orchard - stage",
+   "company": "sonymusicentertainment",
+   "location": "Europe, Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sonymusicentertainment/assistante-chef-de-projet-marketing-b-the-orchard-stage-europe-paris-259114",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-04T12:55:16+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "15458f254446",
+   "title": "IT Warehouse Onsite Engineer, IT",
+   "company": "Vinteden",
+   "location": "Saint-Martin-de-Crau",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.fr/jobs/companies/vinteden/it-warehouse-onsite-engineer-it-saint-martin-de-crau-52322",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-04T09:55:15+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "b6d69cd4c81b",
+   "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Zurich, Zürich, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-370816",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-04T12:31:27+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "1323cb4f44fe",
+   "title": "Test Technician (m/w/d) – 80–100 %",
+   "company": "two.jobs",
+   "location": "Wetzikon",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/twojobs/test-technician-80-100-wetzikon-402155",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-03T14:17:41+00:00",
+   "first_seen": "2026-12-03T16:59:11.565719+00:00"
+  },
+  {
+   "id": "9078d87c78bd",
+   "title": "Mechanical & Thermal Engineer",
+   "company": "Proxima Fusion GmbH",
+   "location": "Zurich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/proxima-fusion-gmbh/mechanical-thermal-engineer-zurich-124559",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-03T18:40:14+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
+  },
+  {
+   "id": "ea0d9406e0ff",
+   "title": "Junior Logistics Specialist",
+   "company": "Andercore",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/andercore/junior-logistics-specialist-berlin-481514",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-03T18:40:19+00:00",
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
@@ -1339,78 +1448,6 @@
    "first_seen": "2026-11-28T13:48:40.336707+00:00"
   },
   {
-   "id": "c0f218314b7f",
-   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-   "company": "databricks",
-   "location": "Berlin; Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-berlin-munich-447929",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-27T15:55:24+00:00",
-   "first_seen": "2026-11-27T19:17:14.769241+00:00"
-  },
-  {
-   "id": "e0ceaf1b99bd",
-   "title": "Team Lead Production Factory (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Ergolding , Bayern, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/team-lead-production-factory-ergolding-42972",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-27T15:31:28+00:00",
-   "first_seen": "2026-11-27T19:17:14.769241+00:00"
-  },
-  {
-   "id": "a8adf85449c6",
-   "title": "Operations Manager – Rollout & Maintenance NL/FR (all genders)",
-   "company": "ubitricity - Gesellschaft für verteilte Energiesysteme mbH",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ubitricity-gesellschaft-fur-verteilte-energiesysteme-mbh/operations-manager-rollout-maintenance-nl-fr-all-genders-amsterdam-284186",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-27T15:17:37+00:00",
-   "first_seen": "2026-11-27T19:17:14.769241+00:00"
-  },
-  {
-   "id": "6e68a899604b",
-   "title": "Datacenter Technician IT-Systems / Servicetechniker Rechenzentrum (m/w/d)",
-   "company": "noris network AG",
-   "location": "Aschheim",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/datacenter-technician-it-systems-servicetechniker-rechenzentrum-aschheim-220621",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-27T13:00:52+00:00",
-   "first_seen": "2026-11-27T19:17:14.769241+00:00"
-  },
-  {
    "id": "399a3a2e91b4",
    "title": "Chef de projet digital (H/F Stage)",
    "company": "PUSH.",
@@ -1683,6 +1720,10 @@
   "d343ba77a3eb": "2026-12-04T10:03:59.891493+00:00",
   "7f7d3f466422": "2026-12-04T10:03:59.891493+00:00",
   "50c504c59cf7": "2026-12-04T10:03:59.891493+00:00",
-  "c5744767292c": "2026-12-04T10:03:59.891493+00:00"
+  "c5744767292c": "2026-12-04T10:03:59.891493+00:00",
+  "c0f218314b7f": "2026-12-04T22:16:04.471837+00:00",
+  "e0ceaf1b99bd": "2026-12-04T22:16:04.471837+00:00",
+  "a8adf85449c6": "2026-12-04T22:16:04.471837+00:00",
+  "6e68a899604b": "2026-12-04T22:16:04.471837+00:00"
  }
 }
