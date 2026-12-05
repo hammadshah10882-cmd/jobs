@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:32:27.046138+00:00",
+ "updated": "2026-12-05T18:33:43.600313+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -798,42 +798,6 @@
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
-   "id": "d51c75f2c62f",
-   "title": "Senior Information Security Officer (ISO)",
-   "company": "IG&H",
-   "location": "Utrecht, Utrecht, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-information-security-officer-iso-utrecht-35234",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T06:31:12+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "a8febc236a48",
-   "title": "Chief Information Security Officer (CISO)",
-   "company": "IG&H",
-   "location": "Utrecht, Utrecht, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/igh/chief-information-security-officer-ciso-utrecht-3484",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T06:31:12+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
    "id": "fb10d36a6f00",
    "title": "(Senior) Chef de Partie Brasserie Marie",
    "company": "Hotel De L'Europe B.V.",
@@ -852,24 +816,6 @@
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
-   "id": "212af94df11b",
-   "title": "Assistent/in der Hoteldirektion – Management & Hotelkoordination (m/w/d)",
-   "company": "Parkhotel Engelsburg",
-   "location": "Recklinghausen",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.com/jobs/companies/parkhotel-engelsburg/assistent-in-der-hoteldirektion-management-hotelkoordination-recklinghausen-459722",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T14:31:09+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
    "id": "93b9cf558f7b",
    "title": "Stage - Chef de projet événementiel",
    "company": "Pennylane SAS",
@@ -885,60 +831,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-04T18:40:21+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
-   "id": "418fc99bdb57",
-   "title": "Assistant.e chef de projet marketing F/H/NB - The Orchard - stage",
-   "company": "sonymusicentertainment",
-   "location": "Europe, Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sonymusicentertainment/assistante-chef-de-projet-marketing-b-the-orchard-stage-europe-paris-259114",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T12:55:16+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
-   "id": "15458f254446",
-   "title": "IT Warehouse Onsite Engineer, IT",
-   "company": "Vinteden",
-   "location": "Saint-Martin-de-Crau",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.fr/jobs/companies/vinteden/it-warehouse-onsite-engineer-it-saint-martin-de-crau-52322",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T09:55:15+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
-   "id": "b6d69cd4c81b",
-   "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Zurich, Zürich, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-370816",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T12:31:27+00:00",
    "first_seen": "2026-12-04T22:16:04.471837+00:00"
   },
   {
@@ -1066,6 +958,132 @@
    ],
    "posted": "2026-12-04T21:55:23+00:00",
    "first_seen": "2026-12-05T05:32:27.046138+00:00"
+  },
+  {
+   "id": "bb443ec3023e",
+   "title": "Senior Ground Control Station Technician – RF & Systems Integration (All Genders)",
+   "company": "Skdse",
+   "location": "Munich, Bavaria",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-ground-control-station-technician-rf-systems-integration-all-genders-munich-bavaria-477307",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T06:55:19+00:00",
+   "first_seen": "2026-12-05T18:33:43.600313+00:00"
+  },
+  {
+   "id": "d51c75f2c62f",
+   "title": "Senior Information Security Officer (ISO)",
+   "company": "IG&H",
+   "location": "Utrecht, Utrecht, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-information-security-officer-iso-utrecht-35234",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-04T06:31:12+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
+  },
+  {
+   "id": "a8febc236a48",
+   "title": "Chief Information Security Officer (CISO)",
+   "company": "IG&H",
+   "location": "Utrecht, Utrecht, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.nl/jobs/companies/igh/chief-information-security-officer-ciso-utrecht-3484",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-04T06:31:12+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
+  },
+  {
+   "id": "212af94df11b",
+   "title": "Assistent/in der Hoteldirektion – Management & Hotelkoordination (m/w/d)",
+   "company": "Parkhotel Engelsburg",
+   "location": "Recklinghausen",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.com/jobs/companies/parkhotel-engelsburg/assistent-in-der-hoteldirektion-management-hotelkoordination-recklinghausen-459722",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-04T14:31:09+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "418fc99bdb57",
+   "title": "Assistant.e chef de projet marketing F/H/NB - The Orchard - stage",
+   "company": "sonymusicentertainment",
+   "location": "Europe, Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sonymusicentertainment/assistante-chef-de-projet-marketing-b-the-orchard-stage-europe-paris-259114",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-04T12:55:16+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "15458f254446",
+   "title": "IT Warehouse Onsite Engineer, IT",
+   "company": "Vinteden",
+   "location": "Saint-Martin-de-Crau",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.fr/jobs/companies/vinteden/it-warehouse-onsite-engineer-it-saint-martin-de-crau-52322",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-04T09:55:15+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "b6d69cd4c81b",
+   "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Zurich, Zürich, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-370816",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-04T12:31:27+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
   },
   {
    "id": "f52edc17e9e3",
@@ -1464,42 +1482,6 @@
    "first_seen": "2026-11-30T05:34:16.249785+00:00"
   },
   {
-   "id": "a9b374d9ff35",
-   "title": "(Senior) Logistics Lead - 3PL Management",
-   "company": "Axelera AI",
-   "location": "Eindhoven (hybrid)",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/axelera-ai/senior-logistics-lead-3pl-management-eindhoven-169286",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-28T06:40:15+00:00",
-   "first_seen": "2026-11-28T13:48:40.336707+00:00"
-  },
-  {
-   "id": "6172a28fb10f",
-   "title": "[VO2 Force] - Chef de projet Senior (Luxe/ Retail)",
-   "company": "VO2 Group",
-   "location": "Paris, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-chef-de-projet-senior-luxe-retail-paris-france-67284",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-28T03:07:36+00:00",
-   "first_seen": "2026-11-28T13:48:40.336707+00:00"
-  },
-  {
    "id": "399a3a2e91b4",
    "title": "Chef de projet digital (H/F Stage)",
    "company": "PUSH.",
@@ -1781,6 +1763,8 @@
   "448e1e726140": "2026-12-05T05:32:27.046138+00:00",
   "41ed2eaa7975": "2026-12-05T05:32:27.046138+00:00",
   "8af1ee059b5e": "2026-12-05T05:32:27.046138+00:00",
-  "dc3c4a3a211c": "2026-12-05T05:32:27.046138+00:00"
+  "dc3c4a3a211c": "2026-12-05T05:32:27.046138+00:00",
+  "a9b374d9ff35": "2026-12-05T18:33:43.600313+00:00",
+  "6172a28fb10f": "2026-12-05T18:33:43.600313+00:00"
  }
 }
