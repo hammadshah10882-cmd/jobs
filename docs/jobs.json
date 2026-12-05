@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:16:04.471837+00:00",
+ "updated": "2026-12-05T05:32:27.046138+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -48,26 +48,6 @@
  ],
  "jobs": [
   {
-   "id": "1e7d238fe065",
-   "title": "Propellant Lab Technician",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/propellant-lab-technician-germany-207556",
-   "source": "Arbeitnow",
-   "score": 82,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-27T21:40:13+00:00",
-   "first_seen": "2026-11-28T02:25:50.681456+00:00"
-  },
-  {
    "id": "84447d6d5079",
    "title": "Software Engineer (Java) - Warehouse Automation",
    "company": "Teampicnic",
@@ -104,6 +84,25 @@
    ],
    "posted": "2026-12-02T09:40:13+00:00",
    "first_seen": "2026-12-02T12:48:46.569932+00:00"
+  },
+  {
+   "id": "54f8f7a51bea",
+   "title": "Mechanical Engineer",
+   "company": "Enactintelligence",
+   "location": "Zürich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/mechanical-engineer-zurich-1038",
+   "source": "Arbeitnow",
+   "score": 80,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-04T21:40:28+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
   },
   {
    "id": "633561f0c7a9",
@@ -239,43 +238,6 @@
    ],
    "posted": "2026-12-04T18:55:24+00:00",
    "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
-   "id": "448e1e726140",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Zurich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-zurich-109047",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-27T18:40:14+00:00",
-   "first_seen": "2026-11-28T02:25:50.681456+00:00"
-  },
-  {
-   "id": "41ed2eaa7975",
-   "title": "Senior Legal Counsel: Infrastructure and Construction",
-   "company": "Firmus",
-   "location": "Sydney, Australia",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-legal-counsel-infrastructure-and-construction-sydney-australia-41259",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-27T18:55:32+00:00",
-   "first_seen": "2026-11-28T02:25:50.681456+00:00"
   },
   {
    "id": "48de8c32569f",
@@ -836,42 +798,6 @@
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
-   "id": "f52edc17e9e3",
-   "title": "Sondeur Chef d'équipe",
-   "company": "Groupe Fondasol",
-   "location": "Cesson, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-cesson-70693",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "e38a59a7aa5b",
-   "title": "Sondeur Chef d'équipe",
-   "company": "Groupe Fondasol",
-   "location": "Epône , Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-epone-460033",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
    "id": "d51c75f2c62f",
    "title": "Senior Information Security Officer (ISO)",
    "company": "IG&H",
@@ -905,78 +831,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-04T06:31:12+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "6e4d2cbb9354",
-   "title": "Sondeur Chef d'équipe",
-   "company": "Groupe Fondasol",
-   "location": "Nancy, Grand Est, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-nancy-464313",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "318579df1f00",
-   "title": "Sondeur Chef d'équipe",
-   "company": "Groupe Fondasol",
-   "location": "Metz, Grand Est, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-metz-256870",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "21ee49e02c52",
-   "title": "Sondeur - Chef d'équipe F/H",
-   "company": "Groupe Fondasol",
-   "location": "Clermont Ferrand, Auvergne-Rhône-Alpes, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-f-h-clermont-ferrand-331381",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "3afb43c3a4c3",
-   "title": "Sondeur - Chef d'équipe F/H",
-   "company": "Groupe Fondasol",
-   "location": "Montpellier , Occitanie, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-f-h-montpellier-12547",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
@@ -1086,6 +940,240 @@
    ],
    "posted": "2026-12-04T12:31:27+00:00",
    "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "cabe7c6e59ff",
+   "title": "Senior SAP ERP Logistics AMS Consultant (m/f/d)",
+   "company": "Westernacher",
+   "location": "Würzburg, Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/senior-sap-erp-logistics-ams-consultant-wurzburg-germany-132818",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T03:07:28+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
+  },
+  {
+   "id": "d733d51564df",
+   "title": "CDI - CHEF DE PRODUIT CHAINE ET TRAME HOMME (H/F)",
+   "company": "JACQUEMUS",
+   "location": "Paris HQ, Île de France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-chaine-et-trame-homme-h-f-paris-hq-ile-de-france-107405",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T03:07:27+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
+  },
+  {
+   "id": "7445f7651308",
+   "title": "Mobile Campervan Technician – Amsterdam & Rotterdam (m/f/d)",
+   "company": "Roadsurfer",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/roadsurfer/mobile-campervan-technician-amsterdam-rotterdam-amstelveen-204956",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T00:40:17+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
+  },
+  {
+   "id": "2a8cc956660f",
+   "title": "Accuracy Checking Pharmacy Technician (Full-time)",
+   "company": "Montu Uk",
+   "location": "Winnersh",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/montu-uk/accuracy-checking-pharmacy-technician-full-time-winnersh-336020",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T00:40:20+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
+  },
+  {
+   "id": "3d9a3f54d4c1",
+   "title": "EDINBURGH - Campervan Technician (m/f/d)",
+   "company": "Roadsurfer",
+   "location": "Edinburgh",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/roadsurfer/edinburgh-campervan-technician-newbridge-252822",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T00:40:16+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
+  },
+  {
+   "id": "688933eccded",
+   "title": "CNC Machinist (5-axis Milling)",
+   "company": "Cambridge Aerospace",
+   "location": "Cambridge",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/cnc-machinist-5-axis-milling-cambridge-397102",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T00:40:15+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
+  },
+  {
+   "id": "27a636a2d8ad",
+   "title": "Senior Construction Manager",
+   "company": "Andurilindustries",
+   "location": "Sydney, Australia",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Construction",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-construction-manager-sydney-australia-251540",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-04T21:55:23+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
+  },
+  {
+   "id": "f52edc17e9e3",
+   "title": "Sondeur Chef d'équipe",
+   "company": "Groupe Fondasol",
+   "location": "Cesson, Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-cesson-70693",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-03T21:51:49+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
+  },
+  {
+   "id": "e38a59a7aa5b",
+   "title": "Sondeur Chef d'équipe",
+   "company": "Groupe Fondasol",
+   "location": "Epône , Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-epone-460033",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-03T21:51:49+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
+  },
+  {
+   "id": "6e4d2cbb9354",
+   "title": "Sondeur Chef d'équipe",
+   "company": "Groupe Fondasol",
+   "location": "Nancy, Grand Est, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-nancy-464313",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-03T21:51:49+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
+  },
+  {
+   "id": "318579df1f00",
+   "title": "Sondeur Chef d'équipe",
+   "company": "Groupe Fondasol",
+   "location": "Metz, Grand Est, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-metz-256870",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-03T21:51:49+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
+  },
+  {
+   "id": "21ee49e02c52",
+   "title": "Sondeur - Chef d'équipe F/H",
+   "company": "Groupe Fondasol",
+   "location": "Clermont Ferrand, Auvergne-Rhône-Alpes, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-f-h-clermont-ferrand-331381",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-03T21:51:49+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
+  },
+  {
+   "id": "3afb43c3a4c3",
+   "title": "Sondeur - Chef d'équipe F/H",
+   "company": "Groupe Fondasol",
+   "location": "Montpellier , Occitanie, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-f-h-montpellier-12547",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-03T21:51:49+00:00",
+   "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
    "id": "1323cb4f44fe",
@@ -1394,42 +1482,6 @@
    "first_seen": "2026-11-28T13:48:40.336707+00:00"
   },
   {
-   "id": "8af1ee059b5e",
-   "title": "Kfz-Mechatroniker:in / Kfz-Mechaniker:in (m/w/d) – Campervan-Flotte Stuttgart/Karlsruhe/Heidelberg",
-   "company": "Roadsurfer",
-   "location": "Stuttgart",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-stuttgart-karlsruhe-heidelberg-korntal-munchingen-277566",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-28T00:40:14+00:00",
-   "first_seen": "2026-11-28T02:25:50.681456+00:00"
-  },
-  {
-   "id": "dc3c4a3a211c",
-   "title": "Kfz-Mechatroniker:in / Kfz-Mechaniker:in (m/w/d) – Campervan-Flotte Nürnberg/Regensburg",
-   "company": "Roadsurfer",
-   "location": "Nürnberg",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-nurnberg-regensburg-furth-26622",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-28T00:40:14+00:00",
-   "first_seen": "2026-11-28T02:25:50.681456+00:00"
-  },
-  {
    "id": "6172a28fb10f",
    "title": "[VO2 Force] - Chef de projet Senior (Luxe/ Retail)",
    "company": "VO2 Group",
@@ -1724,6 +1776,11 @@
   "c0f218314b7f": "2026-12-04T22:16:04.471837+00:00",
   "e0ceaf1b99bd": "2026-12-04T22:16:04.471837+00:00",
   "a8adf85449c6": "2026-12-04T22:16:04.471837+00:00",
-  "6e68a899604b": "2026-12-04T22:16:04.471837+00:00"
+  "6e68a899604b": "2026-12-04T22:16:04.471837+00:00",
+  "1e7d238fe065": "2026-12-05T05:32:27.046138+00:00",
+  "448e1e726140": "2026-12-05T05:32:27.046138+00:00",
+  "41ed2eaa7975": "2026-12-05T05:32:27.046138+00:00",
+  "8af1ee059b5e": "2026-12-05T05:32:27.046138+00:00",
+  "dc3c4a3a211c": "2026-12-05T05:32:27.046138+00:00"
  }
 }
