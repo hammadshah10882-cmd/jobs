@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:33:43.600313+00:00",
+ "updated": "2026-12-06T01:23:36.694992+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -95,11 +95,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/mechanical-engineer-zurich-1038",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-04T21:40:28+00:00",
    "first_seen": "2026-12-05T05:32:27.046138+00:00"
@@ -816,24 +816,6 @@
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
-   "id": "93b9cf558f7b",
-   "title": "Stage - Chef de projet événementiel",
-   "company": "Pennylane SAS",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/stage-chef-de-projet-evenementiel-paris-170426",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T18:40:21+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
    "id": "cabe7c6e59ff",
    "title": "Senior SAP ERP Logistics AMS Consultant (m/f/d)",
    "company": "Westernacher",
@@ -867,24 +849,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-05T03:07:27+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
-   "id": "7445f7651308",
-   "title": "Mobile Campervan Technician – Amsterdam & Rotterdam (m/f/d)",
-   "company": "Roadsurfer",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/roadsurfer/mobile-campervan-technician-amsterdam-rotterdam-amstelveen-204956",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-05T00:40:17+00:00",
    "first_seen": "2026-12-05T05:32:27.046138+00:00"
   },
   {
@@ -976,6 +940,96 @@
    ],
    "posted": "2026-12-05T06:55:19+00:00",
    "first_seen": "2026-12-05T18:33:43.600313+00:00"
+  },
+  {
+   "id": "db0a856f65cc",
+   "title": "Data Analyst - Logistics",
+   "company": "All Your BI",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-analyst-logistics-berlin-150656",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T22:20:05+00:00",
+   "first_seen": "2026-12-06T01:23:36.694992+00:00"
+  },
+  {
+   "id": "cf1294664c9f",
+   "title": "Senior Product Manager - Direct Hotels",
+   "company": "loveholidays",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/loveholidays/senior-product-manager-direct-hotels-london-349399",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T18:40:13+00:00",
+   "first_seen": "2026-12-06T01:23:36.694992+00:00"
+  },
+  {
+   "id": "19d1bfee8fb3",
+   "title": "Nail Technician | Nail Stylist | Nail Master",
+   "company": "Ezoncs Utrecht",
+   "location": "Utrecht",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/ezoncs-utrecht/nail-technician-nail-stylist-nail-master-utrecht-133042",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-05T22:00:35+00:00",
+   "first_seen": "2026-12-06T01:23:36.694992+00:00"
+  },
+  {
+   "id": "93b9cf558f7b",
+   "title": "Stage - Chef de projet événementiel",
+   "company": "Pennylane SAS",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/stage-chef-de-projet-evenementiel-paris-170426",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-04T18:40:21+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "7445f7651308",
+   "title": "Mobile Campervan Technician – Amsterdam & Rotterdam (m/f/d)",
+   "company": "Roadsurfer",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/roadsurfer/mobile-campervan-technician-amsterdam-rotterdam-amstelveen-204956",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-05T00:40:17+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
   },
   {
    "id": "d51c75f2c62f",
