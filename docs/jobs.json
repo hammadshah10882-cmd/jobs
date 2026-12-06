@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:07:12.004751+00:00",
+ "updated": "2026-12-06T22:12:25.472040+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -124,25 +124,6 @@
    "first_seen": "2026-12-03T16:59:11.565719+00:00"
   },
   {
-   "id": "7da5811a9d67",
-   "title": "Project Security Officer",
-   "company": "The Exploration Company",
-   "location": "Bordeaux, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/project-security-officer-bordeaux-199297",
-   "source": "Arbeitnow",
-   "score": 72,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-29T18:40:15+00:00",
-   "first_seen": "2026-11-29T21:58:45.295311+00:00"
-  },
-  {
    "id": "89edbb1507ab",
    "title": "Construction Manager",
    "company": "Stealthrocketrystartup",
@@ -257,24 +238,6 @@
    ],
    "posted": "2026-12-06T00:40:15+00:00",
    "first_seen": "2026-12-06T14:07:12.004751+00:00"
-  },
-  {
-   "id": "afb6b115911b",
-   "title": "Bereichsleitung Bau - Head of Construction (m/w/d)",
-   "company": "CON Management Consultants",
-   "location": "Mannheim",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.com/jobs/companies/con-management-consultants/bereichsleitung-bau-head-of-construction-mannheim-33079",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-29T20:30:44+00:00",
-   "first_seen": "2026-11-29T21:58:45.295311+00:00"
   },
   {
    "id": "bec7fc4da25b",
@@ -925,42 +888,6 @@
    "first_seen": "2026-12-06T01:23:36.694992+00:00"
   },
   {
-   "id": "cf1294664c9f",
-   "title": "Senior Product Manager - Direct Hotels",
-   "company": "loveholidays",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/loveholidays/senior-product-manager-direct-hotels-london-349399",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-05T18:40:13+00:00",
-   "first_seen": "2026-12-06T01:23:36.694992+00:00"
-  },
-  {
-   "id": "19d1bfee8fb3",
-   "title": "Nail Technician | Nail Stylist | Nail Master",
-   "company": "Ezoncs Utrecht",
-   "location": "Utrecht",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ezoncs-utrecht/nail-technician-nail-stylist-nail-master-utrecht-133042",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-05T22:00:35+00:00",
-   "first_seen": "2026-12-06T01:23:36.694992+00:00"
-  },
-  {
    "id": "fffe8ef009b9",
    "title": "Werkstudent Healthcare Logistics (m/w/d)",
    "company": "audibene",
@@ -977,6 +904,78 @@
    ],
    "posted": "2026-12-06T04:31:01+00:00",
    "first_seen": "2026-12-06T14:07:12.004751+00:00"
+  },
+  {
+   "id": "940fdb21d442",
+   "title": "Chef d'équipe Technicien Chiffrage Expertise Automobile (H/F)",
+   "company": "Auto1Group",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/chef-dequipe-technicien-chiffrage-expertise-automobile-h-f-156262",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-06T18:55:35+00:00",
+   "first_seen": "2026-12-06T22:12:25.472040+00:00"
+  },
+  {
+   "id": "d2d305e36134",
+   "title": "Chef d'équipe contrôle expertise automobile (H/F)",
+   "company": "Auto1Group",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/chef-dequipe-controle-expertise-automobile-h-f-474382",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-06T18:55:35+00:00",
+   "first_seen": "2026-12-06T22:12:25.472040+00:00"
+  },
+  {
+   "id": "cf1294664c9f",
+   "title": "Senior Product Manager - Direct Hotels",
+   "company": "loveholidays",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/loveholidays/senior-product-manager-direct-hotels-london-349399",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-05T18:40:13+00:00",
+   "first_seen": "2026-12-06T01:23:36.694992+00:00"
+  },
+  {
+   "id": "19d1bfee8fb3",
+   "title": "Nail Technician | Nail Stylist | Nail Master",
+   "company": "Ezoncs Utrecht",
+   "location": "Utrecht",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/ezoncs-utrecht/nail-technician-nail-stylist-nail-master-utrecht-133042",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-05T22:00:35+00:00",
+   "first_seen": "2026-12-06T01:23:36.694992+00:00"
   },
   {
    "id": "d733d51564df",
@@ -1447,42 +1446,6 @@
    "first_seen": "2026-11-30T23:02:01.999563+00:00"
   },
   {
-   "id": "bacd559dc86b",
-   "title": "Nail Technician | Nail Stylist | Nagel Styliste",
-   "company": "Ezoncs Beauty Salon Amsterdam",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ezoncs-beauty-salon-amsterdam/nail-technician-nail-stylist-nagel-styliste-amsterdam-291848",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-29T17:30:44+00:00",
-   "first_seen": "2026-11-29T21:58:45.295311+00:00"
-  },
-  {
-   "id": "e47d8c538cb2",
-   "title": "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d)",
-   "company": "Ewor",
-   "location": "Rotterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-rotterdam-484611",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-29T15:55:34+00:00",
-   "first_seen": "2026-11-29T21:58:45.295311+00:00"
-  },
-  {
    "id": "0ed00e97c2fb",
    "title": "Spezialist:in Reinigung & Hygiene - Lebensmittelindustrie (m/w/d)",
    "company": "53acht GmbH",
@@ -1839,6 +1802,10 @@
   "dc3c4a3a211c": "2026-12-05T05:32:27.046138+00:00",
   "a9b374d9ff35": "2026-12-05T18:33:43.600313+00:00",
   "6172a28fb10f": "2026-12-05T18:33:43.600313+00:00",
-  "48de8c32569f": "2026-12-06T14:07:12.004751+00:00"
+  "48de8c32569f": "2026-12-06T14:07:12.004751+00:00",
+  "7da5811a9d67": "2026-12-06T22:12:25.472040+00:00",
+  "afb6b115911b": "2026-12-06T22:12:25.472040+00:00",
+  "bacd559dc86b": "2026-12-06T22:12:25.472040+00:00",
+  "e47d8c538cb2": "2026-12-06T22:12:25.472040+00:00"
  }
 }
