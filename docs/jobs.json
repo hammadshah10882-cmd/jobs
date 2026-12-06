@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:23:36.694992+00:00",
+ "updated": "2026-12-06T14:07:12.004751+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -240,22 +240,23 @@
    "first_seen": "2026-12-04T22:16:04.471837+00:00"
   },
   {
-   "id": "48de8c32569f",
-   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-   "company": "databricks",
-   "location": "London",
+   "id": "de80f48cbf71",
+   "title": "Staff Mechanical Engineer",
+   "company": "Ledger",
+   "location": "Paris, France",
    "country": "Germany",
    "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-london-156311",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ledger/staff-mechanical-engineer-paris-281865",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 50,
    "sponsor": false,
    "reasons": [
+    "Rehaish ya safar ka zikr",
     "Bilkul nayi (24 ghante)"
    ],
-   "posted": "2026-11-29T12:55:22+00:00",
-   "first_seen": "2026-11-29T13:56:13.801257+00:00"
+   "posted": "2026-12-06T00:40:15+00:00",
+   "first_seen": "2026-12-06T14:07:12.004751+00:00"
   },
   {
    "id": "afb6b115911b",
@@ -834,24 +835,6 @@
    "first_seen": "2026-12-05T05:32:27.046138+00:00"
   },
   {
-   "id": "d733d51564df",
-   "title": "CDI - CHEF DE PRODUIT CHAINE ET TRAME HOMME (H/F)",
-   "company": "JACQUEMUS",
-   "location": "Paris HQ, Île de France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-chaine-et-trame-homme-h-f-paris-hq-ile-de-france-107405",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-05T03:07:27+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
    "id": "2a8cc956660f",
    "title": "Accuracy Checking Pharmacy Technician (Full-time)",
    "company": "Montu Uk",
@@ -924,24 +907,6 @@
    "first_seen": "2026-12-05T05:32:27.046138+00:00"
   },
   {
-   "id": "bb443ec3023e",
-   "title": "Senior Ground Control Station Technician – RF & Systems Integration (All Genders)",
-   "company": "Skdse",
-   "location": "Munich, Bavaria",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-ground-control-station-technician-rf-systems-integration-all-genders-munich-bavaria-477307",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-05T06:55:19+00:00",
-   "first_seen": "2026-12-05T18:33:43.600313+00:00"
-  },
-  {
    "id": "db0a856f65cc",
    "title": "Data Analyst - Logistics",
    "company": "All Your BI",
@@ -994,6 +959,60 @@
    ],
    "posted": "2026-12-05T22:00:35+00:00",
    "first_seen": "2026-12-06T01:23:36.694992+00:00"
+  },
+  {
+   "id": "fffe8ef009b9",
+   "title": "Werkstudent Healthcare Logistics (m/w/d)",
+   "company": "audibene",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/audibene/werkstudent-healthcare-logistics-berlin-132279",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-06T04:31:01+00:00",
+   "first_seen": "2026-12-06T14:07:12.004751+00:00"
+  },
+  {
+   "id": "d733d51564df",
+   "title": "CDI - CHEF DE PRODUIT CHAINE ET TRAME HOMME (H/F)",
+   "company": "JACQUEMUS",
+   "location": "Paris HQ, Île de France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-chaine-et-trame-homme-h-f-paris-hq-ile-de-france-107405",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-05T03:07:27+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
+  },
+  {
+   "id": "bb443ec3023e",
+   "title": "Senior Ground Control Station Technician – RF & Systems Integration (All Genders)",
+   "company": "Skdse",
+   "location": "Munich, Bavaria",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-ground-control-station-technician-rf-systems-integration-all-genders-munich-bavaria-477307",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-05T06:55:19+00:00",
+   "first_seen": "2026-12-05T18:33:43.600313+00:00"
   },
   {
    "id": "93b9cf558f7b",
@@ -1819,6 +1838,7 @@
   "8af1ee059b5e": "2026-12-05T05:32:27.046138+00:00",
   "dc3c4a3a211c": "2026-12-05T05:32:27.046138+00:00",
   "a9b374d9ff35": "2026-12-05T18:33:43.600313+00:00",
-  "6172a28fb10f": "2026-12-05T18:33:43.600313+00:00"
+  "6172a28fb10f": "2026-12-05T18:33:43.600313+00:00",
+  "48de8c32569f": "2026-12-06T14:07:12.004751+00:00"
  }
 }
