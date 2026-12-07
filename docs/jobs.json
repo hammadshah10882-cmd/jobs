@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:12:25.472040+00:00",
+ "updated": "2026-12-07T05:36:42.875598+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -230,11 +230,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.fr/jobs/companies/ledger/staff-mechanical-engineer-paris-281865",
    "source": "Arbeitnow",
-   "score": 50,
+   "score": 42,
    "sponsor": false,
    "reasons": [
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-06T00:40:15+00:00",
    "first_seen": "2026-12-06T14:07:12.004751+00:00"
@@ -942,6 +942,42 @@
    "first_seen": "2026-12-06T22:12:25.472040+00:00"
   },
   {
+   "id": "fe767489c2ff",
+   "title": "Senior Strategic Procurement Manager / Expert Heat Pumps / Air Conditioning / HVAC (m/f/d)",
+   "company": "1Komma5Grad",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/senior-strategic-procurement-manager-expert-heat-pumps-air-conditioning-hvac-berlin-338448",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-07T03:12:56+00:00",
+   "first_seen": "2026-12-07T05:36:42.875598+00:00"
+  },
+  {
+   "id": "db24121d590f",
+   "title": "Mechanical Design Engineer",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/mechanical-design-engineer-lausanne-407874",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-06T21:40:23+00:00",
+   "first_seen": "2026-12-07T05:36:42.875598+00:00"
+  },
+  {
    "id": "cf1294664c9f",
    "title": "Senior Product Manager - Direct Hotels",
    "company": "loveholidays",
@@ -1446,78 +1482,6 @@
    "first_seen": "2026-11-30T23:02:01.999563+00:00"
   },
   {
-   "id": "0ed00e97c2fb",
-   "title": "Spezialist:in Reinigung & Hygiene - Lebensmittelindustrie (m/w/d)",
-   "company": "53acht GmbH",
-   "location": "Varel",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Cleaning & Laundry",
-   "url": "https://www.arbeitnow.com/jobs/companies/53acht-gmbh/spezialistin-reinigung-hygiene-lebensmittelindustrie-varel-311136",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-29T22:30:39+00:00",
-   "first_seen": "2026-11-30T05:34:16.249785+00:00"
-  },
-  {
-   "id": "f68044d77e52",
-   "title": "Senior Solutions Engineer (m/f/d) – Shape the Future of Logistics Tech",
-   "company": "ZeKju GmbH",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/zekju-gmbh/senior-solutions-engineer-shape-the-future-of-logistics-tech-munich-279936",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-29T22:00:48+00:00",
-   "first_seen": "2026-11-30T05:34:16.249785+00:00"
-  },
-  {
-   "id": "a5d251dd23e2",
-   "title": "Stage 6 mois - Assistant(e) Méthodes Industrielles & Maintenance",
-   "company": "Groupe ABYSSE",
-   "location": "La Rochelle",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-abysse/stage-6-mois-assistante-methodes-industrielles-maintenance-la-rochelle-495164",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-29T22:30:48+00:00",
-   "first_seen": "2026-11-30T05:34:16.249785+00:00"
-  },
-  {
-   "id": "260ed63cae1e",
-   "title": "Teamlead Warehouse Systems",
-   "company": "Recht Kontraktlogistik GmbH",
-   "location": "Nettetal",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/recht-kontraktlogistik-gmbh/teamlead-warehouse-systems-nettetal-208798",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-29T22:00:43+00:00",
-   "first_seen": "2026-11-30T05:34:16.249785+00:00"
-  },
-  {
    "id": "399a3a2e91b4",
    "title": "Chef de projet digital (H/F Stage)",
    "company": "PUSH.",
@@ -1806,6 +1770,10 @@
   "7da5811a9d67": "2026-12-06T22:12:25.472040+00:00",
   "afb6b115911b": "2026-12-06T22:12:25.472040+00:00",
   "bacd559dc86b": "2026-12-06T22:12:25.472040+00:00",
-  "e47d8c538cb2": "2026-12-06T22:12:25.472040+00:00"
+  "e47d8c538cb2": "2026-12-06T22:12:25.472040+00:00",
+  "0ed00e97c2fb": "2026-12-07T05:36:42.875598+00:00",
+  "f68044d77e52": "2026-12-07T05:36:42.875598+00:00",
+  "a5d251dd23e2": "2026-12-07T05:36:42.875598+00:00",
+  "260ed63cae1e": "2026-12-07T05:36:42.875598+00:00"
  }
 }
