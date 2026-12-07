@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:36:42.875598+00:00",
+ "updated": "2026-12-07T23:29:10.585490+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -86,23 +86,23 @@
    "first_seen": "2026-12-02T12:48:46.569932+00:00"
   },
   {
-   "id": "54f8f7a51bea",
-   "title": "Mechanical Engineer",
-   "company": "Enactintelligence",
-   "location": "Zürich",
+   "id": "587664d6a192",
+   "title": "(Senior) Real Estate & Construction Project Manager Germany (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
    "country": "Germany",
    "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/mechanical-engineer-zurich-1038",
+   "field": "Construction",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-real-estate-construction-project-manager-germany-gilching-333261",
    "source": "Arbeitnow",
-   "score": 72,
+   "score": 80,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Nayi (3 din)"
+    "Bilkul nayi (24 ghante)"
    ],
-   "posted": "2026-12-04T21:40:28+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
+   "posted": "2026-12-07T18:31:32+00:00",
+   "first_seen": "2026-12-07T23:29:10.585490+00:00"
   },
   {
    "id": "633561f0c7a9",
@@ -143,6 +143,24 @@
    ],
    "posted": "2026-12-01T09:40:12+00:00",
    "first_seen": "2026-12-01T13:30:46.729403+00:00"
+  },
+  {
+   "id": "54f8f7a51bea",
+   "title": "Mechanical Engineer",
+   "company": "Enactintelligence",
+   "location": "Zürich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/mechanical-engineer-zurich-1038",
+   "source": "Arbeitnow",
+   "score": 65,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai"
+   ],
+   "posted": "2026-12-04T21:40:28+00:00",
+   "first_seen": "2026-12-05T05:32:27.046138+00:00"
   },
   {
    "id": "86a2b9d2cdcf",
@@ -238,96 +256,6 @@
    ],
    "posted": "2026-12-06T00:40:15+00:00",
    "first_seen": "2026-12-06T14:07:12.004751+00:00"
-  },
-  {
-   "id": "bec7fc4da25b",
-   "title": "THE DUCHESS - Senior Chef de Partie",
-   "company": "THE ENTOURAGE GROUP",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-entourage-group/the-duchess-senior-chef-de-partie-amsterdam-61730",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-30T15:31:27+00:00",
-   "first_seen": "2026-11-30T23:02:01.999563+00:00"
-  },
-  {
-   "id": "0bf211d795bf",
-   "title": "MR PORTER AMSTERDAM - Senior Chef de Partie",
-   "company": "THE ENTOURAGE GROUP",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-entourage-group/mr-porter-amsterdam-senior-chef-de-partie-207824",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-30T15:31:27+00:00",
-   "first_seen": "2026-11-30T23:02:01.999563+00:00"
-  },
-  {
-   "id": "938ed4247648",
-   "title": "Senior Mechanical Engineer",
-   "company": "Zwart Techniek B.V.",
-   "location": "IJmuiden, Noord-Holland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/zwart-techniek-bv/senior-mechanical-engineer-ijmuiden-90116",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-30T09:31:43+00:00",
-   "first_seen": "2026-11-30T23:02:01.999563+00:00"
-  },
-  {
-   "id": "7e9eafb797d6",
-   "title": "Senior Backend Engineer - Operator Team",
-   "company": "Fastned",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.nl/jobs/companies/fastned/senior-backend-engineer-operator-team-amsterdam-353294",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-30T09:31:43+00:00",
-   "first_seen": "2026-11-30T23:02:01.999563+00:00"
-  },
-  {
-   "id": "f1b60629845f",
-   "title": "Mechanical Engineer (Senior of Junior)",
-   "company": "Profilplast BV",
-   "location": "Sittard, Limburg, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/profilplast-bv/mechanical-engineer-senior-of-junior-sittard-119835",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-11-30T09:31:39+00:00",
-   "first_seen": "2026-11-30T23:02:01.999563+00:00"
   },
   {
    "id": "c1647814e7ca",
@@ -906,42 +834,6 @@
    "first_seen": "2026-12-06T14:07:12.004751+00:00"
   },
   {
-   "id": "940fdb21d442",
-   "title": "Chef d'équipe Technicien Chiffrage Expertise Automobile (H/F)",
-   "company": "Auto1Group",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/chef-dequipe-technicien-chiffrage-expertise-automobile-h-f-156262",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-06T18:55:35+00:00",
-   "first_seen": "2026-12-06T22:12:25.472040+00:00"
-  },
-  {
-   "id": "d2d305e36134",
-   "title": "Chef d'équipe contrôle expertise automobile (H/F)",
-   "company": "Auto1Group",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/chef-dequipe-controle-expertise-automobile-h-f-474382",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-06T18:55:35+00:00",
-   "first_seen": "2026-12-06T22:12:25.472040+00:00"
-  },
-  {
    "id": "fe767489c2ff",
    "title": "Senior Strategic Procurement Manager / Expert Heat Pumps / Air Conditioning / HVAC (m/f/d)",
    "company": "1Komma5Grad",
@@ -960,6 +852,168 @@
    "first_seen": "2026-12-07T05:36:42.875598+00:00"
   },
   {
+   "id": "93cd7c9746d0",
+   "title": "Warehouse Supervisor",
+   "company": "Deliveroo",
+   "location": "London - Acton Park Estate (Hop)",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/warehouse-supervisor-london-218694",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-07T18:40:15+00:00",
+   "first_seen": "2026-12-07T23:29:10.585490+00:00"
+  },
+  {
+   "id": "c613871d15cf",
+   "title": "Assembly and Test Technician",
+   "company": "Arcticrd",
+   "location": "Calmsden, Cirencester",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/arcticrd/assembly-and-test-technician-cirencester-362150",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-07T15:40:14+00:00",
+   "first_seen": "2026-12-07T23:29:10.585490+00:00"
+  },
+  {
+   "id": "72cda146368b",
+   "title": "STAGE MARKETING - Assistant(e) chef produits  H/F",
+   "company": "NUTRISENS",
+   "location": "Chaponost",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/nutrisens/stage-marketing-assistante-chef-produits-h-f-chaponost-32575",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-07T19:30:50+00:00",
+   "first_seen": "2026-12-07T23:29:10.585490+00:00"
+  },
+  {
+   "id": "bbe17537f724",
+   "title": "Senior Mechanical Engineer",
+   "company": "Deerns Groep BV",
+   "location": "Den Haag, Zuid-Holland, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/deerns-groep-bv/senior-mechanical-engineer-den-haag-286066",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-07T18:31:33+00:00",
+   "first_seen": "2026-12-07T23:29:10.585490+00:00"
+  },
+  {
+   "id": "94b9438dc381",
+   "title": "Cluster Hotel Information Technology Specialist (m/w/d)",
+   "company": "Radisson Hotel Group",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.com/jobs/companies/radisson-hotel-group/cluster-hotel-information-technology-specialist-berlin-203732",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-07T12:31:15+00:00",
+   "first_seen": "2026-12-07T23:29:10.585490+00:00"
+  },
+  {
+   "id": "be6e9dc6ac82",
+   "title": "MR PORTER LONDON - Pastry Senior Chef de Partie",
+   "company": "THE ENTOURAGE GROUP",
+   "location": "London, Greater London, United Kingdom",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/the-entourage-group/mr-porter-london-pastry-senior-chef-de-partie-348178",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-07T12:31:41+00:00",
+   "first_seen": "2026-12-07T23:29:10.585490+00:00"
+  },
+  {
+   "id": "a75311ef4270",
+   "title": "Senior Business Warehouse Consultant (mIwId)",
+   "company": "LeySelect GmbH",
+   "location": "Essen",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/senior-business-warehouse-consultant-miwid-essen-247554",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-07T07:00:51+00:00",
+   "first_seen": "2026-12-07T23:29:10.585490+00:00"
+  },
+  {
+   "id": "940fdb21d442",
+   "title": "Chef d'équipe Technicien Chiffrage Expertise Automobile (H/F)",
+   "company": "Auto1Group",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/chef-dequipe-technicien-chiffrage-expertise-automobile-h-f-156262",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-06T18:55:35+00:00",
+   "first_seen": "2026-12-06T22:12:25.472040+00:00"
+  },
+  {
+   "id": "d2d305e36134",
+   "title": "Chef d'équipe contrôle expertise automobile (H/F)",
+   "company": "Auto1Group",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/chef-dequipe-controle-expertise-automobile-h-f-474382",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-06T18:55:35+00:00",
+   "first_seen": "2026-12-06T22:12:25.472040+00:00"
+  },
+  {
    "id": "db24121d590f",
    "title": "Mechanical Design Engineer",
    "company": "Harmattan Ai",
@@ -969,10 +1023,10 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/mechanical-design-engineer-lausanne-407874",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-06T21:40:23+00:00",
    "first_seen": "2026-12-07T05:36:42.875598+00:00"
@@ -1464,24 +1518,6 @@
    "first_seen": "2026-12-01T13:30:46.729403+00:00"
   },
   {
-   "id": "a8438f9b5bda",
-   "title": "Stage - Assistant(e) Chef de Produit (F/H/X)",
-   "company": "Jimmy Fairly SAS",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jimmy-fairly-sas/stage-assistante-chef-de-produit-paris-45793",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-11-30T09:00:51+00:00",
-   "first_seen": "2026-11-30T23:02:01.999563+00:00"
-  },
-  {
    "id": "399a3a2e91b4",
    "title": "Chef de projet digital (H/F Stage)",
    "company": "PUSH.",
@@ -1774,6 +1810,12 @@
   "0ed00e97c2fb": "2026-12-07T05:36:42.875598+00:00",
   "f68044d77e52": "2026-12-07T05:36:42.875598+00:00",
   "a5d251dd23e2": "2026-12-07T05:36:42.875598+00:00",
-  "260ed63cae1e": "2026-12-07T05:36:42.875598+00:00"
+  "260ed63cae1e": "2026-12-07T05:36:42.875598+00:00",
+  "bec7fc4da25b": "2026-12-07T23:29:10.585490+00:00",
+  "0bf211d795bf": "2026-12-07T23:29:10.585490+00:00",
+  "938ed4247648": "2026-12-07T23:29:10.585490+00:00",
+  "7e9eafb797d6": "2026-12-07T23:29:10.585490+00:00",
+  "f1b60629845f": "2026-12-07T23:29:10.585490+00:00",
+  "a8438f9b5bda": "2026-12-07T23:29:10.585490+00:00"
  }
 }
