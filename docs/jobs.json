@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:29:10.585490+00:00",
+ "updated": "2026-12-08T09:18:01.432060+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -237,6 +237,44 @@
    ],
    "posted": "2026-12-04T18:55:24+00:00",
    "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "bb9d2b896cc8",
+   "title": "Assembly Technician",
+   "company": "Se3",
+   "location": "Undisclosed test site 35km from Munich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/se3/assembly-technician-erding-82059",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-08T03:40:22+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
+  },
+  {
+   "id": "0ecd0804a1d0",
+   "title": "Founding Drone & Avionics Technician",
+   "company": "Se3",
+   "location": "Munich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/se3/founding-drone-avionics-technician-munich-35626",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-08T03:40:22+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
   },
   {
    "id": "de80f48cbf71",
@@ -960,6 +998,96 @@
    "first_seen": "2026-12-07T23:29:10.585490+00:00"
   },
   {
+   "id": "060e2d6b1c74",
+   "title": "Closed Procedure: Senior Account Director - Strategic Account in Maritime Logistics for SITA",
+   "company": "Sound People BV",
+   "location": "Hamburg, Hamburg, Duitsland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/sound-people-bv/closed-procedure-senior-account-director-strategic-account-in-maritime-logistics-for-sita-hamburg-87891",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-08T00:31:35+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
+  },
+  {
+   "id": "71256d7e1530",
+   "title": "Lead Mechanical sector nuclear (m/f)",
+   "company": "T.E.S",
+   "location": "Bridgwater , Somerset, Royaume-Uni",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tes/lead-mechanical-sector-nuclear-m-f-bridgwater-282947",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-08T06:31:17+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
+  },
+  {
+   "id": "25fc99e8fc9c",
+   "title": "Chef d'Equipe de Production H/F",
+   "company": "RH Partners",
+   "location": "Montaigu, Pays de la Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/chef-dequipe-de-production-h-f-montaigu-78937",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-08T06:31:20+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
+  },
+  {
+   "id": "4af8c7cd1d29",
+   "title": "Métreur Poseur futur Chef d'équipe (68) H/F",
+   "company": "UNAFERM",
+   "location": "Haut-Rhin, Grand Est, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-68-h-f-haut-rhin-372113",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-08T00:31:41+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
+  },
+  {
+   "id": "fa160d27d493",
+   "title": "Teamleider Warehouse GEODIS Venlo",
+   "company": "GEODIS Benelux",
+   "location": "Venlo, Limburg, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/geodis-benelux/teamleider-warehouse-geodis-venlo-433814",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-08T03:31:17+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
+  },
+  {
    "id": "a75311ef4270",
    "title": "Senior Business Warehouse Consultant (mIwId)",
    "company": "LeySelect GmbH",
@@ -969,10 +1097,10 @@
    "field": "Warehouse & Logistics",
    "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/senior-business-warehouse-consultant-miwid-essen-247554",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-07T07:00:51+00:00",
    "first_seen": "2026-12-07T23:29:10.585490+00:00"
