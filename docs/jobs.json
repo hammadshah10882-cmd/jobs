@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:39:52.389753+00:00",
+ "updated": "2026-12-09T08:56:06.219202+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -979,60 +979,6 @@
    "first_seen": "2026-12-08T09:18:01.432060+00:00"
   },
   {
-   "id": "25fc99e8fc9c",
-   "title": "Chef d'Equipe de Production H/F",
-   "company": "RH Partners",
-   "location": "Montaigu, Pays de la Loire, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/chef-dequipe-de-production-h-f-montaigu-78937",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T06:31:20+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
-  },
-  {
-   "id": "4af8c7cd1d29",
-   "title": "Métreur Poseur futur Chef d'équipe (68) H/F",
-   "company": "UNAFERM",
-   "location": "Haut-Rhin, Grand Est, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-68-h-f-haut-rhin-372113",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T00:31:41+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
-  },
-  {
-   "id": "fa160d27d493",
-   "title": "Teamleider Warehouse GEODIS Venlo",
-   "company": "GEODIS Benelux",
-   "location": "Venlo, Limburg, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/geodis-benelux/teamleider-warehouse-geodis-venlo-433814",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T03:31:17+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
-  },
-  {
    "id": "b6d69cd4c81b",
    "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
    "company": "SwissPeak Partners GmbH",
@@ -1211,6 +1157,222 @@
    ],
    "posted": "2026-12-08T12:20:08+00:00",
    "first_seen": "2026-12-08T21:39:52.389753+00:00"
+  },
+  {
+   "id": "5c125d5ba533",
+   "title": "Lab Technician (f/m/d)",
+   "company": "Quantumdiamonds",
+   "location": "Munich HQ",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/lab-technician-munich-68358",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-08T21:40:09+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "2e2d0839ad16",
+   "title": "Cdd - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
+   "company": "JACQUEMUS",
+   "location": "Paris HQ, Île de France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdd-responsable-chef-de-produit-chaine-et-trame-femme-h-f-paris-hq-ile-de-france-114269",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T00:07:13+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "f8997c09d435",
+   "title": "Lab Technician / Research Associate, Developability",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-developability-lausanne-37954",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "d0e7d71de14a",
+   "title": "Lab Technician / Research Associate, Enzyme Assays",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-enzyme-assays-lausanne-401866",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "a78340e579e7",
+   "title": "Lab Technician / Research Associate, Protein Expression & Purification",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-protein-expression-purification-lausanne-452125",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "642d03d4e1a3",
+   "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-dna-molecular-biology-lausanne-264561",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "34a328e69e29",
+   "title": "Senior Maintenance & Reliability Manager (f/m/x)",
+   "company": "hellofresh",
+   "location": "Bleiswijk",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-maintenance-reliability-manager-bleiswijk-162291",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T03:55:21+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "6fd54d156174",
+   "title": "Lab Technician / Research Associate, Protein Expression & Purification",
+   "company": "Adaptyv",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/adaptyv/lab-technician-research-associate-protein-expression-purification-london-135808",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "1b3ff1733cb1",
+   "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
+   "company": "Adaptyv",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/adaptyv/lab-technician-research-associate-dna-molecular-biology-london-354479",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "25fc99e8fc9c",
+   "title": "Chef d'Equipe de Production H/F",
+   "company": "RH Partners",
+   "location": "Montaigu, Pays de la Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/chef-dequipe-de-production-h-f-montaigu-78937",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T06:31:20+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
+  },
+  {
+   "id": "4af8c7cd1d29",
+   "title": "Métreur Poseur futur Chef d'équipe (68) H/F",
+   "company": "UNAFERM",
+   "location": "Haut-Rhin, Grand Est, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-68-h-f-haut-rhin-372113",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T00:31:41+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
+  },
+  {
+   "id": "fa160d27d493",
+   "title": "Teamleider Warehouse GEODIS Venlo",
+   "company": "GEODIS Benelux",
+   "location": "Venlo, Limburg, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/geodis-benelux/teamleider-warehouse-geodis-venlo-433814",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T03:31:17+00:00",
+   "first_seen": "2026-12-08T09:18:01.432060+00:00"
   },
   {
    "id": "72cda146368b",
