@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:29:55.190322+00:00",
+ "updated": "2026-12-10T20:29:37.897861+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -68,6 +68,26 @@
    "first_seen": "2026-12-08T21:39:52.389753+00:00"
   },
   {
+   "id": "1c6e068dcd41",
+   "title": "Mechanical Engineer (Ground Support Equipment)",
+   "company": "Stealthrocketrystartup",
+   "location": "Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineer-ground-support-equipment-germany-250078",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T03:40:15+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
    "id": "1ee8f85eb784",
    "title": "Aircraft Maintenance Engineer EASA B1 (Français/Deutsche)",
    "company": "OnTarget Communications",
@@ -105,25 +125,6 @@
    ],
    "posted": "2026-12-07T18:31:32+00:00",
    "first_seen": "2026-12-07T23:29:10.585490+00:00"
-  },
-  {
-   "id": "633561f0c7a9",
-   "title": "AIT mechanical technician",
-   "company": "The Exploration Company",
-   "location": "Bordeaux, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/ait-mechanical-technician-bordeaux-339127",
-   "source": "Arbeitnow",
-   "score": 72,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T06:40:13+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
   },
   {
    "id": "54f8f7a51bea",
@@ -220,6 +221,25 @@
    "first_seen": "2026-12-08T21:39:52.389753+00:00"
   },
   {
+   "id": "8b21824da14f",
+   "title": "Senior Flight Test Operator",
+   "company": "Andurilindustries",
+   "location": "Llanbedr; London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-flight-test-operator-llanbedr-london-268787",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T12:55:24+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
    "id": "de80f48cbf71",
    "title": "Staff Mechanical Engineer",
    "company": "Ledger",
@@ -237,240 +257,6 @@
    ],
    "posted": "2026-12-06T00:40:15+00:00",
    "first_seen": "2026-12-06T14:07:12.004751+00:00"
-  },
-  {
-   "id": "0e808d1b600d",
-   "title": "Werkstudent Data Warehouse (m/w/d)",
-   "company": "LDB Gruppe",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/ldb-gruppe/werkstudent-data-warehouse-berlin-333045",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T15:01:41+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "596a92c5f90e",
-   "title": "Technician (m/w/d)",
-   "company": "Rohlik",
-   "location": "Schönefeld bei Berlin, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/rohlik/technician-schonefeld-191903",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T12:40:15+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "80f1077216fc",
-   "title": "Senior Robotics Engineer (m/f/d) Logistics Manipulation & Automation",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-robotics-engineer-logistics-manipulation-automation-munich-bavaria-124534",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T03:55:21+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "c2b29470f55a",
-   "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
-   "company": "Pennylane SAS",
-   "location": "Paris offices",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/software-engineering-internship-ci-ai-security-engineering-factory-paris-330678",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T00:40:22+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "07d3c66e04e4",
-   "title": "Chief Information Security Officer @ Sound",
-   "company": "Sound People BV",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/sound-people-bv/chief-information-security-officer-at-sound-amsterdam-18141",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T12:31:30+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "dc26875c76be",
-   "title": "Elektriker:in / Techniker:in (alle Geschlechter)",
-   "company": "væridion",
-   "location": "EDMO Manufacturing & Testing Facility",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/elektrikerin-technikerin-alle-geschlechter-munich-384894",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T03:43:52+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "05ad895d9c59",
-   "title": "Battery Assembly Electrician / Technician (all genders)",
-   "company": "væridion",
-   "location": "EDMO Manufacturing & Testing Facility",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/battery-assembly-electrician-technician-all-genders-munich-1058",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T03:43:52+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "1f906ad04e19",
-   "title": "Senior Software Engineer - Cloud Operator",
-   "company": "Senior Software Engineer (Typescript / Backend) - AI/ML",
-   "location": "United Kingdom",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/senior-software-engineer-typescript-backend-aiml/senior-software-engineer-cloud-operator-london-384279",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T06:40:16+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "0fe9cfe44310",
-   "title": "Locum Accuracy Checking Technician",
-   "company": "Montu Uk",
-   "location": "Winnersh",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/montu-uk/locum-accuracy-checking-technician-winnersh-188891",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T06:40:13+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "4a7f59590702",
-   "title": "Prototype Technician",
-   "company": "Cambridge Aerospace",
-   "location": "Cambridge",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/prototype-technician-cambridge-306046",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T06:40:12+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "9fec71b1e7f0",
-   "title": "CNC Machinist",
-   "company": "Cambridge Aerospace",
-   "location": "Cambridge",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/cnc-machinist-cambridge-358915",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T06:40:12+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "d6b5c0d034c9",
-   "title": "Mechanical Engineer",
-   "company": "Aim Solutions",
-   "location": "Headquarter",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/aim-solutions/mechanical-engineer-eindhoven-227448",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T00:40:29+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "3fa08b9fbbe4",
-   "title": "Battery Engineer / Technician, Electrode Specialist",
-   "company": "Carbonx",
-   "location": "Delft",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/carbonx/battery-engineer-technician-electrode-specialist-delft-442774",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T00:40:29+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
   },
   {
    "id": "bbe0b3c51e9b",
@@ -923,96 +709,6 @@
    "first_seen": "2026-12-09T08:56:06.219202+00:00"
   },
   {
-   "id": "f8997c09d435",
-   "title": "Lab Technician / Research Associate, Developability",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-developability-lausanne-37954",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "d0e7d71de14a",
-   "title": "Lab Technician / Research Associate, Enzyme Assays",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-enzyme-assays-lausanne-401866",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "a78340e579e7",
-   "title": "Lab Technician / Research Associate, Protein Expression & Purification",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-protein-expression-purification-lausanne-452125",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "642d03d4e1a3",
-   "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-dna-molecular-biology-lausanne-264561",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "34a328e69e29",
-   "title": "Senior Maintenance & Reliability Manager (f/m/x)",
-   "company": "hellofresh",
-   "location": "Bleiswijk",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-maintenance-reliability-manager-bleiswijk-162291",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T03:55:21+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
    "id": "6fd54d156174",
    "title": "Lab Technician / Research Associate, Protein Expression & Purification",
    "company": "Adaptyv",
@@ -1173,6 +869,258 @@
    ],
    "posted": "2026-12-09T09:40:08+00:00",
    "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "87511c269ea5",
+   "title": "Chief Information Security Officer (CISO) (m/f/d)",
+   "company": "Viessmann",
+   "location": "Munich Office",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.com/jobs/companies/viessmann/chief-information-security-officer-ciso-munich-433424",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T18:40:13+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "3627698f5f88",
+   "title": "Chef d'équipe logistique (H/F)",
+   "company": "Teampicnic",
+   "location": "Moissy-Cramayel, Seine-et-Marne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/teampicnic/chef-dequipe-logistique-h-f-moissy-cramayel-seine-et-marne-155282",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T15:55:28+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "7f1ab2560b05",
+   "title": "Alternance Assistant(e) Chef(fe) de Projet SEO - H/F",
+   "company": "PIXALIONE",
+   "location": "Paris, Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pixalione/alternance-assistante-cheffe-de-projet-seo-h-f-paris-45254",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T12:31:21+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "677d89796abf",
+   "title": "Stage Warehouse & Logistics",
+   "company": "Weeztix BV",
+   "location": "Amsterdam, Noord-Holland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/weeztix-bv/stage-warehouse-logistics-amsterdam-338447",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T00:31:30+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "b49901fa8370",
+   "title": "Mechanical Design Engineer",
+   "company": "Manugy GmbH",
+   "location": "Cologne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/manugy-gmbh/mechanical-design-engineer-cologne-77524",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T17:17:25+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "b6fafec9e43a",
+   "title": "Senior Mechanical Engineer, Reliability",
+   "company": "ionq",
+   "location": "Oxford",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ionq/senior-mechanical-engineer-reliability-oxford-281903",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T12:55:25+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "b44db13691ee",
+   "title": "Staff Mechanical Product Engineer (Platform)",
+   "company": "Andurilindustries",
+   "location": "Sydney, Australia",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/staff-mechanical-product-engineer-platform-sydney-australia-311358",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T12:55:24+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "689bc75d85d9",
+   "title": "Regional Manager Maintenance & Repair (m/f/d) - North-East",
+   "company": "Roadsurfer",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/regional-manager-maintenance-repair-north-east-berlin-232098",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T06:40:15+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "594bb0cec05b",
+   "title": "Lagermitarbeiter (m/w/d)",
+   "company": "Pergolux",
+   "location": "Fulda Warehouse",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/pergolux/lagermitarbeiter-fulda-61018",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T06:40:14+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "f8997c09d435",
+   "title": "Lab Technician / Research Associate, Developability",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-developability-lausanne-37954",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "d0e7d71de14a",
+   "title": "Lab Technician / Research Associate, Enzyme Assays",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-enzyme-assays-lausanne-401866",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "a78340e579e7",
+   "title": "Lab Technician / Research Associate, Protein Expression & Purification",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-protein-expression-purification-lausanne-452125",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "642d03d4e1a3",
+   "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-dna-molecular-biology-lausanne-264561",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "34a328e69e29",
+   "title": "Senior Maintenance & Reliability Manager (f/m/x)",
+   "company": "hellofresh",
+   "location": "Bleiswijk",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-maintenance-reliability-manager-bleiswijk-162291",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-09T03:55:21+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
   },
   {
    "id": "b6d69cd4c81b",
@@ -1787,24 +1735,6 @@
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
-   "id": "1323cb4f44fe",
-   "title": "Test Technician (m/w/d) – 80–100 %",
-   "company": "two.jobs",
-   "location": "Wetzikon",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/twojobs/test-technician-80-100-wetzikon-402155",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T14:17:41+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
    "id": "9078d87c78bd",
    "title": "Mechanical & Thermal Engineer",
    "company": "Proxima Fusion GmbH",
@@ -1839,42 +1769,6 @@
    ],
    "posted": "2026-12-03T18:40:19+00:00",
    "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "f6bdfdc3e6d3",
-   "title": "Stage Chef de Projet Business Intelligence F/H",
-   "company": "wppmedia",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/wppmedia/stage-chef-de-projet-business-intelligence-f-h-paris-318706",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T06:55:22+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "bbc1adf93ab8",
-   "title": "Electronics Lab Technician",
-   "company": "Vesoma",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/vesoma/electronics-lab-technician-garching-bei-munchen-256826",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T09:40:14+00:00",
-   "first_seen": "2026-12-03T16:59:11.565719+00:00"
   }
  ],
  "expired": {
@@ -2173,6 +2067,23 @@
   "bf2c3c35cb27": "2026-12-10T00:29:55.190322+00:00",
   "25f3062766a9": "2026-12-10T00:29:55.190322+00:00",
   "74d29edab51d": "2026-12-10T00:29:55.190322+00:00",
-  "399a3a2e91b4": "2026-12-10T00:29:55.190322+00:00"
+  "399a3a2e91b4": "2026-12-10T00:29:55.190322+00:00",
+  "633561f0c7a9": "2026-12-10T20:29:37.897861+00:00",
+  "0e808d1b600d": "2026-12-10T20:29:37.897861+00:00",
+  "596a92c5f90e": "2026-12-10T20:29:37.897861+00:00",
+  "80f1077216fc": "2026-12-10T20:29:37.897861+00:00",
+  "c2b29470f55a": "2026-12-10T20:29:37.897861+00:00",
+  "07d3c66e04e4": "2026-12-10T20:29:37.897861+00:00",
+  "dc26875c76be": "2026-12-10T20:29:37.897861+00:00",
+  "05ad895d9c59": "2026-12-10T20:29:37.897861+00:00",
+  "1f906ad04e19": "2026-12-10T20:29:37.897861+00:00",
+  "0fe9cfe44310": "2026-12-10T20:29:37.897861+00:00",
+  "4a7f59590702": "2026-12-10T20:29:37.897861+00:00",
+  "9fec71b1e7f0": "2026-12-10T20:29:37.897861+00:00",
+  "d6b5c0d034c9": "2026-12-10T20:29:37.897861+00:00",
+  "3fa08b9fbbe4": "2026-12-10T20:29:37.897861+00:00",
+  "1323cb4f44fe": "2026-12-10T20:29:37.897861+00:00",
+  "f6bdfdc3e6d3": "2026-12-10T20:29:37.897861+00:00",
+  "bbc1adf93ab8": "2026-12-10T20:29:37.897861+00:00"
  }
 }
