@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:56:06.219202+00:00",
+ "updated": "2026-12-10T00:29:55.190322+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -48,26 +48,6 @@
  ],
  "jobs": [
   {
-   "id": "1ee8f85eb784",
-   "title": "Aircraft Maintenance Engineer EASA B1 (Français/Deutsche)",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/aircraft-maintenance-engineer-easa-b1-francais-deutsche-basel-238786",
-   "source": "Arbeitnow",
-   "score": 90,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T15:31:27+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
    "id": "6b35ab8e5628",
    "title": "Senior Automation Engineer, Device Farms",
    "company": "Supercell",
@@ -88,23 +68,24 @@
    "first_seen": "2026-12-08T21:39:52.389753+00:00"
   },
   {
-   "id": "fbd006f27098",
-   "title": "Junior Mechanical Engineer",
-   "company": "Arcticrd",
-   "location": "Calmsden, Cirencester",
+   "id": "1ee8f85eb784",
+   "title": "Aircraft Maintenance Engineer EASA B1 (Français/Deutsche)",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
    "country": "Germany",
    "region": "Europe",
    "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/arcticrd/junior-mechanical-engineer-cirencester-401351",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/aircraft-maintenance-engineer-easa-b1-francais-deutsche-basel-238786",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 82,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Rehaish ya safar ka zikr",
+    "Nayi (3 din)"
    ],
-   "posted": "2026-12-02T09:40:13+00:00",
-   "first_seen": "2026-12-02T12:48:46.569932+00:00"
+   "posted": "2026-12-08T15:31:27+00:00",
+   "first_seen": "2026-12-08T21:39:52.389753+00:00"
   },
   {
    "id": "587664d6a192",
@@ -161,25 +142,6 @@
    ],
    "posted": "2026-12-04T21:40:28+00:00",
    "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
-   "id": "9a1ee7e9d121",
-   "title": "Transport & Logistics Executive",
-   "company": "Motorway",
-   "location": "Brighton",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/transport-logistics-executive-brighton-367308",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-02T09:40:11+00:00",
-   "first_seen": "2026-12-02T12:48:46.569932+00:00"
   },
   {
    "id": "004bdd85883b",
@@ -275,96 +237,6 @@
    ],
    "posted": "2026-12-06T00:40:15+00:00",
    "first_seen": "2026-12-06T14:07:12.004751+00:00"
-  },
-  {
-   "id": "c1647814e7ca",
-   "title": "Chef de Projet déploiement",
-   "company": "Tandem Health",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/tandem-health/chef-de-projet-deploiement-paris-399285",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-01T18:40:15+00:00",
-   "first_seen": "2026-12-02T12:48:46.569932+00:00"
-  },
-  {
-   "id": "c8b21e68c00b",
-   "title": "Responsable Maintenance H/F – Industrie agroalimentaire",
-   "company": "E-Consullting RH",
-   "location": "Le Controis-en-sologne, Centre-Val de Loire, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/e-consullting-rh/responsable-maintenance-h-f-industrie-agroalimentaire-le-controis-en-sologne-105938",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-01T18:32:02+00:00",
-   "first_seen": "2026-12-02T12:48:46.569932+00:00"
-  },
-  {
-   "id": "bf2c3c35cb27",
-   "title": "Responsable atelier maintenance - poids lourds et engins H/F",
-   "company": "RH Partners",
-   "location": "Créon , Nouvelle-Aquitaine, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/responsable-atelier-maintenance-poids-lourds-et-engins-h-f-creon-498176",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-01T18:32:02+00:00",
-   "first_seen": "2026-12-02T12:48:46.569932+00:00"
-  },
-  {
-   "id": "25f3062766a9",
-   "title": "Warehouse Teamleiter (m/w/d)",
-   "company": "Rohlik",
-   "location": "Bischofsheim bei Frankfurt, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/rohlik/warehouse-teamleiter-bischofsheim-91296",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-01T18:40:14+00:00",
-   "first_seen": "2026-12-02T12:48:46.569932+00:00"
-  },
-  {
-   "id": "74d29edab51d",
-   "title": "Principal Data Engineer, Data Warehouse",
-   "company": "engelhart",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/engelhart/principal-data-engineer-data-warehouse-london-45626",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-01T21:55:30+00:00",
-   "first_seen": "2026-12-02T12:48:46.569932+00:00"
   },
   {
    "id": "0e808d1b600d",
@@ -979,24 +851,6 @@
    "first_seen": "2026-12-08T09:18:01.432060+00:00"
   },
   {
-   "id": "b6d69cd4c81b",
-   "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Zurich, Zürich, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-315070",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T15:31:26+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
    "id": "8fb2a7e1e7e7",
    "title": "Mechanical Technician – Maritime / USV",
    "company": "Uforce",
@@ -1033,114 +887,6 @@
    "first_seen": "2026-12-08T21:39:52.389753+00:00"
   },
   {
-   "id": "98514eac6db5",
-   "title": "Head of Logistics - France (H/F)",
-   "company": "Auto1Group",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/head-of-logistics-france-h-f-78724",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T18:55:25+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "66be8b974231",
-   "title": "Electronics Assembly Technician",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/electronics-assembly-technician-paris-312954",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T18:40:21+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "a15234b762f9",
-   "title": "Gimbal Test & Validation Technician",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/gimbal-test-validation-technician-paris-192676",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T18:40:21+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "1edadf357483",
-   "title": "Mechanical Engineer - Composite Structures",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/mechanical-engineer-composite-structures-lausanne-499797",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T18:40:21+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "7bf1efe0041e",
-   "title": "Assembly Mechanic",
-   "company": "Robin Radar",
-   "location": "Delft",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/assembly-mechanic-the-hague-32063",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T15:40:30+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "91d29effb10c",
-   "title": "Medewerker Smart Factory Logistics",
-   "company": "RocketSourcers B.V.",
-   "location": "Almere, Flevoland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/rocketsourcers-bv/medewerker-smart-factory-logistics-almere-42878",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T15:31:23+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
    "id": "8a777d35e4bf",
    "title": "Fahrer/In - Teilzeit / Minijob / Werkstudent [M|W|D]",
    "company": "Steamulation Jobs",
@@ -1174,24 +920,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-08T21:40:09+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "2e2d0839ad16",
-   "title": "Cdd - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
-   "company": "JACQUEMUS",
-   "location": "Paris HQ, Île de France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdd-responsable-chef-de-produit-chaine-et-trame-femme-h-f-paris-hq-ile-de-france-114269",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T00:07:13+00:00",
    "first_seen": "2026-12-09T08:56:06.219202+00:00"
   },
   {
@@ -1318,6 +1046,276 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-09T00:40:12+00:00",
+   "first_seen": "2026-12-09T08:56:06.219202+00:00"
+  },
+  {
+   "id": "e926600d10f4",
+   "title": "STAGE - Chef de projet F/H - Février 2027",
+   "company": "FLEURY MICHON",
+   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-chef-de-projet-f-h-fevrier-2027-la-meilleraie-tillay-231931",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T21:51:40+00:00",
+   "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "d5aa200e6127",
+   "title": "Chef D'équipe Logistique – Préparation F/H",
+   "company": "Hamelin",
+   "location": "Grentheville, Normandie, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hamelin/chef-dequipe-logistique-preparation-f-h-grentheville-119107",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T21:51:33+00:00",
+   "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "4edb32505f9c",
+   "title": "Fleischer (m/w/d) als Abteilungsleitung",
+   "company": "Edeka Frauen",
+   "location": "Glückstadt",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Food Processing",
+   "url": "https://www.arbeitnow.com/jobs/companies/edeka-frauen/fleischer-als-abteilungsleitung-gluckstadt-311184",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T10:31:32+00:00",
+   "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "5b502136e5fb",
+   "title": "C005590 Data Centre Technician (NS) - MON 21 Dec",
+   "company": "Emw",
+   "location": "Ulm, Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/emw/c005590-data-centre-technician-ns-mon-21-dec-ulm-400075",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T09:20:10+00:00",
+   "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "d563a9aeb76a",
+   "title": "Warehouse Associate - Cambridge",
+   "company": "Deliveroo",
+   "location": "Cambridge - Clifton Road (Hop)",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/warehouse-associate-cambridge-14526",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T15:40:12+00:00",
+   "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "c63267b33027",
+   "title": "Sicherheitsmitarbeiter  (m/w/d) Teamleiter",
+   "company": "WWD Dienstleistung GmbH",
+   "location": "Mainz",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.com/jobs/companies/wwd-dienstleistung-gmbh/sicherheitsmitarbeiter-teamleiter-mainz-171558",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T08:20:09+00:00",
+   "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "e9e478c8a1e5",
+   "title": "Mechanical Build Engineer",
+   "company": "Circuithub",
+   "location": "Cambridge, UK",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/circuithub/mechanical-build-engineer-cambridge-21795",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-09T09:40:08+00:00",
+   "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "b6d69cd4c81b",
+   "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Zurich, Zürich, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-315070",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T15:31:26+00:00",
+   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+  },
+  {
+   "id": "98514eac6db5",
+   "title": "Head of Logistics - France (H/F)",
+   "company": "Auto1Group",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/head-of-logistics-france-h-f-78724",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T18:55:25+00:00",
+   "first_seen": "2026-12-08T21:39:52.389753+00:00"
+  },
+  {
+   "id": "66be8b974231",
+   "title": "Electronics Assembly Technician",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/electronics-assembly-technician-paris-312954",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T18:40:21+00:00",
+   "first_seen": "2026-12-08T21:39:52.389753+00:00"
+  },
+  {
+   "id": "a15234b762f9",
+   "title": "Gimbal Test & Validation Technician",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/gimbal-test-validation-technician-paris-192676",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T18:40:21+00:00",
+   "first_seen": "2026-12-08T21:39:52.389753+00:00"
+  },
+  {
+   "id": "1edadf357483",
+   "title": "Mechanical Engineer - Composite Structures",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/mechanical-engineer-composite-structures-lausanne-499797",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T18:40:21+00:00",
+   "first_seen": "2026-12-08T21:39:52.389753+00:00"
+  },
+  {
+   "id": "7bf1efe0041e",
+   "title": "Assembly Mechanic",
+   "company": "Robin Radar",
+   "location": "Delft",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/assembly-mechanic-the-hague-32063",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T15:40:30+00:00",
+   "first_seen": "2026-12-08T21:39:52.389753+00:00"
+  },
+  {
+   "id": "91d29effb10c",
+   "title": "Medewerker Smart Factory Logistics",
+   "company": "RocketSourcers B.V.",
+   "location": "Almere, Flevoland, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/rocketsourcers-bv/medewerker-smart-factory-logistics-almere-42878",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-08T15:31:23+00:00",
+   "first_seen": "2026-12-08T21:39:52.389753+00:00"
+  },
+  {
+   "id": "2e2d0839ad16",
+   "title": "Cdd - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
+   "company": "JACQUEMUS",
+   "location": "Paris HQ, Île de France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdd-responsable-chef-de-produit-chaine-et-trame-femme-h-f-paris-hq-ile-de-france-114269",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-09T00:07:13+00:00",
    "first_seen": "2026-12-09T08:56:06.219202+00:00"
   },
   {
@@ -1877,24 +1875,6 @@
    ],
    "posted": "2026-12-03T09:40:14+00:00",
    "first_seen": "2026-12-03T16:59:11.565719+00:00"
-  },
-  {
-   "id": "399a3a2e91b4",
-   "title": "Chef de projet digital (H/F Stage)",
-   "company": "PUSH.",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/push/chef-de-projet-digital-h-f-stage-paris-207885",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-01T12:30:48+00:00",
-   "first_seen": "2026-12-02T12:48:46.569932+00:00"
   }
  ],
  "expired": {
@@ -2185,6 +2165,14 @@
   "c5e67a8330ed": "2026-12-08T21:39:52.389753+00:00",
   "711f16dcd074": "2026-12-08T21:39:52.389753+00:00",
   "8473f7858145": "2026-12-08T21:39:52.389753+00:00",
-  "f51a232a0fa2": "2026-12-08T21:39:52.389753+00:00"
+  "f51a232a0fa2": "2026-12-08T21:39:52.389753+00:00",
+  "fbd006f27098": "2026-12-10T00:29:55.190322+00:00",
+  "9a1ee7e9d121": "2026-12-10T00:29:55.190322+00:00",
+  "c1647814e7ca": "2026-12-10T00:29:55.190322+00:00",
+  "c8b21e68c00b": "2026-12-10T00:29:55.190322+00:00",
+  "bf2c3c35cb27": "2026-12-10T00:29:55.190322+00:00",
+  "25f3062766a9": "2026-12-10T00:29:55.190322+00:00",
+  "74d29edab51d": "2026-12-10T00:29:55.190322+00:00",
+  "399a3a2e91b4": "2026-12-10T00:29:55.190322+00:00"
  }
 }
