@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:29:37.897861+00:00",
+ "updated": "2026-12-11T13:05:33.299256+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -240,6 +240,44 @@
    "first_seen": "2026-12-10T20:29:37.897861+00:00"
   },
   {
+   "id": "054ee29701bc",
+   "title": "Senior Mechanical Engineer (All genders)",
+   "company": "Skdse",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-mechanical-engineer-all-genders-berlin-447146",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T00:55:16+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "04c2400ca7ae",
+   "title": "Account Executive, Enterprise - Logistics & Transportation",
+   "company": "purestorage",
+   "location": "Remote",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-account-executive-enterprise-logistics-transportation-440288",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T21:55:21+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
    "id": "de80f48cbf71",
    "title": "Staff Mechanical Engineer",
    "company": "Ledger",
@@ -257,132 +295,6 @@
    ],
    "posted": "2026-12-06T00:40:15+00:00",
    "first_seen": "2026-12-06T14:07:12.004751+00:00"
-  },
-  {
-   "id": "bbe0b3c51e9b",
-   "title": "Video Data Capture for AI in Construction (1 Day/Week)",
-   "company": "Cloudfactory",
-   "location": "Bernau bei Berlin, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-bernau-bei-berlin-115425",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T03:20:20+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "fcfd9c2478b0",
-   "title": "Video Data Capture for AI in Construction (1 Day/Week)",
-   "company": "Cloudfactory",
-   "location": "Königs Wusterhausen, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-konigs-wusterhausen-234335",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T03:20:20+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "f6ce6471d8d7",
-   "title": "Video Data Capture for AI in Construction (1 Day/Week)",
-   "company": "Cloudfactory",
-   "location": "Oranienburg, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-oranienburg-273289",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T03:20:20+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "d332a428dfbb",
-   "title": "Video Data Capture for AI in Construction (1 Day/Week)",
-   "company": "Cloudfactory",
-   "location": "Potsdam, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-potsdam-269728",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T03:20:20+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "6e2bc09cad56",
-   "title": "Video Data Capture for AI in Construction (1 Day/Week)",
-   "company": "Cloudfactory",
-   "location": "Berlin, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-berlin-399982",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T03:20:20+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "d4c892b2054f",
-   "title": "Quality Inspector - Mechanical / Composites Level II",
-   "company": "SQA Services",
-   "location": "Lincoln, NE",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/sqa-services/quality-inspector-mechanical-composites-level-ii-lincoln-ne-231677",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T03:27:18+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "fb10d36a6f00",
-   "title": "(Senior) Chef de Partie Brasserie Marie",
-   "company": "Hotel De L'Europe B.V.",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hotel-de-leurope-bv/senior-chef-de-partie-brasserie-marie-amsterdam-331689",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
   },
   {
    "id": "cabe7c6e59ff",
@@ -745,42 +657,6 @@
    "first_seen": "2026-12-09T08:56:06.219202+00:00"
   },
   {
-   "id": "e926600d10f4",
-   "title": "STAGE - Chef de projet F/H - Février 2027",
-   "company": "FLEURY MICHON",
-   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-chef-de-projet-f-h-fevrier-2027-la-meilleraie-tillay-231931",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T21:51:40+00:00",
-   "first_seen": "2026-12-10T00:29:55.190322+00:00"
-  },
-  {
-   "id": "d5aa200e6127",
-   "title": "Chef D'équipe Logistique – Préparation F/H",
-   "company": "Hamelin",
-   "location": "Grentheville, Normandie, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hamelin/chef-dequipe-logistique-preparation-f-h-grentheville-119107",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T21:51:33+00:00",
-   "first_seen": "2026-12-10T00:29:55.190322+00:00"
-  },
-  {
    "id": "4edb32505f9c",
    "title": "Fleischer (m/w/d) als Abteilungsleitung",
    "company": "Edeka Frauen",
@@ -907,42 +783,6 @@
    "first_seen": "2026-12-10T20:29:37.897861+00:00"
   },
   {
-   "id": "7f1ab2560b05",
-   "title": "Alternance Assistant(e) Chef(fe) de Projet SEO - H/F",
-   "company": "PIXALIONE",
-   "location": "Paris, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pixalione/alternance-assistante-cheffe-de-projet-seo-h-f-paris-45254",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T12:31:21+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
-   "id": "677d89796abf",
-   "title": "Stage Warehouse & Logistics",
-   "company": "Weeztix BV",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/weeztix-bv/stage-warehouse-logistics-amsterdam-338447",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T00:31:30+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
    "id": "b49901fa8370",
    "title": "Mechanical Design Engineer",
    "company": "Manugy GmbH",
@@ -1030,6 +870,294 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-10T06:40:14+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "122e9c44eee1",
+   "title": "Elektriker:in für Klimaanlagen (w/m/d)",
+   "company": "Enpal",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/enpal/elektrikerin-fur-klimaanlagen-berlin-170138",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T09:40:09+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "9cb5ec7bd97a",
+   "title": "Elektriker:in (w/m/d)",
+   "company": "Enpal",
+   "location": "Dortmund",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/enpal/elektrikerin-dortmund-480566",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T09:40:09+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "2c5e5ac818e7",
+   "title": "Stage - Assistant.e Chef de Produit Souliers, Sneakers et Autres Accessoires H/F",
+   "company": "AMI PARIS",
+   "location": "Paris, Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-souliers-sneakers-et-autres-accessoires-h-f-paris-180956",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T09:31:21+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "7696e6402bc6",
+   "title": "Stage - Assistant.e Chef de Produit Maroquinerie et Accessoires Cuir H/F",
+   "company": "AMI PARIS",
+   "location": "Paris, Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-maroquinerie-et-accessoires-cuir-h-f-paris-412934",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T09:31:21+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "0596b65f26f9",
+   "title": "Responsable Maintenance et Sécurité",
+   "company": "Bigblue",
+   "location": "Evreux",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/bigblue/responsable-maintenance-et-securite-evreux-490596",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T06:26:50+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "51866a10f406",
+   "title": "Développeur Full-Stack - Team Operator (H/F)",
+   "company": "WINAMAX",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.fr/jobs/companies/winamax/developpeur-full-stack-team-operator-h-f-paris-401049",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T06:26:49+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "3b9b1f337c7a",
+   "title": "Stage - Assistant(e) Chef(fe) de Produit - Cuir et Denim (H/F)",
+   "company": "Sezane 3",
+   "location": "Paris, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sezane-3/stage-assistante-cheffe-de-produit-cuir-et-denim-h-f-paris-48077",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T20:20:12+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "8bee1a145e8f",
+   "title": "Senior Data Warehouse Engineer – Pentaho",
+   "company": "PROSTAFF Schweiz GmbH",
+   "location": "Zürich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-data-warehouse-engineer-pentaho-zurich-466687",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T10:31:15+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "21f83b3adac2",
+   "title": "Lab Technician, Lab Operations",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-lab-operations-lausanne-131884",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T21:40:10+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "d94d15bf284d",
+   "title": "Mechanical / Mechatronics Engineer (Early Career), Hardware",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/mechanical-mechatronics-engineer-early-career-hardware-lausanne-330331",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T21:40:10+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "c58a99e525ad",
+   "title": "Senior Mechanical Engineer | Germany",
+   "company": "Kirbygroupengineering",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/senior-mechanical-engineer-germany-80418",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T03:55:20+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "0d16c8d8834b",
+   "title": "Simulation and Control Engineer, Remote Maintenance",
+   "company": "Proxima Fusion GmbH",
+   "location": "Oxford",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/proxima-fusion-gmbh/simulation-and-control-engineer-remote-maintenance-oxford-116291",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-10T21:40:12+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "e926600d10f4",
+   "title": "STAGE - Chef de projet F/H - Février 2027",
+   "company": "FLEURY MICHON",
+   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-chef-de-projet-f-h-fevrier-2027-la-meilleraie-tillay-231931",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-09T21:51:40+00:00",
+   "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "d5aa200e6127",
+   "title": "Chef D'équipe Logistique – Préparation F/H",
+   "company": "Hamelin",
+   "location": "Grentheville, Normandie, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hamelin/chef-dequipe-logistique-preparation-f-h-grentheville-119107",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-09T21:51:33+00:00",
+   "first_seen": "2026-12-10T00:29:55.190322+00:00"
+  },
+  {
+   "id": "7f1ab2560b05",
+   "title": "Alternance Assistant(e) Chef(fe) de Projet SEO - H/F",
+   "company": "PIXALIONE",
+   "location": "Paris, Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pixalione/alternance-assistante-cheffe-de-projet-seo-h-f-paris-45254",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-10T12:31:21+00:00",
+   "first_seen": "2026-12-10T20:29:37.897861+00:00"
+  },
+  {
+   "id": "677d89796abf",
+   "title": "Stage Warehouse & Logistics",
+   "company": "Weeztix BV",
+   "location": "Amsterdam, Noord-Holland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/weeztix-bv/stage-warehouse-logistics-amsterdam-338447",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-10T00:31:30+00:00",
    "first_seen": "2026-12-10T20:29:37.897861+00:00"
   },
   {
@@ -1537,42 +1665,6 @@
    "first_seen": "2026-12-05T05:32:27.046138+00:00"
   },
   {
-   "id": "d51c75f2c62f",
-   "title": "Senior Information Security Officer (ISO)",
-   "company": "IG&H",
-   "location": "Utrecht, Utrecht, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-information-security-officer-iso-utrecht-35234",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-04T06:31:12+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "a8febc236a48",
-   "title": "Chief Information Security Officer (CISO)",
-   "company": "IG&H",
-   "location": "Utrecht, Utrecht, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/igh/chief-information-security-officer-ciso-utrecht-3484",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-04T06:31:12+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
    "id": "212af94df11b",
    "title": "Assistent/in der Hoteldirektion – Management & Hotelkoordination (m/w/d)",
    "company": "Parkhotel Engelsburg",
@@ -1625,150 +1717,6 @@
    ],
    "posted": "2026-12-04T09:55:15+00:00",
    "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
-   "id": "f52edc17e9e3",
-   "title": "Sondeur Chef d'équipe",
-   "company": "Groupe Fondasol",
-   "location": "Cesson, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-cesson-70693",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "e38a59a7aa5b",
-   "title": "Sondeur Chef d'équipe",
-   "company": "Groupe Fondasol",
-   "location": "Epône , Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-epone-460033",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "6e4d2cbb9354",
-   "title": "Sondeur Chef d'équipe",
-   "company": "Groupe Fondasol",
-   "location": "Nancy, Grand Est, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-nancy-464313",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "318579df1f00",
-   "title": "Sondeur Chef d'équipe",
-   "company": "Groupe Fondasol",
-   "location": "Metz, Grand Est, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-metz-256870",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "21ee49e02c52",
-   "title": "Sondeur - Chef d'équipe F/H",
-   "company": "Groupe Fondasol",
-   "location": "Clermont Ferrand, Auvergne-Rhône-Alpes, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-f-h-clermont-ferrand-331381",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "3afb43c3a4c3",
-   "title": "Sondeur - Chef d'équipe F/H",
-   "company": "Groupe Fondasol",
-   "location": "Montpellier , Occitanie, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-f-h-montpellier-12547",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T21:51:49+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "9078d87c78bd",
-   "title": "Mechanical & Thermal Engineer",
-   "company": "Proxima Fusion GmbH",
-   "location": "Zurich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/proxima-fusion-gmbh/mechanical-thermal-engineer-zurich-124559",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T18:40:14+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
-  },
-  {
-   "id": "ea0d9406e0ff",
-   "title": "Junior Logistics Specialist",
-   "company": "Andercore",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/andercore/junior-logistics-specialist-berlin-481514",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-03T18:40:19+00:00",
-   "first_seen": "2026-12-04T10:03:59.891493+00:00"
   }
  ],
  "expired": {
@@ -2084,6 +2032,23 @@
   "3fa08b9fbbe4": "2026-12-10T20:29:37.897861+00:00",
   "1323cb4f44fe": "2026-12-10T20:29:37.897861+00:00",
   "f6bdfdc3e6d3": "2026-12-10T20:29:37.897861+00:00",
-  "bbc1adf93ab8": "2026-12-10T20:29:37.897861+00:00"
+  "bbc1adf93ab8": "2026-12-10T20:29:37.897861+00:00",
+  "bbe0b3c51e9b": "2026-12-11T13:05:33.299256+00:00",
+  "fcfd9c2478b0": "2026-12-11T13:05:33.299256+00:00",
+  "f6ce6471d8d7": "2026-12-11T13:05:33.299256+00:00",
+  "d332a428dfbb": "2026-12-11T13:05:33.299256+00:00",
+  "6e2bc09cad56": "2026-12-11T13:05:33.299256+00:00",
+  "d4c892b2054f": "2026-12-11T13:05:33.299256+00:00",
+  "fb10d36a6f00": "2026-12-11T13:05:33.299256+00:00",
+  "d51c75f2c62f": "2026-12-11T13:05:33.299256+00:00",
+  "a8febc236a48": "2026-12-11T13:05:33.299256+00:00",
+  "f52edc17e9e3": "2026-12-11T13:05:33.299256+00:00",
+  "e38a59a7aa5b": "2026-12-11T13:05:33.299256+00:00",
+  "6e4d2cbb9354": "2026-12-11T13:05:33.299256+00:00",
+  "318579df1f00": "2026-12-11T13:05:33.299256+00:00",
+  "21ee49e02c52": "2026-12-11T13:05:33.299256+00:00",
+  "3afb43c3a4c3": "2026-12-11T13:05:33.299256+00:00",
+  "9078d87c78bd": "2026-12-11T13:05:33.299256+00:00",
+  "ea0d9406e0ff": "2026-12-11T13:05:33.299256+00:00"
  }
 }
