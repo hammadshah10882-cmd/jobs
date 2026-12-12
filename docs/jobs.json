@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:05:33.299256+00:00",
+ "updated": "2026-12-12T07:21:02.778572+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -127,41 +127,23 @@
    "first_seen": "2026-12-07T23:29:10.585490+00:00"
   },
   {
-   "id": "54f8f7a51bea",
-   "title": "Mechanical Engineer",
-   "company": "Enactintelligence",
-   "location": "Zürich",
+   "id": "b2212b8ae241",
+   "title": "Robot Transporter (C Driver)",
+   "company": "Monumental",
+   "location": "Amsterdam",
    "country": "Germany",
    "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/mechanical-engineer-zurich-1038",
+   "field": "Driving & Transport",
+   "url": "https://www.arbeitnow.nl/jobs/companies/monumental/robot-transporter-c-driver-amsterdam-88258",
    "source": "Arbeitnow",
-   "score": 65,
+   "score": 80,
    "sponsor": true,
    "reasons": [
-    "Sponsorship/relocation likha hai"
-   ],
-   "posted": "2026-12-04T21:40:28+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
-   "id": "004bdd85883b",
-   "title": "Data Center IT Technician",
-   "company": "Nebius",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/data-center-it-technician-london-470094",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
+    "Sponsorship/relocation likha hai",
     "Bilkul nayi (24 ghante)"
    ],
-   "posted": "2026-12-04T18:55:24+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
+   "posted": "2026-12-12T00:40:19+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
   },
   {
    "id": "bb9d2b896cc8",
@@ -278,6 +260,120 @@
    "first_seen": "2026-12-11T13:05:33.299256+00:00"
   },
   {
+   "id": "e473b102218f",
+   "title": "Field Account Executive – Hotel (m/w/x) | Berlin",
+   "company": "Lightspeedhq",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.com/jobs/companies/lightspeedhq/field-account-executive-hotel-berlin-365592",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T18:40:13+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
+   "id": "853e0d2d877d",
+   "title": "Field Account Executive – Hotel (m/w/x) | Frankfurt",
+   "company": "Lightspeedhq",
+   "location": "Frankfurt",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.com/jobs/companies/lightspeedhq/field-account-executive-hotel-frankfurt-234429",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T18:40:13+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
+   "id": "e6cd4f0e4a59",
+   "title": "Field Account Executive – Hotel (m/w/x) | Düsseldorf",
+   "company": "Lightspeedhq",
+   "location": "Düsseldorf",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.com/jobs/companies/lightspeedhq/field-account-executive-hotel-dusseldorf-236235",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T18:40:13+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
+   "id": "f734cb3d7f46",
+   "title": "Field Account Executive – Hotel (m/w/x) | Hamburg",
+   "company": "Lightspeedhq",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.com/jobs/companies/lightspeedhq/field-account-executive-hotel-hamburg-berlin-191426",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T18:40:13+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
+   "id": "db3899dc6e29",
+   "title": "Field Account Executive – Hotel (m/w/x) | München",
+   "company": "Lightspeedhq",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.com/jobs/companies/lightspeedhq/field-account-executive-hotel-munchen-berlin-313065",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T18:40:13+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
+   "id": "9024ddc66678",
+   "title": "Senior Mechanical Engineer I",
+   "company": "Axon",
+   "location": "Kassel, Hesse",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/axon/senior-mechanical-engineer-i-kassel-hesse-416737",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T12:55:22+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
    "id": "de80f48cbf71",
    "title": "Staff Mechanical Engineer",
    "company": "Ledger",
@@ -295,96 +391,6 @@
    ],
    "posted": "2026-12-06T00:40:15+00:00",
    "first_seen": "2026-12-06T14:07:12.004751+00:00"
-  },
-  {
-   "id": "cabe7c6e59ff",
-   "title": "Senior SAP ERP Logistics AMS Consultant (m/f/d)",
-   "company": "Westernacher",
-   "location": "Würzburg, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/senior-sap-erp-logistics-ams-consultant-wurzburg-germany-132818",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-05T03:07:28+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
-   "id": "2a8cc956660f",
-   "title": "Accuracy Checking Pharmacy Technician (Full-time)",
-   "company": "Montu Uk",
-   "location": "Winnersh",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/montu-uk/accuracy-checking-pharmacy-technician-full-time-winnersh-336020",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-05T00:40:20+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
-   "id": "3d9a3f54d4c1",
-   "title": "EDINBURGH - Campervan Technician (m/f/d)",
-   "company": "Roadsurfer",
-   "location": "Edinburgh",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/roadsurfer/edinburgh-campervan-technician-newbridge-252822",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-05T00:40:16+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
-   "id": "688933eccded",
-   "title": "CNC Machinist (5-axis Milling)",
-   "company": "Cambridge Aerospace",
-   "location": "Cambridge",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/cnc-machinist-5-axis-milling-cambridge-397102",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-05T00:40:15+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
-   "id": "27a636a2d8ad",
-   "title": "Senior Construction Manager",
-   "company": "Andurilindustries",
-   "location": "Sydney, Australia",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-construction-manager-sydney-australia-251540",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-04T21:55:23+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
   },
   {
    "id": "db0a856f65cc",
@@ -1017,60 +1023,6 @@
    "first_seen": "2026-12-11T13:05:33.299256+00:00"
   },
   {
-   "id": "21f83b3adac2",
-   "title": "Lab Technician, Lab Operations",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-lab-operations-lausanne-131884",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T21:40:10+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "d94d15bf284d",
-   "title": "Mechanical / Mechatronics Engineer (Early Career), Hardware",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/mechanical-mechatronics-engineer-early-career-hardware-lausanne-330331",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T21:40:10+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "c58a99e525ad",
-   "title": "Senior Mechanical Engineer | Germany",
-   "company": "Kirbygroupengineering",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/senior-mechanical-engineer-germany-80418",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-11T03:55:20+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
    "id": "0d16c8d8834b",
    "title": "Simulation and Control Engineer, Remote Maintenance",
    "company": "Proxima Fusion GmbH",
@@ -1086,6 +1038,132 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-10T21:40:12+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "c1027fe20035",
+   "title": "IT Support Technician (f/m/d)",
+   "company": "Applike Group",
+   "location": "Hamburg",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/applike-group/it-support-technician-hamburg-181441",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T18:40:14+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
+   "id": "6f5514bcaa3b",
+   "title": "Planning Director - Warehouse Robotics & Automation",
+   "company": "Exotec",
+   "location": "Lille, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-187692",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-12T05:20:13+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
+   "id": "0ae83ee4bce2",
+   "title": "CDI - Chef de produit senior F/H",
+   "company": "FLEURY MICHON",
+   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/cdi-chef-de-produit-senior-f-h-la-meilleraie-tillay-28425",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T21:51:40+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
+   "id": "8a465b135228",
+   "title": "Quality Assurance Technician - THG Manufacturing",
+   "company": "Thehutgroup",
+   "location": "Warrington",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/thehutgroup/quality-assurance-technician-thg-manufacturing-warrington-123540",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-11T15:55:23+00:00",
+   "first_seen": "2026-12-12T07:21:02.778572+00:00"
+  },
+  {
+   "id": "21f83b3adac2",
+   "title": "Lab Technician, Lab Operations",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-lab-operations-lausanne-131884",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-10T21:40:10+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "d94d15bf284d",
+   "title": "Mechanical / Mechatronics Engineer (Early Career), Hardware",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/mechanical-mechatronics-engineer-early-career-hardware-lausanne-330331",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-10T21:40:10+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "c58a99e525ad",
+   "title": "Senior Mechanical Engineer | Germany",
+   "company": "Kirbygroupengineering",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/senior-mechanical-engineer-germany-80418",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-11T03:55:20+00:00",
    "first_seen": "2026-12-11T13:05:33.299256+00:00"
   },
   {
@@ -1249,24 +1327,6 @@
    ],
    "posted": "2026-12-09T03:55:21+00:00",
    "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "b6d69cd4c81b",
-   "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Zurich, Zürich, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-315070",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T15:31:26+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
   },
   {
    "id": "98514eac6db5",
@@ -1593,24 +1653,6 @@
    "first_seen": "2026-12-06T01:23:36.694992+00:00"
   },
   {
-   "id": "d733d51564df",
-   "title": "CDI - CHEF DE PRODUIT CHAINE ET TRAME HOMME (H/F)",
-   "company": "JACQUEMUS",
-   "location": "Paris HQ, Île de France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-chaine-et-trame-homme-h-f-paris-hq-ile-de-france-107405",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-05T03:07:27+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
    "id": "bb443ec3023e",
    "title": "Senior Ground Control Station Technician – RF & Systems Integration (All Genders)",
    "company": "Skdse",
@@ -1627,96 +1669,6 @@
    ],
    "posted": "2026-12-05T06:55:19+00:00",
    "first_seen": "2026-12-05T18:33:43.600313+00:00"
-  },
-  {
-   "id": "93b9cf558f7b",
-   "title": "Stage - Chef de projet événementiel",
-   "company": "Pennylane SAS",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/stage-chef-de-projet-evenementiel-paris-170426",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-04T18:40:21+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
-   "id": "7445f7651308",
-   "title": "Mobile Campervan Technician – Amsterdam & Rotterdam (m/f/d)",
-   "company": "Roadsurfer",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/roadsurfer/mobile-campervan-technician-amsterdam-rotterdam-amstelveen-204956",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-05T00:40:17+00:00",
-   "first_seen": "2026-12-05T05:32:27.046138+00:00"
-  },
-  {
-   "id": "212af94df11b",
-   "title": "Assistent/in der Hoteldirektion – Management & Hotelkoordination (m/w/d)",
-   "company": "Parkhotel Engelsburg",
-   "location": "Recklinghausen",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.com/jobs/companies/parkhotel-engelsburg/assistent-in-der-hoteldirektion-management-hotelkoordination-recklinghausen-459722",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-04T14:31:09+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
-   "id": "418fc99bdb57",
-   "title": "Assistant.e chef de projet marketing F/H/NB - The Orchard - stage",
-   "company": "sonymusicentertainment",
-   "location": "Europe, Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sonymusicentertainment/assistante-chef-de-projet-marketing-b-the-orchard-stage-europe-paris-259114",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-04T12:55:16+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
-  },
-  {
-   "id": "15458f254446",
-   "title": "IT Warehouse Onsite Engineer, IT",
-   "company": "Vinteden",
-   "location": "Saint-Martin-de-Crau",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.fr/jobs/companies/vinteden/it-warehouse-onsite-engineer-it-saint-martin-de-crau-52322",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-04T09:55:15+00:00",
-   "first_seen": "2026-12-04T22:16:04.471837+00:00"
   }
  ],
  "expired": {
@@ -2049,6 +2001,20 @@
   "21ee49e02c52": "2026-12-11T13:05:33.299256+00:00",
   "3afb43c3a4c3": "2026-12-11T13:05:33.299256+00:00",
   "9078d87c78bd": "2026-12-11T13:05:33.299256+00:00",
-  "ea0d9406e0ff": "2026-12-11T13:05:33.299256+00:00"
+  "ea0d9406e0ff": "2026-12-11T13:05:33.299256+00:00",
+  "54f8f7a51bea": "2026-12-12T07:21:02.778572+00:00",
+  "004bdd85883b": "2026-12-12T07:21:02.778572+00:00",
+  "cabe7c6e59ff": "2026-12-12T07:21:02.778572+00:00",
+  "2a8cc956660f": "2026-12-12T07:21:02.778572+00:00",
+  "3d9a3f54d4c1": "2026-12-12T07:21:02.778572+00:00",
+  "688933eccded": "2026-12-12T07:21:02.778572+00:00",
+  "27a636a2d8ad": "2026-12-12T07:21:02.778572+00:00",
+  "b6d69cd4c81b": "2026-12-12T07:21:02.778572+00:00",
+  "d733d51564df": "2026-12-12T07:21:02.778572+00:00",
+  "93b9cf558f7b": "2026-12-12T07:21:02.778572+00:00",
+  "7445f7651308": "2026-12-12T07:21:02.778572+00:00",
+  "212af94df11b": "2026-12-12T07:21:02.778572+00:00",
+  "418fc99bdb57": "2026-12-12T07:21:02.778572+00:00",
+  "15458f254446": "2026-12-12T07:21:02.778572+00:00"
  }
 }
