@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:14:26.578944+00:00",
+ "updated": "2026-12-16T04:37:19.817601+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -108,46 +108,6 @@
    "first_seen": "2026-12-13T19:39:53.206110+00:00"
   },
   {
-   "id": "6b35ab8e5628",
-   "title": "Senior Automation Engineer, Device Farms",
-   "company": "Supercell",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Agriculture & Farm",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-384828",
-   "source": "Arbeitnow",
-   "score": 82,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-13T18:40:11+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "1ee8f85eb784",
-   "title": "Aircraft Maintenance Engineer EASA B1 (Français/Deutsche)",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/aircraft-maintenance-engineer-easa-b1-francais-deutsche-basel-238786",
-   "source": "Arbeitnow",
-   "score": 82,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T15:31:27+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
    "id": "351c19d97d33",
    "title": "Senior Mechanical Engineer  (f/m/d)",
    "company": "eleQtron GmbH",
@@ -183,63 +143,6 @@
    ],
    "posted": "2026-12-12T00:40:19+00:00",
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
-  },
-  {
-   "id": "bb9d2b896cc8",
-   "title": "Assembly Technician",
-   "company": "Se3",
-   "location": "Undisclosed test site 35km from Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/assembly-technician-erding-82059",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T03:40:22+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
-  },
-  {
-   "id": "0ecd0804a1d0",
-   "title": "Founding Drone & Avionics Technician",
-   "company": "Se3",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/founding-drone-avionics-technician-munich-35626",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T03:40:22+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
-  },
-  {
-   "id": "468b4ce6c994",
-   "title": "Student Placement: Broadcast Production Systems Operator 2027/28",
-   "company": "Hawkeyeinnovations",
-   "location": "UK Based with Global Travel",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hawkeyeinnovations/student-placement-broadcast-production-systems-operator-2027-28-london-422591",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T15:40:23+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
   },
   {
    "id": "8b21824da14f",
@@ -394,44 +297,6 @@
    "first_seen": "2026-12-13T19:39:53.206110+00:00"
   },
   {
-   "id": "cdb45d737020",
-   "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
-   "company": "Nebius",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.ch/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-116235",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T09:55:17+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "ccbeac25d5ae",
-   "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
-   "company": "Nebius",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-amsterdam-245459",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T09:55:18+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
    "id": "e5828cf82a6d",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -544,96 +409,6 @@
    ],
    "posted": "2026-12-11T18:40:13+00:00",
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
-  },
-  {
-   "id": "060e2d6b1c74",
-   "title": "Closed Procedure: Senior Account Director - Strategic Account in Maritime Logistics for SITA",
-   "company": "Sound People BV",
-   "location": "Hamburg, Hamburg, Duitsland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/sound-people-bv/closed-procedure-senior-account-director-strategic-account-in-maritime-logistics-for-sita-hamburg-87891",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T00:31:35+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
-  },
-  {
-   "id": "71256d7e1530",
-   "title": "Lead Mechanical sector nuclear (m/f)",
-   "company": "T.E.S",
-   "location": "Bridgwater , Somerset, Royaume-Uni",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tes/lead-mechanical-sector-nuclear-m-f-bridgwater-282947",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T06:31:17+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
-  },
-  {
-   "id": "8fb2a7e1e7e7",
-   "title": "Mechanical Technician – Maritime / USV",
-   "company": "Uforce",
-   "location": "United Kingdom",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/uforce/mechanical-technician-maritime-usv-united-kingdom-128876",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T15:40:29+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "a44cde0c253d",
-   "title": "Production Technician – Maritime / USV",
-   "company": "Uforce",
-   "location": "United Kingdom",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/uforce/production-technician-maritime-usv-united-kingdom-27036",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T15:40:29+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "8a777d35e4bf",
-   "title": "Fahrer/In - Teilzeit / Minijob / Werkstudent [M|W|D]",
-   "company": "Steamulation Jobs",
-   "location": "Lohr am Main",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Driving & Transport",
-   "url": "https://www.arbeitnow.com/jobs/companies/steamulation-jobs/fahrer-in-teilzeit-minijob-werkstudent-mwd-lohr-am-main-55496",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T12:20:08+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
   },
   {
    "id": "5c125d5ba533",
@@ -1176,78 +951,6 @@
    "first_seen": "2026-12-15T07:14:26.578944+00:00"
   },
   {
-   "id": "3e4c3330bd43",
-   "title": "Ingénieur Avionique Senior (EASA B2) - Maintenance Lourde",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-avionique-senior-easa-b2-maintenance-lourde-basel-140523",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-15T00:31:38+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "3f024110ba62",
-   "title": "Ingénieur Aéronautique (EASA B1) - Maintenance Lourde",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-aeronautique-easa-b1-maintenance-lourde-basel-73971",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-15T00:31:38+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "9d02fef41e4d",
-   "title": "Senior Data Warehouse Pentaho / Engineer (76085)",
-   "company": "IQ Plus AG",
-   "location": "Zürich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-data-warehouse-pentaho-engineer-76085-zurich-146244",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-14T11:30:49+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "7525b05f5b25",
-   "title": "Chief Information Security Officer (CISO)",
-   "company": "Itility B.V.",
-   "location": "Eindhoven, Noord-Brabant, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/chief-information-security-officer-ciso-eindhoven-58369",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-14T12:31:29+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
    "id": "bbb227467f38",
    "title": "Schweißer/ Konstruktionsmechaniker/ Schlosser (m/w/d) als Teamleiter im Bereich Anarbeitung Metall- und Anlagenbau Freital in Vollzeit",
    "company": "VEAXO Unternehmensgruppe",
@@ -1335,6 +1038,222 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-14T18:17:26+00:00",
+   "first_seen": "2026-12-15T07:14:26.578944+00:00"
+  },
+  {
+   "id": "78541967d5b6",
+   "title": "Fleet Reliability and Maintenance Working Student",
+   "company": "Qwello.eu",
+   "location": "Munich, Bavaria",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/qwelloeu/fleet-reliability-and-maintenance-working-student-munich-bavaria-374854",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-15T18:27:30+00:00",
+   "first_seen": "2026-12-16T04:37:19.817601+00:00"
+  },
+  {
+   "id": "c379027cfbfb",
+   "title": "Data Center Technician (m/f/d)",
+   "company": "CBRE Global Workplace Solutions / Data Center Solutions",
+   "location": "Hanau",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/data-center-technician-hanau-66150",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-15T17:00:46+00:00",
+   "first_seen": "2026-12-16T04:37:19.817601+00:00"
+  },
+  {
+   "id": "15b90d729a3b",
+   "title": "Senior Data Scientist - Agricultural Commodities",
+   "company": "Quberesearchandtechnologies",
+   "location": "Geneva",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Agriculture & Farm",
+   "url": "https://www.arbeitnow.ch/jobs/companies/quberesearchandtechnologies/senior-data-scientist-agricultural-commodities-geneva-286725",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-15T12:55:18+00:00",
+   "first_seen": "2026-12-16T04:37:19.817601+00:00"
+  },
+  {
+   "id": "34ab58174da3",
+   "title": "Microfluidic Chip Production Technician",
+   "company": "Rivercell",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/rivercell/microfluidic-chip-production-technician-paris-469318",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-15T15:40:22+00:00",
+   "first_seen": "2026-12-16T04:37:19.817601+00:00"
+  },
+  {
+   "id": "1d2e0e7f8eeb",
+   "title": "SAP Logistics Consultant",
+   "company": "Accenture",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/accenture/sap-logistics-consultant-berlin-377291",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-15T07:30:43+00:00",
+   "first_seen": "2026-12-16T04:37:19.817601+00:00"
+  },
+  {
+   "id": "c2e89c5b1a3f",
+   "title": "Chef d'équipe Paysagiste H/F",
+   "company": "E-Consullting RH",
+   "location": "Samer, Hauts-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/e-consullting-rh/chef-dequipe-paysagiste-h-f-samer-7214",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-15T12:51:32+00:00",
+   "first_seen": "2026-12-16T04:37:19.817601+00:00"
+  },
+  {
+   "id": "cdb45d737020",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
+   "company": "Nebius",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.ch/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-116235",
+   "source": "Arbeitnow",
+   "score": 35,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr"
+   ],
+   "posted": "2026-12-12T09:55:17+00:00",
+   "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "ccbeac25d5ae",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
+   "company": "Nebius",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-amsterdam-245459",
+   "source": "Arbeitnow",
+   "score": 35,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr"
+   ],
+   "posted": "2026-12-12T09:55:18+00:00",
+   "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "3e4c3330bd43",
+   "title": "Ingénieur Avionique Senior (EASA B2) - Maintenance Lourde",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-avionique-senior-easa-b2-maintenance-lourde-basel-140523",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-15T00:31:38+00:00",
+   "first_seen": "2026-12-15T07:14:26.578944+00:00"
+  },
+  {
+   "id": "3f024110ba62",
+   "title": "Ingénieur Aéronautique (EASA B1) - Maintenance Lourde",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-aeronautique-easa-b1-maintenance-lourde-basel-73971",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-15T00:31:38+00:00",
+   "first_seen": "2026-12-15T07:14:26.578944+00:00"
+  },
+  {
+   "id": "9d02fef41e4d",
+   "title": "Senior Data Warehouse Pentaho / Engineer (76085)",
+   "company": "IQ Plus AG",
+   "location": "Zürich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-data-warehouse-pentaho-engineer-76085-zurich-146244",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-14T11:30:49+00:00",
+   "first_seen": "2026-12-15T07:14:26.578944+00:00"
+  },
+  {
+   "id": "7525b05f5b25",
+   "title": "Chief Information Security Officer (CISO)",
+   "company": "Itility B.V.",
+   "location": "Eindhoven, Noord-Brabant, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/chief-information-security-officer-ciso-eindhoven-58369",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-14T12:31:29+00:00",
    "first_seen": "2026-12-15T07:14:26.578944+00:00"
   },
   {
@@ -1806,114 +1725,6 @@
    "first_seen": "2026-12-09T08:56:06.219202+00:00"
   },
   {
-   "id": "98514eac6db5",
-   "title": "Head of Logistics - France (H/F)",
-   "company": "Auto1Group",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/head-of-logistics-france-h-f-78724",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T18:55:25+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "66be8b974231",
-   "title": "Electronics Assembly Technician",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/electronics-assembly-technician-paris-312954",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T18:40:21+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "a15234b762f9",
-   "title": "Gimbal Test & Validation Technician",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/gimbal-test-validation-technician-paris-192676",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T18:40:21+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "1edadf357483",
-   "title": "Mechanical Engineer - Composite Structures",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/mechanical-engineer-composite-structures-lausanne-499797",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T18:40:21+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "7bf1efe0041e",
-   "title": "Assembly Mechanic",
-   "company": "Robin Radar",
-   "location": "Delft",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/assembly-mechanic-the-hague-32063",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T15:40:30+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
-   "id": "91d29effb10c",
-   "title": "Medewerker Smart Factory Logistics",
-   "company": "RocketSourcers B.V.",
-   "location": "Almere, Flevoland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/rocketsourcers-bv/medewerker-smart-factory-logistics-almere-42878",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T15:31:23+00:00",
-   "first_seen": "2026-12-08T21:39:52.389753+00:00"
-  },
-  {
    "id": "2e2d0839ad16",
    "title": "Cdd - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
    "company": "JACQUEMUS",
@@ -1930,60 +1741,6 @@
    ],
    "posted": "2026-12-09T00:07:13+00:00",
    "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "25fc99e8fc9c",
-   "title": "Chef d'Equipe de Production H/F",
-   "company": "RH Partners",
-   "location": "Montaigu, Pays de la Loire, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/chef-dequipe-de-production-h-f-montaigu-78937",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T06:31:20+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
-  },
-  {
-   "id": "4af8c7cd1d29",
-   "title": "Métreur Poseur futur Chef d'équipe (68) H/F",
-   "company": "UNAFERM",
-   "location": "Haut-Rhin, Grand Est, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-68-h-f-haut-rhin-372113",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T00:31:41+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
-  },
-  {
-   "id": "fa160d27d493",
-   "title": "Teamleider Warehouse GEODIS Venlo",
-   "company": "GEODIS Benelux",
-   "location": "Venlo, Limburg, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/geodis-benelux/teamleider-warehouse-geodis-venlo-433814",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-08T03:31:17+00:00",
-   "first_seen": "2026-12-08T09:18:01.432060+00:00"
   },
   {
    "id": "ab3bbcb21a2e",
@@ -2368,6 +2125,25 @@
   "be6e9dc6ac82": "2026-12-15T07:14:26.578944+00:00",
   "72cda146368b": "2026-12-15T07:14:26.578944+00:00",
   "bbe17537f724": "2026-12-15T07:14:26.578944+00:00",
-  "a75311ef4270": "2026-12-15T07:14:26.578944+00:00"
+  "a75311ef4270": "2026-12-15T07:14:26.578944+00:00",
+  "6b35ab8e5628": "2026-12-16T04:37:19.817601+00:00",
+  "1ee8f85eb784": "2026-12-16T04:37:19.817601+00:00",
+  "bb9d2b896cc8": "2026-12-16T04:37:19.817601+00:00",
+  "0ecd0804a1d0": "2026-12-16T04:37:19.817601+00:00",
+  "468b4ce6c994": "2026-12-16T04:37:19.817601+00:00",
+  "060e2d6b1c74": "2026-12-16T04:37:19.817601+00:00",
+  "71256d7e1530": "2026-12-16T04:37:19.817601+00:00",
+  "8fb2a7e1e7e7": "2026-12-16T04:37:19.817601+00:00",
+  "a44cde0c253d": "2026-12-16T04:37:19.817601+00:00",
+  "8a777d35e4bf": "2026-12-16T04:37:19.817601+00:00",
+  "98514eac6db5": "2026-12-16T04:37:19.817601+00:00",
+  "66be8b974231": "2026-12-16T04:37:19.817601+00:00",
+  "a15234b762f9": "2026-12-16T04:37:19.817601+00:00",
+  "1edadf357483": "2026-12-16T04:37:19.817601+00:00",
+  "7bf1efe0041e": "2026-12-16T04:37:19.817601+00:00",
+  "91d29effb10c": "2026-12-16T04:37:19.817601+00:00",
+  "25fc99e8fc9c": "2026-12-16T04:37:19.817601+00:00",
+  "4af8c7cd1d29": "2026-12-16T04:37:19.817601+00:00",
+  "fa160d27d493": "2026-12-16T04:37:19.817601+00:00"
  }
 }
