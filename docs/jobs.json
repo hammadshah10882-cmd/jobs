@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:37:19.817601+00:00",
+ "updated": "2026-12-16T15:44:06.450657+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -106,6 +106,26 @@
    ],
    "posted": "2026-12-13T15:40:12+00:00",
    "first_seen": "2026-12-13T19:39:53.206110+00:00"
+  },
+  {
+   "id": "b87fbf737edf",
+   "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
+   "company": "OnTarget Communications",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-heavy-maintenance-berlin-169061",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T12:20:08+00:00",
+   "first_seen": "2026-12-16T15:44:06.450657+00:00"
   },
   {
    "id": "351c19d97d33",
@@ -409,60 +429,6 @@
    ],
    "posted": "2026-12-11T18:40:13+00:00",
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
-  },
-  {
-   "id": "5c125d5ba533",
-   "title": "Lab Technician (f/m/d)",
-   "company": "Quantumdiamonds",
-   "location": "Munich HQ",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/lab-technician-munich-68358",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-08T21:40:09+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "6fd54d156174",
-   "title": "Lab Technician / Research Associate, Protein Expression & Purification",
-   "company": "Adaptyv",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/adaptyv/lab-technician-research-associate-protein-expression-purification-london-135808",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "1b3ff1733cb1",
-   "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
-   "company": "Adaptyv",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/adaptyv/lab-technician-research-associate-dna-molecular-biology-london-354479",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
   },
   {
    "id": "4edb32505f9c",
@@ -1077,42 +1043,6 @@
    "first_seen": "2026-12-16T04:37:19.817601+00:00"
   },
   {
-   "id": "15b90d729a3b",
-   "title": "Senior Data Scientist - Agricultural Commodities",
-   "company": "Quberesearchandtechnologies",
-   "location": "Geneva",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Agriculture & Farm",
-   "url": "https://www.arbeitnow.ch/jobs/companies/quberesearchandtechnologies/senior-data-scientist-agricultural-commodities-geneva-286725",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-15T12:55:18+00:00",
-   "first_seen": "2026-12-16T04:37:19.817601+00:00"
-  },
-  {
-   "id": "34ab58174da3",
-   "title": "Microfluidic Chip Production Technician",
-   "company": "Rivercell",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/rivercell/microfluidic-chip-production-technician-paris-469318",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-15T15:40:22+00:00",
-   "first_seen": "2026-12-16T04:37:19.817601+00:00"
-  },
-  {
    "id": "1d2e0e7f8eeb",
    "title": "SAP Logistics Consultant",
    "company": "Accenture",
@@ -1149,6 +1079,60 @@
    "first_seen": "2026-12-16T04:37:19.817601+00:00"
   },
   {
+   "id": "2a5f5c9b988d",
+   "title": "Data Warehouse & BI Developer",
+   "company": "Talmatch GmbH",
+   "location": "Zürich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/talmatch-gmbh/data-warehouse-bi-developer-zurich-26710",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T10:00:55+00:00",
+   "first_seen": "2026-12-16T15:44:06.450657+00:00"
+  },
+  {
+   "id": "512f9ee474a8",
+   "title": "Chief Information Security Officer (CISO)",
+   "company": "Cordaan",
+   "location": "Amsterdam, Noord-Holland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.nl/jobs/companies/cordaan/chief-information-security-officer-ciso-amsterdam-342929",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T06:31:56+00:00",
+   "first_seen": "2026-12-16T15:44:06.450657+00:00"
+  },
+  {
+   "id": "26e3f2cdbade",
+   "title": "Senior SAP® Logistics Consultant (m/w/d) – S/4HANA, Add-ons, KI-gestützte Entwicklung",
+   "company": "24-LOG GmbH",
+   "location": "Homeoffice",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/24-log-gmbh/remote-senior-sap-logistics-consultant-s-4hana-add-ons-ki-gestutzte-entwicklung-passau-367101",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T06:31:52+00:00",
+   "first_seen": "2026-12-16T15:44:06.450657+00:00"
+  },
+  {
    "id": "cdb45d737020",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -1183,6 +1167,42 @@
    ],
    "posted": "2026-12-12T09:55:18+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "15b90d729a3b",
+   "title": "Senior Data Scientist - Agricultural Commodities",
+   "company": "Quberesearchandtechnologies",
+   "location": "Geneva",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Agriculture & Farm",
+   "url": "https://www.arbeitnow.ch/jobs/companies/quberesearchandtechnologies/senior-data-scientist-agricultural-commodities-geneva-286725",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-15T12:55:18+00:00",
+   "first_seen": "2026-12-16T04:37:19.817601+00:00"
+  },
+  {
+   "id": "34ab58174da3",
+   "title": "Microfluidic Chip Production Technician",
+   "company": "Rivercell",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/rivercell/microfluidic-chip-production-technician-paris-469318",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-15T15:40:22+00:00",
+   "first_seen": "2026-12-16T04:37:19.817601+00:00"
   },
   {
    "id": "3e4c3330bd43",
@@ -1635,114 +1655,6 @@
    "first_seen": "2026-12-10T20:29:37.897861+00:00"
   },
   {
-   "id": "f8997c09d435",
-   "title": "Lab Technician / Research Associate, Developability",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-developability-lausanne-37954",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "d0e7d71de14a",
-   "title": "Lab Technician / Research Associate, Enzyme Assays",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-enzyme-assays-lausanne-401866",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "a78340e579e7",
-   "title": "Lab Technician / Research Associate, Protein Expression & Purification",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-protein-expression-purification-lausanne-452125",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "642d03d4e1a3",
-   "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-dna-molecular-biology-lausanne-264561",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-09T00:40:12+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "34a328e69e29",
-   "title": "Senior Maintenance & Reliability Manager (f/m/x)",
-   "company": "hellofresh",
-   "location": "Bleiswijk",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-maintenance-reliability-manager-bleiswijk-162291",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-09T03:55:21+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
-   "id": "2e2d0839ad16",
-   "title": "Cdd - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
-   "company": "JACQUEMUS",
-   "location": "Paris HQ, Île de France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdd-responsable-chef-de-produit-chaine-et-trame-femme-h-f-paris-hq-ile-de-france-114269",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-09T00:07:13+00:00",
-   "first_seen": "2026-12-09T08:56:06.219202+00:00"
-  },
-  {
    "id": "ab3bbcb21a2e",
    "title": "Enterprise Account Executive – Retail, Travel & Logistics (TTL)",
    "company": "UiPath",
@@ -2144,6 +2056,15 @@
   "91d29effb10c": "2026-12-16T04:37:19.817601+00:00",
   "25fc99e8fc9c": "2026-12-16T04:37:19.817601+00:00",
   "4af8c7cd1d29": "2026-12-16T04:37:19.817601+00:00",
-  "fa160d27d493": "2026-12-16T04:37:19.817601+00:00"
+  "fa160d27d493": "2026-12-16T04:37:19.817601+00:00",
+  "5c125d5ba533": "2026-12-16T15:44:06.450657+00:00",
+  "6fd54d156174": "2026-12-16T15:44:06.450657+00:00",
+  "1b3ff1733cb1": "2026-12-16T15:44:06.450657+00:00",
+  "f8997c09d435": "2026-12-16T15:44:06.450657+00:00",
+  "d0e7d71de14a": "2026-12-16T15:44:06.450657+00:00",
+  "a78340e579e7": "2026-12-16T15:44:06.450657+00:00",
+  "642d03d4e1a3": "2026-12-16T15:44:06.450657+00:00",
+  "34a328e69e29": "2026-12-16T15:44:06.450657+00:00",
+  "2e2d0839ad16": "2026-12-16T15:44:06.450657+00:00"
  }
 }
