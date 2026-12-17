@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:14:30.627078+00:00",
+ "updated": "2026-12-17T11:23:31.653010+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -146,6 +146,25 @@
    ],
    "posted": "2026-12-16T15:51:24+00:00",
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "4403b2f9923a",
+   "title": "Mechanical Analyses Engineer",
+   "company": "The Exploration Company",
+   "location": "Munich, Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mechanical-analyses-engineer-munich-339776",
+   "source": "Arbeitnow",
+   "score": 80,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T09:40:11+00:00",
+   "first_seen": "2026-12-17T11:23:31.653010+00:00"
   },
   {
    "id": "351c19d97d33",
@@ -1047,24 +1066,6 @@
    "first_seen": "2026-12-16T04:37:19.817601+00:00"
   },
   {
-   "id": "2a5f5c9b988d",
-   "title": "Data Warehouse & BI Developer",
-   "company": "Talmatch GmbH",
-   "location": "Zürich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/talmatch-gmbh/data-warehouse-bi-developer-zurich-26710",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T10:00:55+00:00",
-   "first_seen": "2026-12-16T15:44:06.450657+00:00"
-  },
-  {
    "id": "512f9ee474a8",
    "title": "Chief Information Security Officer (CISO)",
    "company": "Cordaan",
@@ -1227,6 +1228,78 @@
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
+   "id": "9aa61952de6d",
+   "title": "Werkstattprogrammierer (m/w/d) CNC-Fräsen",
+   "company": "FIBRO Rundtische GmbH",
+   "location": "Weinsberg, Baden-Württemberg, Deutschland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/fibro-rundtische-gmbh/werkstattprogrammierer-cnc-frasen-weinsberg-148404",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T09:31:47+00:00",
+   "first_seen": "2026-12-17T11:23:31.653010+00:00"
+  },
+  {
+   "id": "9070bc616c51",
+   "title": "Senior Sous Chef - 76 Dean Street",
+   "company": "Sohohouseco",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/sohohouseco/senior-sous-chef-76-dean-street-227608",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T06:55:16+00:00",
+   "first_seen": "2026-12-17T11:23:31.653010+00:00"
+  },
+  {
+   "id": "b7aec417691d",
+   "title": "STAGE - Chef de projet PMO F/H - Février 2027",
+   "company": "FLEURY MICHON",
+   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-chef-de-projet-pmo-f-h-fevrier-2027-la-meilleraie-tillay-413561",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T09:31:50+00:00",
+   "first_seen": "2026-12-17T11:23:31.653010+00:00"
+  },
+  {
+   "id": "941e51eb1284",
+   "title": "Industry Solutions Specialist, Construction - EMEA",
+   "company": "Mitti",
+   "location": "Manchester",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Construction",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/mitti/industry-solutions-specialist-construction-emea-manchester-481739",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T00:40:11+00:00",
+   "first_seen": "2026-12-17T11:23:31.653010+00:00"
+  },
+  {
    "id": "cdb45d737020",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -1261,6 +1334,24 @@
    ],
    "posted": "2026-12-12T09:55:18+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "2a5f5c9b988d",
+   "title": "Data Warehouse & BI Developer",
+   "company": "Talmatch GmbH",
+   "location": "Zürich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/talmatch-gmbh/data-warehouse-bi-developer-zurich-26710",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-16T10:00:55+00:00",
+   "first_seen": "2026-12-16T15:44:06.450657+00:00"
   },
   {
    "id": "15b90d729a3b",
