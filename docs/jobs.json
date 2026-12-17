@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:23:31.653010+00:00",
+ "updated": "2026-12-17T19:29:19.837674+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -128,6 +128,46 @@
    "first_seen": "2026-12-16T15:44:06.450657+00:00"
   },
   {
+   "id": "893d12de5344",
+   "title": "Senior Aircraft Engineer (EASA B1) - Heavy Maintenance",
+   "company": "OnTarget Communications",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/ontarget-communications/senior-aircraft-engineer-easa-b1-heavy-maintenance-berlin-48578",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T16:20:09+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "4ed2ee314246",
+   "title": "Senior Aircraft Engineer (EASA B1) - Heavy Maintenance",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-aircraft-engineer-easa-b1-heavy-maintenance-basel-449923",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T15:31:46+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
    "id": "41b3634237ef",
    "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
    "company": "OnTarget Communications",
@@ -137,12 +177,12 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-heavy-maintenance-basel-190860",
    "source": "Arbeitnow",
-   "score": 90,
+   "score": 82,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-16T15:51:24+00:00",
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
@@ -335,6 +375,25 @@
    ],
    "posted": "2026-12-16T15:55:22+00:00",
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "8798ee77265f",
+   "title": "Senior Manager, Mechanical Engineering",
+   "company": "Volta",
+   "location": "United Kingdom - Remote",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-manager-mechanical-engineering-london-48032",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T12:40:17+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
   },
   {
    "id": "2734e3a5df29",
@@ -1102,60 +1161,6 @@
    "first_seen": "2026-12-16T15:44:06.450657+00:00"
   },
   {
-   "id": "8f4a2b749b20",
-   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-   "company": "databricks",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.fr/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-paris-497320",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T18:55:20+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "01fe57c5a717",
-   "title": "Stage de découverte - Technique - Maintenance / Ingénierie /  Contrôle - Qualité",
-   "company": "Getlink",
-   "location": "Coquelles, Hauts-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-de-decouverte-technique-maintenance-ingenierie-controle-qualite-coquelles-35782",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T15:51:26+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "4dfca38a7cde",
-   "title": "Stage opérationnel - Technique - Maintenance / Ingénierie /  Contrôle - Qualité",
-   "company": "Getlink",
-   "location": "Coquelles, Hauts-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-operationnel-technique-maintenance-ingenierie-controle-qualite-coquelles-33547",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T15:51:26+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
    "id": "402b46a1753c",
    "title": "Teamleider | IHT & Volwassenenpsychiatrie Oss",
    "company": "GGZ Oost Brabant",
@@ -1300,6 +1305,78 @@
    "first_seen": "2026-12-17T11:23:31.653010+00:00"
   },
   {
+   "id": "4cec4af0e6a8",
+   "title": "Stage - Assistant.e Chef.fe de projet IT H/F",
+   "company": "AMI PARIS",
+   "location": "Paris, Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-cheffe-de-projet-it-h-f-paris-286290",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T12:51:22+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "5591d0e4730c",
+   "title": "Senior Data Warehouse Engineer / Pentaho Spezialist",
+   "company": "Coopers Group AG",
+   "location": "Zürich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-data-warehouse-engineer-pentaho-spezialist-zurich-257192",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T11:01:20+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "44cc6f294ad1",
+   "title": "Senior Mechanical Engineer (R&D Engineer)",
+   "company": "NX Filtration",
+   "location": "Hengelo, Overijssel, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nx-filtration/senior-mechanical-engineer-rd-engineer-hengelo-301076",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T12:51:27+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "33916131575f",
+   "title": "Senior Information Security Officer",
+   "company": "Avk",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/avk/senior-information-security-officer-london-76539",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T12:40:11+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
    "id": "cdb45d737020",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -1334,6 +1411,60 @@
    ],
    "posted": "2026-12-12T09:55:18+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "8f4a2b749b20",
+   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+   "company": "databricks",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.fr/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-paris-497320",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-16T18:55:20+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "01fe57c5a717",
+   "title": "Stage de découverte - Technique - Maintenance / Ingénierie /  Contrôle - Qualité",
+   "company": "Getlink",
+   "location": "Coquelles, Hauts-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-de-decouverte-technique-maintenance-ingenierie-controle-qualite-coquelles-35782",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-16T15:51:26+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "4dfca38a7cde",
+   "title": "Stage opérationnel - Technique - Maintenance / Ingénierie /  Contrôle - Qualité",
+   "company": "Getlink",
+   "location": "Coquelles, Hauts-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-operationnel-technique-maintenance-ingenierie-controle-qualite-coquelles-33547",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-16T15:51:26+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
    "id": "2a5f5c9b988d",
