@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:29:19.837674+00:00",
+ "updated": "2026-12-17T23:16:59.738694+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -47,26 +47,6 @@
   "Welding & Fabrication"
  ],
  "jobs": [
-  {
-   "id": "1c6e068dcd41",
-   "title": "Mechanical Engineer (Ground Support Equipment)",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineer-ground-support-equipment-germany-250078",
-   "source": "Arbeitnow",
-   "score": 90,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T03:40:15+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
   {
    "id": "2f5ba91de914",
    "title": "Senior Mechanical Engineer (Flight Structures) (m/f/d)",
@@ -244,25 +224,6 @@
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
   },
   {
-   "id": "8b21824da14f",
-   "title": "Senior Flight Test Operator",
-   "company": "Andurilindustries",
-   "location": "Llanbedr; London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-flight-test-operator-llanbedr-london-268787",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T12:55:24+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
    "id": "054ee29701bc",
    "title": "Senior Mechanical Engineer (All genders)",
    "company": "Skdse",
@@ -339,25 +300,6 @@
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
   },
   {
-   "id": "9d6db4571754",
-   "title": "Senior Mechanical Engineer",
-   "company": "CesiumAstro",
-   "location": "Munich, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T21:27:28+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
    "id": "1e9bd63859f5",
    "title": "Senior Propulsion Design Engineer - Thrust Chamber Assembly",
    "company": "isaraerospace",
@@ -394,6 +336,25 @@
    ],
    "posted": "2026-12-17T12:40:17+00:00",
    "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "9d6db4571754",
+   "title": "Senior Mechanical Engineer",
+   "company": "CesiumAstro",
+   "location": "Munich, Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505",
+   "source": "Arbeitnow",
+   "score": 42,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-16T21:27:28+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
    "id": "2734e3a5df29",
@@ -565,132 +526,6 @@
    ],
    "posted": "2026-12-11T18:40:13+00:00",
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
-  },
-  {
-   "id": "87511c269ea5",
-   "title": "Chief Information Security Officer (CISO) (m/f/d)",
-   "company": "Viessmann",
-   "location": "Munich Office",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.com/jobs/companies/viessmann/chief-information-security-officer-ciso-munich-433424",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T18:40:13+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
-   "id": "3627698f5f88",
-   "title": "Chef d'équipe logistique (H/F)",
-   "company": "Teampicnic",
-   "location": "Moissy-Cramayel, Seine-et-Marne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/teampicnic/chef-dequipe-logistique-h-f-moissy-cramayel-seine-et-marne-155282",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T15:55:28+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
-   "id": "b49901fa8370",
-   "title": "Mechanical Design Engineer",
-   "company": "Manugy GmbH",
-   "location": "Cologne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/manugy-gmbh/mechanical-design-engineer-cologne-77524",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T17:17:25+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
-   "id": "b6fafec9e43a",
-   "title": "Senior Mechanical Engineer, Reliability",
-   "company": "ionq",
-   "location": "Oxford",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ionq/senior-mechanical-engineer-reliability-oxford-281903",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T12:55:25+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
-   "id": "b44db13691ee",
-   "title": "Staff Mechanical Product Engineer (Platform)",
-   "company": "Andurilindustries",
-   "location": "Sydney, Australia",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/staff-mechanical-product-engineer-platform-sydney-australia-311358",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T12:55:24+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
-   "id": "689bc75d85d9",
-   "title": "Regional Manager Maintenance & Repair (m/f/d) - North-East",
-   "company": "Roadsurfer",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/regional-manager-maintenance-repair-north-east-berlin-232098",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T06:40:15+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
-   "id": "594bb0cec05b",
-   "title": "Lagermitarbeiter (m/w/d)",
-   "company": "Pergolux",
-   "location": "Fulda Warehouse",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/pergolux/lagermitarbeiter-fulda-61018",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T06:40:14+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
   },
   {
    "id": "122e9c44eee1",
@@ -1161,24 +996,6 @@
    "first_seen": "2026-12-16T15:44:06.450657+00:00"
   },
   {
-   "id": "402b46a1753c",
-   "title": "Teamleider | IHT & Volwassenenpsychiatrie Oss",
-   "company": "GGZ Oost Brabant",
-   "location": "Oss, Noord-Brabant, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Care & Support",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/teamleider-iht-volwassenenpsychiatrie-oss-137723",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T21:31:50+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
    "id": "273101069dfb",
    "title": "Afstudeerstage Predictive Maintenance",
    "company": "Friday Recruitment",
@@ -1377,6 +1194,78 @@
    "first_seen": "2026-12-17T19:29:19.837674+00:00"
   },
   {
+   "id": "21f83b3adac2",
+   "title": "Lab Technician, Lab Operations",
+   "company": "Adaptyv",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-lab-operations-lausanne-487101",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T21:40:16+00:00",
+   "first_seen": "2026-12-11T13:05:33.299256+00:00"
+  },
+  {
+   "id": "bc40c51ca262",
+   "title": "Mechanical Engineer - Equipment Engineering",
+   "company": "Proxima Fusion GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/mechanical-engineer-equipment-engineering-munich-14760",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T21:40:18+00:00",
+   "first_seen": "2026-12-17T23:16:59.738694+00:00"
+  },
+  {
+   "id": "b27446920679",
+   "title": "Enterprise Account Executive - Construction",
+   "company": "Xyz Reality",
+   "location": "London Office",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Construction",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/enterprise-account-executive-construction-london-81980",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T21:40:19+00:00",
+   "first_seen": "2026-12-17T23:16:59.738694+00:00"
+  },
+  {
+   "id": "abde60a47d32",
+   "title": "Red Team Operator (junior - senior)",
+   "company": "Northwave Cyber Security",
+   "location": "Utrecht, Utrecht, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/red-team-operator-junior-senior-utrecht-306929",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-17T18:31:29+00:00",
+   "first_seen": "2026-12-17T23:16:59.738694+00:00"
+  },
+  {
    "id": "cdb45d737020",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -1411,6 +1300,24 @@
    ],
    "posted": "2026-12-12T09:55:18+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "402b46a1753c",
+   "title": "Teamleider | IHT & Volwassenenpsychiatrie Oss",
+   "company": "GGZ Oost Brabant",
+   "location": "Oss, Noord-Brabant, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Care & Support",
+   "url": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/teamleider-iht-volwassenenpsychiatrie-oss-137723",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-16T21:31:50+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
    "id": "8f4a2b749b20",
@@ -1845,24 +1752,6 @@
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
   },
   {
-   "id": "21f83b3adac2",
-   "title": "Lab Technician, Lab Operations",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-lab-operations-lausanne-131884",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-10T21:40:10+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
    "id": "d94d15bf284d",
    "title": "Mechanical / Mechatronics Engineer (Early Career), Hardware",
    "company": "Adaptyv",
@@ -1897,42 +1786,6 @@
    ],
    "posted": "2026-12-11T03:55:20+00:00",
    "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "7f1ab2560b05",
-   "title": "Alternance Assistant(e) Chef(fe) de Projet SEO - H/F",
-   "company": "PIXALIONE",
-   "location": "Paris, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pixalione/alternance-assistante-cheffe-de-projet-seo-h-f-paris-45254",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-10T12:31:21+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
-  },
-  {
-   "id": "677d89796abf",
-   "title": "Stage Warehouse & Logistics",
-   "company": "Weeztix BV",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/weeztix-bv/stage-warehouse-logistics-amsterdam-338447",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-10T00:31:30+00:00",
-   "first_seen": "2026-12-10T20:29:37.897861+00:00"
   },
   {
    "id": "ab3bbcb21a2e",
@@ -2352,6 +2205,17 @@
   "c63267b33027": "2026-12-17T01:14:30.627078+00:00",
   "e9e478c8a1e5": "2026-12-17T01:14:30.627078+00:00",
   "e926600d10f4": "2026-12-17T01:14:30.627078+00:00",
-  "d5aa200e6127": "2026-12-17T01:14:30.627078+00:00"
+  "d5aa200e6127": "2026-12-17T01:14:30.627078+00:00",
+  "1c6e068dcd41": "2026-12-17T23:16:59.738694+00:00",
+  "8b21824da14f": "2026-12-17T23:16:59.738694+00:00",
+  "87511c269ea5": "2026-12-17T23:16:59.738694+00:00",
+  "3627698f5f88": "2026-12-17T23:16:59.738694+00:00",
+  "b49901fa8370": "2026-12-17T23:16:59.738694+00:00",
+  "b6fafec9e43a": "2026-12-17T23:16:59.738694+00:00",
+  "b44db13691ee": "2026-12-17T23:16:59.738694+00:00",
+  "689bc75d85d9": "2026-12-17T23:16:59.738694+00:00",
+  "594bb0cec05b": "2026-12-17T23:16:59.738694+00:00",
+  "7f1ab2560b05": "2026-12-17T23:16:59.738694+00:00",
+  "677d89796abf": "2026-12-17T23:16:59.738694+00:00"
  }
 }
