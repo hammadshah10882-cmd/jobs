@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:44:06.450657+00:00",
+ "updated": "2026-12-17T01:14:30.627078+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -126,6 +126,26 @@
    ],
    "posted": "2026-12-16T12:20:08+00:00",
    "first_seen": "2026-12-16T15:44:06.450657+00:00"
+  },
+  {
+   "id": "41b3634237ef",
+   "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-heavy-maintenance-basel-190860",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T15:51:24+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
    "id": "351c19d97d33",
@@ -258,6 +278,44 @@
    ],
    "posted": "2026-12-12T09:55:17+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "9d6db4571754",
+   "title": "Senior Mechanical Engineer",
+   "company": "CesiumAstro",
+   "location": "Munich, Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T21:27:28+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "1e9bd63859f5",
+   "title": "Senior Propulsion Design Engineer - Thrust Chamber Assembly",
+   "company": "isaraerospace",
+   "location": "Parsdorf, Bavaria",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-propulsion-design-engineer-thrust-chamber-assembly-parsdorf-bavaria-487143",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T15:55:22+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
    "id": "2734e3a5df29",
@@ -429,96 +487,6 @@
    ],
    "posted": "2026-12-11T18:40:13+00:00",
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
-  },
-  {
-   "id": "4edb32505f9c",
-   "title": "Fleischer (m/w/d) als Abteilungsleitung",
-   "company": "Edeka Frauen",
-   "location": "Glückstadt",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Food Processing",
-   "url": "https://www.arbeitnow.com/jobs/companies/edeka-frauen/fleischer-als-abteilungsleitung-gluckstadt-311184",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T10:31:32+00:00",
-   "first_seen": "2026-12-10T00:29:55.190322+00:00"
-  },
-  {
-   "id": "5b502136e5fb",
-   "title": "C005590 Data Centre Technician (NS) - MON 21 Dec",
-   "company": "Emw",
-   "location": "Ulm, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/emw/c005590-data-centre-technician-ns-mon-21-dec-ulm-400075",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T09:20:10+00:00",
-   "first_seen": "2026-12-10T00:29:55.190322+00:00"
-  },
-  {
-   "id": "d563a9aeb76a",
-   "title": "Warehouse Associate - Cambridge",
-   "company": "Deliveroo",
-   "location": "Cambridge - Clifton Road (Hop)",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/warehouse-associate-cambridge-14526",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T15:40:12+00:00",
-   "first_seen": "2026-12-10T00:29:55.190322+00:00"
-  },
-  {
-   "id": "c63267b33027",
-   "title": "Sicherheitsmitarbeiter  (m/w/d) Teamleiter",
-   "company": "WWD Dienstleistung GmbH",
-   "location": "Mainz",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.com/jobs/companies/wwd-dienstleistung-gmbh/sicherheitsmitarbeiter-teamleiter-mainz-171558",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T08:20:09+00:00",
-   "first_seen": "2026-12-10T00:29:55.190322+00:00"
-  },
-  {
-   "id": "e9e478c8a1e5",
-   "title": "Mechanical Build Engineer",
-   "company": "Circuithub",
-   "location": "Cambridge, UK",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/circuithub/mechanical-build-engineer-cambridge-21795",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-09T09:40:08+00:00",
-   "first_seen": "2026-12-10T00:29:55.190322+00:00"
   },
   {
    "id": "87511c269ea5",
@@ -1133,6 +1101,132 @@
    "first_seen": "2026-12-16T15:44:06.450657+00:00"
   },
   {
+   "id": "8f4a2b749b20",
+   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+   "company": "databricks",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.fr/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-paris-497320",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T18:55:20+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "01fe57c5a717",
+   "title": "Stage de découverte - Technique - Maintenance / Ingénierie /  Contrôle - Qualité",
+   "company": "Getlink",
+   "location": "Coquelles, Hauts-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-de-decouverte-technique-maintenance-ingenierie-controle-qualite-coquelles-35782",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T15:51:26+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "4dfca38a7cde",
+   "title": "Stage opérationnel - Technique - Maintenance / Ingénierie /  Contrôle - Qualité",
+   "company": "Getlink",
+   "location": "Coquelles, Hauts-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-operationnel-technique-maintenance-ingenierie-controle-qualite-coquelles-33547",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T15:51:26+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "402b46a1753c",
+   "title": "Teamleider | IHT & Volwassenenpsychiatrie Oss",
+   "company": "GGZ Oost Brabant",
+   "location": "Oss, Noord-Brabant, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Care & Support",
+   "url": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/teamleider-iht-volwassenenpsychiatrie-oss-137723",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T21:31:50+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "273101069dfb",
+   "title": "Afstudeerstage Predictive Maintenance",
+   "company": "Friday Recruitment",
+   "location": "Harderwijk, Gelderland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-predictive-maintenance-harderwijk-227386",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T21:31:50+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "d1b27599cbf3",
+   "title": "Afstudeerstage Maintenance Processen en Data",
+   "company": "Friday Recruitment",
+   "location": "Harderwijk, Gelderland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-maintenance-processen-en-data-harderwijk-492745",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T21:31:50+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "57fbea9433dd",
+   "title": "Chief Information Security Officer",
+   "company": "Ockto",
+   "location": "Naarden, Noord-Holland, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.nl/jobs/companies/ockto/chief-information-security-officer-naarden-254931",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-16T15:51:26+00:00",
+   "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
    "id": "cdb45d737020",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -1583,42 +1677,6 @@
    "first_seen": "2026-12-11T13:05:33.299256+00:00"
   },
   {
-   "id": "e926600d10f4",
-   "title": "STAGE - Chef de projet F/H - Février 2027",
-   "company": "FLEURY MICHON",
-   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-chef-de-projet-f-h-fevrier-2027-la-meilleraie-tillay-231931",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-09T21:51:40+00:00",
-   "first_seen": "2026-12-10T00:29:55.190322+00:00"
-  },
-  {
-   "id": "d5aa200e6127",
-   "title": "Chef D'équipe Logistique – Préparation F/H",
-   "company": "Hamelin",
-   "location": "Grentheville, Normandie, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hamelin/chef-dequipe-logistique-preparation-f-h-grentheville-119107",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-09T21:51:33+00:00",
-   "first_seen": "2026-12-10T00:29:55.190322+00:00"
-  },
-  {
    "id": "7f1ab2560b05",
    "title": "Alternance Assistant(e) Chef(fe) de Projet SEO - H/F",
    "company": "PIXALIONE",
@@ -2065,6 +2123,13 @@
   "a78340e579e7": "2026-12-16T15:44:06.450657+00:00",
   "642d03d4e1a3": "2026-12-16T15:44:06.450657+00:00",
   "34a328e69e29": "2026-12-16T15:44:06.450657+00:00",
-  "2e2d0839ad16": "2026-12-16T15:44:06.450657+00:00"
+  "2e2d0839ad16": "2026-12-16T15:44:06.450657+00:00",
+  "4edb32505f9c": "2026-12-17T01:14:30.627078+00:00",
+  "5b502136e5fb": "2026-12-17T01:14:30.627078+00:00",
+  "d563a9aeb76a": "2026-12-17T01:14:30.627078+00:00",
+  "c63267b33027": "2026-12-17T01:14:30.627078+00:00",
+  "e9e478c8a1e5": "2026-12-17T01:14:30.627078+00:00",
+  "e926600d10f4": "2026-12-17T01:14:30.627078+00:00",
+  "d5aa200e6127": "2026-12-17T01:14:30.627078+00:00"
  }
 }
