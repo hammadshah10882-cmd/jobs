@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:24:56.780622+00:00",
+ "updated": "2026-12-18T23:15:47.277587+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -336,6 +336,44 @@
    ],
    "posted": "2026-12-18T03:55:25+00:00",
    "first_seen": "2026-12-18T10:54:09.177478+00:00"
+  },
+  {
+   "id": "d96261a46ca5",
+   "title": "Engineering Manager, Guardian",
+   "company": "Openai",
+   "location": "London, UK",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/engineering-manager-guardian-london-348320",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T21:40:13+00:00",
+   "first_seen": "2026-12-18T23:15:47.277587+00:00"
+  },
+  {
+   "id": "2ec53b00a507",
+   "title": "Account Executive (Hotels)",
+   "company": "Lightspeedhq",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/lightspeedhq/account-executive-hotels-london-25832",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T18:40:14+00:00",
+   "first_seen": "2026-12-18T23:15:47.277587+00:00"
   },
   {
    "id": "9d6db4571754",
@@ -1192,6 +1230,60 @@
    ],
    "posted": "2026-12-18T12:55:20+00:00",
    "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "91e820bf4243",
+   "title": "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d)",
+   "company": "Ewor",
+   "location": "Duisburg",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-duisburg-221120",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T18:55:37+00:00",
+   "first_seen": "2026-12-18T23:15:47.277587+00:00"
+  },
+  {
+   "id": "ba2db6125326",
+   "title": "Mechanical QC Inspector | Germany",
+   "company": "Kirbygroupengineering",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/mechanical-qc-inspector-germany-20745",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T18:55:37+00:00",
+   "first_seen": "2026-12-18T23:15:47.277587+00:00"
+  },
+  {
+   "id": "0abae6390c9f",
+   "title": "Senior SAP Business Consultant Logistics & AI",
+   "company": "Aveniq AG",
+   "location": "Baden, Aargau, Schweiz",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/aveniq-ag/senior-sap-business-consultant-logistics-ai-baden-142149",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T21:31:36+00:00",
+   "first_seen": "2026-12-18T23:15:47.277587+00:00"
   },
   {
    "id": "cdb45d737020",
