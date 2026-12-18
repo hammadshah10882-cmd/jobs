@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:54:09.177478+00:00",
+ "updated": "2026-12-18T19:24:56.780622+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -137,12 +137,12 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-aircraft-engineer-easa-b1-heavy-maintenance-basel-449923",
    "source": "Arbeitnow",
-   "score": 90,
+   "score": 82,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-17T15:31:46+00:00",
    "first_seen": "2026-12-17T19:29:19.837674+00:00"
@@ -222,44 +222,6 @@
    ],
    "posted": "2026-12-12T00:40:19+00:00",
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
-  },
-  {
-   "id": "054ee29701bc",
-   "title": "Senior Mechanical Engineer (All genders)",
-   "company": "Skdse",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-mechanical-engineer-all-genders-berlin-447146",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-11T00:55:16+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "04c2400ca7ae",
-   "title": "Account Executive, Enterprise - Logistics & Transportation",
-   "company": "purestorage",
-   "location": "Remote",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-account-executive-enterprise-logistics-transportation-440288",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T21:55:21+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
   },
   {
    "id": "9024ddc66678",
@@ -564,150 +526,6 @@
    ],
    "posted": "2026-12-11T18:40:13+00:00",
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
-  },
-  {
-   "id": "122e9c44eee1",
-   "title": "Elektriker:in für Klimaanlagen (w/m/d)",
-   "company": "Enpal",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/elektrikerin-fur-klimaanlagen-berlin-170138",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-11T09:40:09+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "9cb5ec7bd97a",
-   "title": "Elektriker:in (w/m/d)",
-   "company": "Enpal",
-   "location": "Dortmund",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/elektrikerin-dortmund-480566",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-11T09:40:09+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "2c5e5ac818e7",
-   "title": "Stage - Assistant.e Chef de Produit Souliers, Sneakers et Autres Accessoires H/F",
-   "company": "AMI PARIS",
-   "location": "Paris, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-souliers-sneakers-et-autres-accessoires-h-f-paris-180956",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-11T09:31:21+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "7696e6402bc6",
-   "title": "Stage - Assistant.e Chef de Produit Maroquinerie et Accessoires Cuir H/F",
-   "company": "AMI PARIS",
-   "location": "Paris, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-maroquinerie-et-accessoires-cuir-h-f-paris-412934",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-11T09:31:21+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "0596b65f26f9",
-   "title": "Responsable Maintenance et Sécurité",
-   "company": "Bigblue",
-   "location": "Evreux",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/bigblue/responsable-maintenance-et-securite-evreux-490596",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-11T06:26:50+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "51866a10f406",
-   "title": "Développeur Full-Stack - Team Operator (H/F)",
-   "company": "WINAMAX",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.fr/jobs/companies/winamax/developpeur-full-stack-team-operator-h-f-paris-401049",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-11T06:26:49+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "3b9b1f337c7a",
-   "title": "Stage - Assistant(e) Chef(fe) de Produit - Cuir et Denim (H/F)",
-   "company": "Sezane 3",
-   "location": "Paris, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sezane-3/stage-assistante-cheffe-de-produit-cuir-et-denim-h-f-paris-48077",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T20:20:12+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "0d16c8d8834b",
-   "title": "Simulation and Control Engineer, Remote Maintenance",
-   "company": "Proxima Fusion GmbH",
-   "location": "Oxford",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/proxima-fusion-gmbh/simulation-and-control-engineer-remote-maintenance-oxford-116291",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-10T21:40:12+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
   },
   {
    "id": "8a465b135228",
@@ -1124,60 +942,6 @@
    "first_seen": "2026-12-17T11:23:31.653010+00:00"
   },
   {
-   "id": "4cec4af0e6a8",
-   "title": "Stage - Assistant.e Chef.fe de projet IT H/F",
-   "company": "AMI PARIS",
-   "location": "Paris, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-cheffe-de-projet-it-h-f-paris-286290",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T12:51:22+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
-  },
-  {
-   "id": "5591d0e4730c",
-   "title": "Senior Data Warehouse Engineer / Pentaho Spezialist",
-   "company": "Coopers Group AG",
-   "location": "Zürich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-data-warehouse-engineer-pentaho-spezialist-zurich-257192",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T11:01:20+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
-  },
-  {
-   "id": "44cc6f294ad1",
-   "title": "Senior Mechanical Engineer (R&D Engineer)",
-   "company": "NX Filtration",
-   "location": "Hengelo, Overijssel, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nx-filtration/senior-mechanical-engineer-rd-engineer-hengelo-301076",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T12:51:27+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
-  },
-  {
    "id": "33916131575f",
    "title": "Senior Information Security Officer",
    "company": "Avk",
@@ -1194,24 +958,6 @@
    ],
    "posted": "2026-12-17T12:40:11+00:00",
    "first_seen": "2026-12-17T19:29:19.837674+00:00"
-  },
-  {
-   "id": "21f83b3adac2",
-   "title": "Lab Technician, Lab Operations",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-lab-operations-lausanne-487101",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T21:40:16+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
   },
   {
    "id": "bc40c51ca262",
@@ -1247,24 +993,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-17T21:40:19+00:00",
-   "first_seen": "2026-12-17T23:16:59.738694+00:00"
-  },
-  {
-   "id": "abde60a47d32",
-   "title": "Red Team Operator (junior - senior)",
-   "company": "Northwave Cyber Security",
-   "location": "Utrecht, Utrecht, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/red-team-operator-junior-senior-utrecht-306929",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T18:31:29+00:00",
    "first_seen": "2026-12-17T23:16:59.738694+00:00"
   },
   {
@@ -1340,6 +1068,132 @@
    "first_seen": "2026-12-18T10:54:09.177478+00:00"
   },
   {
+   "id": "c19d9de44e6b",
+   "title": "Director, Global Logistics Standards",
+   "company": "hellofresh",
+   "location": "Berlin, Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-global-logistics-standards-berlin-berlin-146212",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T15:55:23+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "941e0a9b4362",
+   "title": "Director, Global Logistics Standards",
+   "company": "hellofresh",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/director-global-logistics-standards-london-223007",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T15:55:24+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "2ec868b696eb",
+   "title": "Cleaning Operative",
+   "company": "Hargreaves Lansdown",
+   "location": "Bristol",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Cleaning & Laundry",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/cleaning-operative-bristol-443121",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T12:40:17+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "cc390de1a721",
+   "title": "Director, Global Logistics Standards",
+   "company": "hellofresh",
+   "location": "Paris, Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hellofresh/director-global-logistics-standards-paris-paris-42303",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T15:55:24+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "5e88a8adbae4",
+   "title": "Métreur Poseur futur Chef d'équipe H/F (68)",
+   "company": "UNAFERM",
+   "location": "Haut-Rhin, Grand Est, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-h-f-68-haut-rhin-450",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T15:31:37+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "d38f5dcc0e2e",
+   "title": "Director, Global Logistics Standards",
+   "company": "hellofresh",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/director-global-logistics-standards-amsterdam-250545",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T15:55:24+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "740dabaae523",
+   "title": "Working Student Mechanical Engineering - Drone Defense (m/w/d)",
+   "company": "Alpineeagle",
+   "location": "Karlsruhe, Baden-Württemberg",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/working-student-mechanical-engineering-drone-defense-karlsruhe-baden-wurttemberg-436129",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T12:55:20+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
    "id": "cdb45d737020",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -1374,6 +1228,78 @@
    ],
    "posted": "2026-12-12T09:55:18+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "4cec4af0e6a8",
+   "title": "Stage - Assistant.e Chef.fe de projet IT H/F",
+   "company": "AMI PARIS",
+   "location": "Paris, Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-cheffe-de-projet-it-h-f-paris-286290",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-17T12:51:22+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "5591d0e4730c",
+   "title": "Senior Data Warehouse Engineer / Pentaho Spezialist",
+   "company": "Coopers Group AG",
+   "location": "Zürich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-data-warehouse-engineer-pentaho-spezialist-zurich-257192",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-17T11:01:20+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "44cc6f294ad1",
+   "title": "Senior Mechanical Engineer (R&D Engineer)",
+   "company": "NX Filtration",
+   "location": "Hengelo, Overijssel, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nx-filtration/senior-mechanical-engineer-rd-engineer-hengelo-301076",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-17T12:51:27+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "abde60a47d32",
+   "title": "Red Team Operator (junior - senior)",
+   "company": "Northwave Cyber Security",
+   "location": "Utrecht, Utrecht, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/red-team-operator-junior-senior-utrecht-306929",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-17T18:31:29+00:00",
+   "first_seen": "2026-12-17T23:16:59.738694+00:00"
   },
   {
    "id": "9aa61952de6d",
@@ -1808,24 +1734,6 @@
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
   },
   {
-   "id": "8bee1a145e8f",
-   "title": "Senior Data Warehouse Engineer – Pentaho",
-   "company": "PROSTAFF Schweiz GmbH",
-   "location": "Zürich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-data-warehouse-engineer-pentaho-zurich-466687",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-11T10:31:15+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
    "id": "c1027fe20035",
    "title": "IT Support Technician (f/m/d)",
    "company": "Applike Group",
@@ -1860,42 +1768,6 @@
    ],
    "posted": "2026-12-11T21:51:40+00:00",
    "first_seen": "2026-12-12T07:21:02.778572+00:00"
-  },
-  {
-   "id": "d94d15bf284d",
-   "title": "Mechanical / Mechatronics Engineer (Early Career), Hardware",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/mechanical-mechatronics-engineer-early-career-hardware-lausanne-330331",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-10T21:40:10+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
-  },
-  {
-   "id": "c58a99e525ad",
-   "title": "Senior Mechanical Engineer | Germany",
-   "company": "Kirbygroupengineering",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/senior-mechanical-engineer-germany-80418",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-11T03:55:20+00:00",
-   "first_seen": "2026-12-11T13:05:33.299256+00:00"
   },
   {
    "id": "ab3bbcb21a2e",
@@ -2326,6 +2198,20 @@
   "689bc75d85d9": "2026-12-17T23:16:59.738694+00:00",
   "594bb0cec05b": "2026-12-17T23:16:59.738694+00:00",
   "7f1ab2560b05": "2026-12-17T23:16:59.738694+00:00",
-  "677d89796abf": "2026-12-17T23:16:59.738694+00:00"
+  "677d89796abf": "2026-12-17T23:16:59.738694+00:00",
+  "054ee29701bc": "2026-12-18T19:24:56.780622+00:00",
+  "04c2400ca7ae": "2026-12-18T19:24:56.780622+00:00",
+  "122e9c44eee1": "2026-12-18T19:24:56.780622+00:00",
+  "9cb5ec7bd97a": "2026-12-18T19:24:56.780622+00:00",
+  "2c5e5ac818e7": "2026-12-18T19:24:56.780622+00:00",
+  "7696e6402bc6": "2026-12-18T19:24:56.780622+00:00",
+  "0596b65f26f9": "2026-12-18T19:24:56.780622+00:00",
+  "51866a10f406": "2026-12-18T19:24:56.780622+00:00",
+  "3b9b1f337c7a": "2026-12-18T19:24:56.780622+00:00",
+  "0d16c8d8834b": "2026-12-18T19:24:56.780622+00:00",
+  "21f83b3adac2": "2026-12-18T19:24:56.780622+00:00",
+  "8bee1a145e8f": "2026-12-18T19:24:56.780622+00:00",
+  "d94d15bf284d": "2026-12-18T19:24:56.780622+00:00",
+  "c58a99e525ad": "2026-12-18T19:24:56.780622+00:00"
  }
 }
