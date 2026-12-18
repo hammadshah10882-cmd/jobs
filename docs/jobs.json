@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:30:24.723624+00:00",
+ "updated": "2026-12-18T10:54:09.177478+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -177,11 +177,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mechanical-analyses-engineer-munich-339776",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-17T09:40:11+00:00",
    "first_seen": "2026-12-17T11:23:31.653010+00:00"
@@ -336,6 +336,44 @@
    ],
    "posted": "2026-12-17T12:40:17+00:00",
    "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "84764abfaf6f",
+   "title": "Factory Software Integration Engineering Intern (April - September 2027)",
+   "company": "Rivianvw.tech",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/factory-software-integration-engineering-intern-april-september-2027-berlin-279845",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T09:40:11+00:00",
+   "first_seen": "2026-12-18T10:54:09.177478+00:00"
+  },
+  {
+   "id": "e14a51ae0a1d",
+   "title": "Data Center Warehouse Specialist",
+   "company": "Nebius",
+   "location": "Harlow",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/data-center-warehouse-specialist-harlow-465263",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T03:55:25+00:00",
+   "first_seen": "2026-12-18T10:54:09.177478+00:00"
   },
   {
    "id": "9d6db4571754",
@@ -1050,24 +1088,6 @@
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
-   "id": "9aa61952de6d",
-   "title": "Werkstattprogrammierer (m/w/d) CNC-Fräsen",
-   "company": "FIBRO Rundtische GmbH",
-   "location": "Weinsberg, Baden-Württemberg, Deutschland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/fibro-rundtische-gmbh/werkstattprogrammierer-cnc-frasen-weinsberg-148404",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T09:31:47+00:00",
-   "first_seen": "2026-12-17T11:23:31.653010+00:00"
-  },
-  {
    "id": "9070bc616c51",
    "title": "Senior Sous Chef - 76 Dean Street",
    "company": "Sohohouseco",
@@ -1083,24 +1103,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-17T06:55:16+00:00",
-   "first_seen": "2026-12-17T11:23:31.653010+00:00"
-  },
-  {
-   "id": "b7aec417691d",
-   "title": "STAGE - Chef de projet PMO F/H - Février 2027",
-   "company": "FLEURY MICHON",
-   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-chef-de-projet-pmo-f-h-fevrier-2027-la-meilleraie-tillay-413561",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T09:31:50+00:00",
    "first_seen": "2026-12-17T11:23:31.653010+00:00"
   },
   {
@@ -1284,6 +1286,60 @@
    "first_seen": "2026-12-18T03:30:24.723624+00:00"
   },
   {
+   "id": "48e56ed22c0b",
+   "title": "Responsable Qualité Fruits et Légumes",
+   "company": "Teampicnic",
+   "location": "Paris, Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Agriculture & Farm",
+   "url": "https://www.arbeitnow.fr/jobs/companies/teampicnic/responsable-qualite-fruits-et-legumes-paris-paris-273190",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T06:55:25+00:00",
+   "first_seen": "2026-12-18T10:54:09.177478+00:00"
+  },
+  {
+   "id": "df7fbbf0a491",
+   "title": "Senior Logistics Consultant | Microsoft Dynamics 365 | AI",
+   "company": "Hsogroupbv",
+   "location": "Veenendaal",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/senior-logistics-consultant-microsoft-dynamics-365-ai-veenendaal-407230",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T06:55:22+00:00",
+   "first_seen": "2026-12-18T10:54:09.177478+00:00"
+  },
+  {
+   "id": "d604ce88e000",
+   "title": "Senior Linux Kernel Driver Engineer",
+   "company": "Fractile",
+   "location": "London, UK",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Driving & Transport",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fractile/senior-linux-kernel-driver-engineer-london-467410",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T03:40:18+00:00",
+   "first_seen": "2026-12-18T10:54:09.177478+00:00"
+  },
+  {
    "id": "cdb45d737020",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -1318,6 +1374,42 @@
    ],
    "posted": "2026-12-12T09:55:18+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "9aa61952de6d",
+   "title": "Werkstattprogrammierer (m/w/d) CNC-Fräsen",
+   "company": "FIBRO Rundtische GmbH",
+   "location": "Weinsberg, Baden-Württemberg, Deutschland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/fibro-rundtische-gmbh/werkstattprogrammierer-cnc-frasen-weinsberg-148404",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-17T09:31:47+00:00",
+   "first_seen": "2026-12-17T11:23:31.653010+00:00"
+  },
+  {
+   "id": "b7aec417691d",
+   "title": "STAGE - Chef de projet PMO F/H - Février 2027",
+   "company": "FLEURY MICHON",
+   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-chef-de-projet-pmo-f-h-fevrier-2027-la-meilleraie-tillay-413561",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-17T09:31:50+00:00",
+   "first_seen": "2026-12-17T11:23:31.653010+00:00"
   },
   {
    "id": "402b46a1753c",
