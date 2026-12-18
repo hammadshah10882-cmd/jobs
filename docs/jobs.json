@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:16:59.738694+00:00",
+ "updated": "2026-12-18T03:30:24.723624+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -1264,6 +1264,24 @@
    ],
    "posted": "2026-12-17T18:31:29+00:00",
    "first_seen": "2026-12-17T23:16:59.738694+00:00"
+  },
+  {
+   "id": "5a2e548430d9",
+   "title": "Technicien de Maintenance Junior (H/F)",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Orly",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/technicien-de-maintenance-junior-h-f-orly-23428",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T00:40:27+00:00",
+   "first_seen": "2026-12-18T03:30:24.723624+00:00"
   },
   {
    "id": "cdb45d737020",
