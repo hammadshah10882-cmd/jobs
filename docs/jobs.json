@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:58:33.647489+00:00",
+ "updated": "2026-12-19T22:41:11.390334+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -995,78 +995,6 @@
    "first_seen": "2026-12-18T19:24:56.780622+00:00"
   },
   {
-   "id": "0abae6390c9f",
-   "title": "Senior SAP Business Consultant Logistics & AI",
-   "company": "Aveniq AG",
-   "location": "Baden, Aargau, Schweiz",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/aveniq-ag/senior-sap-business-consultant-logistics-ai-baden-142149",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T21:31:36+00:00",
-   "first_seen": "2026-12-18T23:15:47.277587+00:00"
-  },
-  {
-   "id": "c4c5186fef5a",
-   "title": "C005823 Principal Technician (ICT Systems) (CTS) - THU 14 Jan",
-   "company": "Emw",
-   "location": "The Hague, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005823-principal-technician-ict-systems-cts-thu-14-jan-the-hague-169781",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T22:20:13+00:00",
-   "first_seen": "2026-12-19T03:26:27.115543+00:00"
-  },
-  {
-   "id": "56e04c8f4c20",
-   "title": "C005819 Principal Technician (ICT Systems) (NS) - TUE 12 Jan",
-   "company": "Emw",
-   "location": "The Hague, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005819-principal-technician-ict-systems-ns-tue-12-jan-the-hague-221031",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T22:20:13+00:00",
-   "first_seen": "2026-12-19T03:26:27.115543+00:00"
-  },
-  {
-   "id": "11ec055f3d16",
-   "title": "C005817 Principal Technician (ICT Systems) (NS) - THU 14 Jan",
-   "company": "Emw",
-   "location": "The Hague, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005817-principal-technician-ict-systems-ns-thu-14-jan-the-hague-477636",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T22:20:13+00:00",
-   "first_seen": "2026-12-19T03:26:27.115543+00:00"
-  },
-  {
    "id": "f6e41acf4d2d",
    "title": "Köln-Düsseldorf: Mechanical Assistant (M/W/D)",
    "company": "Roadsurfer",
@@ -1245,6 +1173,78 @@
    ],
    "posted": "2026-12-12T09:55:18+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "0abae6390c9f",
+   "title": "Senior SAP Business Consultant Logistics & AI",
+   "company": "Aveniq AG",
+   "location": "Baden, Aargau, Schweiz",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/aveniq-ag/senior-sap-business-consultant-logistics-ai-baden-142149",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T21:31:36+00:00",
+   "first_seen": "2026-12-18T23:15:47.277587+00:00"
+  },
+  {
+   "id": "c4c5186fef5a",
+   "title": "C005823 Principal Technician (ICT Systems) (CTS) - THU 14 Jan",
+   "company": "Emw",
+   "location": "The Hague, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005823-principal-technician-ict-systems-cts-thu-14-jan-the-hague-169781",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T22:20:13+00:00",
+   "first_seen": "2026-12-19T03:26:27.115543+00:00"
+  },
+  {
+   "id": "56e04c8f4c20",
+   "title": "C005819 Principal Technician (ICT Systems) (NS) - TUE 12 Jan",
+   "company": "Emw",
+   "location": "The Hague, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005819-principal-technician-ict-systems-ns-tue-12-jan-the-hague-221031",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T22:20:13+00:00",
+   "first_seen": "2026-12-19T03:26:27.115543+00:00"
+  },
+  {
+   "id": "11ec055f3d16",
+   "title": "C005817 Principal Technician (ICT Systems) (NS) - THU 14 Jan",
+   "company": "Emw",
+   "location": "The Hague, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005817-principal-technician-ict-systems-ns-thu-14-jan-the-hague-477636",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T22:20:13+00:00",
+   "first_seen": "2026-12-19T03:26:27.115543+00:00"
   },
   {
    "id": "c19d9de44e6b",
