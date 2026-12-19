@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:15:47.277587+00:00",
+ "updated": "2026-12-19T03:26:27.115543+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -1034,24 +1034,6 @@
    "first_seen": "2026-12-17T23:16:59.738694+00:00"
   },
   {
-   "id": "5a2e548430d9",
-   "title": "Technicien de Maintenance Junior (H/F)",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Orly",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/technicien-de-maintenance-junior-h-f-orly-23428",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T00:40:27+00:00",
-   "first_seen": "2026-12-18T03:30:24.723624+00:00"
-  },
-  {
    "id": "48e56ed22c0b",
    "title": "Responsable Qualité Fruits et Légumes",
    "company": "Teampicnic",
@@ -1286,6 +1268,60 @@
    "first_seen": "2026-12-18T23:15:47.277587+00:00"
   },
   {
+   "id": "c4c5186fef5a",
+   "title": "C005823 Principal Technician (ICT Systems) (CTS) - THU 14 Jan",
+   "company": "Emw",
+   "location": "The Hague, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005823-principal-technician-ict-systems-cts-thu-14-jan-the-hague-169781",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T22:20:13+00:00",
+   "first_seen": "2026-12-19T03:26:27.115543+00:00"
+  },
+  {
+   "id": "56e04c8f4c20",
+   "title": "C005819 Principal Technician (ICT Systems) (NS) - TUE 12 Jan",
+   "company": "Emw",
+   "location": "The Hague, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005819-principal-technician-ict-systems-ns-tue-12-jan-the-hague-221031",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T22:20:13+00:00",
+   "first_seen": "2026-12-19T03:26:27.115543+00:00"
+  },
+  {
+   "id": "11ec055f3d16",
+   "title": "C005817 Principal Technician (ICT Systems) (NS) - THU 14 Jan",
+   "company": "Emw",
+   "location": "The Hague, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005817-principal-technician-ict-systems-ns-thu-14-jan-the-hague-477636",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-18T22:20:13+00:00",
+   "first_seen": "2026-12-19T03:26:27.115543+00:00"
+  },
+  {
    "id": "cdb45d737020",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -1320,6 +1356,24 @@
    ],
    "posted": "2026-12-12T09:55:18+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "5a2e548430d9",
+   "title": "Technicien de Maintenance Junior (H/F)",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Orly",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/technicien-de-maintenance-junior-h-f-orly-23428",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T00:40:27+00:00",
+   "first_seen": "2026-12-18T03:30:24.723624+00:00"
   },
   {
    "id": "4cec4af0e6a8",
