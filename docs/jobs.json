@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:25:27.088044+00:00",
+ "updated": "2026-12-19T18:58:33.647489+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -959,24 +959,6 @@
    "first_seen": "2026-12-18T10:54:09.177478+00:00"
   },
   {
-   "id": "c19d9de44e6b",
-   "title": "Director, Global Logistics Standards",
-   "company": "hellofresh",
-   "location": "Berlin, Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-global-logistics-standards-berlin-berlin-146212",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T15:55:23+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
    "id": "941e0a9b4362",
    "title": "Director, Global Logistics Standards",
    "company": "hellofresh",
@@ -1011,114 +993,6 @@
    ],
    "posted": "2026-12-18T12:40:17+00:00",
    "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "cc390de1a721",
-   "title": "Director, Global Logistics Standards",
-   "company": "hellofresh",
-   "location": "Paris, Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hellofresh/director-global-logistics-standards-paris-paris-42303",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T15:55:24+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "5e88a8adbae4",
-   "title": "Métreur Poseur futur Chef d'équipe H/F (68)",
-   "company": "UNAFERM",
-   "location": "Haut-Rhin, Grand Est, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-h-f-68-haut-rhin-450",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T15:31:37+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "d38f5dcc0e2e",
-   "title": "Director, Global Logistics Standards",
-   "company": "hellofresh",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/director-global-logistics-standards-amsterdam-250545",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T15:55:24+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "740dabaae523",
-   "title": "Working Student Mechanical Engineering - Drone Defense (m/w/d)",
-   "company": "Alpineeagle",
-   "location": "Karlsruhe, Baden-Württemberg",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/working-student-mechanical-engineering-drone-defense-karlsruhe-baden-wurttemberg-436129",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T12:55:20+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "91e820bf4243",
-   "title": "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d)",
-   "company": "Ewor",
-   "location": "Duisburg",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-duisburg-221120",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T18:55:37+00:00",
-   "first_seen": "2026-12-18T23:15:47.277587+00:00"
-  },
-  {
-   "id": "ba2db6125326",
-   "title": "Mechanical QC Inspector | Germany",
-   "company": "Kirbygroupengineering",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/mechanical-qc-inspector-germany-20745",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T18:55:37+00:00",
-   "first_seen": "2026-12-18T23:15:47.277587+00:00"
   },
   {
    "id": "0abae6390c9f",
@@ -1319,6 +1193,24 @@
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
   },
   {
+   "id": "d101c7ae0cc4",
+   "title": "Account Executive, Logistics",
+   "company": "Altanaai",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/altanaai/account-executive-logistics-london-112803",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-19T15:55:28+00:00",
+   "first_seen": "2026-12-19T18:58:33.647489+00:00"
+  },
+  {
    "id": "cdb45d737020",
    "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
    "company": "Nebius",
@@ -1353,6 +1245,132 @@
    ],
    "posted": "2026-12-12T09:55:18+00:00",
    "first_seen": "2026-12-13T01:43:23.135676+00:00"
+  },
+  {
+   "id": "c19d9de44e6b",
+   "title": "Director, Global Logistics Standards",
+   "company": "hellofresh",
+   "location": "Berlin, Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-global-logistics-standards-berlin-berlin-146212",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T15:55:23+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "cc390de1a721",
+   "title": "Director, Global Logistics Standards",
+   "company": "hellofresh",
+   "location": "Paris, Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hellofresh/director-global-logistics-standards-paris-paris-42303",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T15:55:24+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "5e88a8adbae4",
+   "title": "Métreur Poseur futur Chef d'équipe H/F (68)",
+   "company": "UNAFERM",
+   "location": "Haut-Rhin, Grand Est, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-h-f-68-haut-rhin-450",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T15:31:37+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "d38f5dcc0e2e",
+   "title": "Director, Global Logistics Standards",
+   "company": "hellofresh",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/director-global-logistics-standards-amsterdam-250545",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T15:55:24+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "740dabaae523",
+   "title": "Working Student Mechanical Engineering - Drone Defense (m/w/d)",
+   "company": "Alpineeagle",
+   "location": "Karlsruhe, Baden-Württemberg",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/working-student-mechanical-engineering-drone-defense-karlsruhe-baden-wurttemberg-436129",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T12:55:20+00:00",
+   "first_seen": "2026-12-18T19:24:56.780622+00:00"
+  },
+  {
+   "id": "91e820bf4243",
+   "title": "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d)",
+   "company": "Ewor",
+   "location": "Duisburg",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-duisburg-221120",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T18:55:37+00:00",
+   "first_seen": "2026-12-18T23:15:47.277587+00:00"
+  },
+  {
+   "id": "ba2db6125326",
+   "title": "Mechanical QC Inspector | Germany",
+   "company": "Kirbygroupengineering",
+   "location": "",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/mechanical-qc-inspector-germany-20745",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-18T18:55:37+00:00",
+   "first_seen": "2026-12-18T23:15:47.277587+00:00"
   },
   {
    "id": "48e56ed22c0b",
