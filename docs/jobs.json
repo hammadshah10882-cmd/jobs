@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:41:11.390334+00:00",
+ "updated": "2026-12-20T03:06:26.313712+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -244,44 +244,6 @@
    "first_seen": "2026-12-17T11:23:31.653010+00:00"
   },
   {
-   "id": "351c19d97d33",
-   "title": "Senior Mechanical Engineer  (f/m/d)",
-   "company": "eleQtron GmbH",
-   "location": "Hamburg, Hamburg, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/eleqtron-gmbh/senior-mechanical-engineer-hamburg-258411",
-   "source": "Arbeitnow",
-   "score": 72,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T18:31:15+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "a5eac6966be0",
-   "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
-   "company": "Nebius",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-london-116869",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-12T09:55:17+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
    "id": "1e9bd63859f5",
    "title": "Senior Propulsion Design Engineer - Thrust Chamber Assembly",
    "company": "isaraerospace",
@@ -470,43 +432,6 @@
    ],
    "posted": "2026-12-13T12:40:11+00:00",
    "first_seen": "2026-12-13T19:39:53.206110+00:00"
-  },
-  {
-   "id": "e5828cf82a6d",
-   "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
-   "company": "Nebius",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-berlin-384694",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T09:55:17+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "9eaf4aaf1807",
-   "title": "Senior Mechanical Engineer",
-   "company": "Andurilindustries",
-   "location": "Sydney, Australia",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-mechanical-engineer-sydney-australia-109734",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-12T12:55:23+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
   },
   {
    "id": "06ecb577f3d5",
@@ -1139,42 +1064,6 @@
    "first_seen": "2026-12-19T18:58:33.647489+00:00"
   },
   {
-   "id": "cdb45d737020",
-   "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
-   "company": "Nebius",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.ch/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-116235",
-   "source": "Arbeitnow",
-   "score": 35,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr"
-   ],
-   "posted": "2026-12-12T09:55:17+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "ccbeac25d5ae",
-   "title": "Senior Software Developer: Inference Infrastructure (Token Factory) ",
-   "company": "Nebius",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-amsterdam-245459",
-   "source": "Arbeitnow",
-   "score": 35,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr"
-   ],
-   "posted": "2026-12-12T09:55:18+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
    "id": "0abae6390c9f",
    "title": "Senior SAP Business Consultant Logistics & AI",
    "company": "Aveniq AG",
@@ -1803,134 +1692,6 @@
    ],
    "posted": "2026-12-13T00:55:20+00:00",
    "first_seen": "2026-12-13T19:39:53.206110+00:00"
-  },
-  {
-   "id": "aae2ee605de5",
-   "title": "Logistics Specialist",
-   "company": "Andercore",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/andercore/logistics-specialist-berlin-223218",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T15:40:14+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "754649da8a51",
-   "title": "Stage (3 mois - JANVIER 2027) - Assistant.e Chef de Produit Maroquinerie et Accessoires Cuir H/F",
-   "company": "AMI PARIS",
-   "location": "Paris, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-3-mois-janvier-2027-assistante-chef-de-produit-maroquinerie-et-accessoires-cuir-h-f-paris-480109",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T15:31:34+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "02f8bc2a8858",
-   "title": "Design Mechanical Engineer (PEM Fuel Cell R&D)",
-   "company": "Eh Energy",
-   "location": "Nyon",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/design-mechanical-engineer-pem-fuel-cell-rd-nyon-43750",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T09:40:20+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "5e87cffc019c",
-   "title": "Polymechanic / Mechanical Technician (PEM Fuel Cell R&D)",
-   "company": "Eh Energy",
-   "location": "Nyon",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/polymechanic-mechanical-technician-pem-fuel-cell-rd-nyon-287514",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T09:40:20+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "cbfbfc9ed26d",
-   "title": "Working Student - Business Analyst Logistics",
-   "company": "Teampicnic",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-business-analyst-logistics-amsterdam-414076",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T12:55:34+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "23c013323869",
-   "title": "Stage Installateur",
-   "company": "VDK Groep B.V.",
-   "location": "Rijssen, Overijssel, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/stage-installateur-rijssen-489632",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-12T06:31:50+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
-  },
-  {
-   "id": "ab3bbcb21a2e",
-   "title": "Enterprise Account Executive – Retail, Travel & Logistics (TTL)",
-   "company": "UiPath",
-   "location": "Remote-Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/uipath/remote-enterprise-account-executive-retail-travel-logistics-ttl-470497",
-   "source": "Arbeitnow",
-   "score": 30,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)",
-    "Zubaan ki shart (German/Polish wagaira)"
-   ],
-   "posted": "2026-12-12T12:40:15+00:00",
-   "first_seen": "2026-12-13T01:43:23.135676+00:00"
   }
  ],
  "expired": {
@@ -2366,6 +2127,19 @@
   "8a465b135228": "2026-12-19T10:25:27.088044+00:00",
   "6f5514bcaa3b": "2026-12-19T10:25:27.088044+00:00",
   "c1027fe20035": "2026-12-19T10:25:27.088044+00:00",
-  "0ae83ee4bce2": "2026-12-19T10:25:27.088044+00:00"
+  "0ae83ee4bce2": "2026-12-19T10:25:27.088044+00:00",
+  "351c19d97d33": "2026-12-20T03:06:26.313712+00:00",
+  "a5eac6966be0": "2026-12-20T03:06:26.313712+00:00",
+  "e5828cf82a6d": "2026-12-20T03:06:26.313712+00:00",
+  "9eaf4aaf1807": "2026-12-20T03:06:26.313712+00:00",
+  "cdb45d737020": "2026-12-20T03:06:26.313712+00:00",
+  "ccbeac25d5ae": "2026-12-20T03:06:26.313712+00:00",
+  "aae2ee605de5": "2026-12-20T03:06:26.313712+00:00",
+  "754649da8a51": "2026-12-20T03:06:26.313712+00:00",
+  "02f8bc2a8858": "2026-12-20T03:06:26.313712+00:00",
+  "5e87cffc019c": "2026-12-20T03:06:26.313712+00:00",
+  "cbfbfc9ed26d": "2026-12-20T03:06:26.313712+00:00",
+  "23c013323869": "2026-12-20T03:06:26.313712+00:00",
+  "ab3bbcb21a2e": "2026-12-20T03:06:26.313712+00:00"
  }
 }
