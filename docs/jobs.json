@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:58:51.680786+00:00",
+ "updated": "2026-12-20T22:59:28.495703+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -48,46 +48,6 @@
  ],
  "jobs": [
   {
-   "id": "2f5ba91de914",
-   "title": "Senior Mechanical Engineer (Flight Structures) (m/f/d)",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/senior-mechanical-engineer-flight-structures-germany-210870",
-   "source": "Arbeitnow",
-   "score": 90,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-13T15:40:12+00:00",
-   "first_seen": "2026-12-13T19:39:53.206110+00:00"
-  },
-  {
-   "id": "d39b787f28d4",
-   "title": "Mechanical Design Engineer (m/f/d)",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-design-engineer-germany-425531",
-   "source": "Arbeitnow",
-   "score": 90,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-13T15:40:12+00:00",
-   "first_seen": "2026-12-13T19:39:53.206110+00:00"
-  },
-  {
    "id": "b87fbf737edf",
    "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
    "company": "OnTarget Communications",
@@ -126,6 +86,26 @@
    ],
    "posted": "2026-12-17T16:20:09+00:00",
    "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "9f8170680b33",
+   "title": "Logistics Coordinator",
+   "company": "Stealthrocketrystartup",
+   "location": "Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/logistics-coordinator-germany-26623",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-20T18:40:13+00:00",
+   "first_seen": "2026-12-20T22:59:28.495703+00:00"
   },
   {
    "id": "41b3634237ef",
@@ -374,81 +354,6 @@
    ],
    "posted": "2026-12-16T21:27:28+00:00",
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "2734e3a5df29",
-   "title": "Field Account Executive, Hotels",
-   "company": "Lightspeedhq",
-   "location": "Marseille",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/lightspeedhq/field-account-executive-hotels-marseille-293303",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-13T12:40:11+00:00",
-   "first_seen": "2026-12-13T19:39:53.206110+00:00"
-  },
-  {
-   "id": "99cdd6316f5e",
-   "title": "Field Account Executive, Hotels",
-   "company": "Lightspeedhq",
-   "location": "Lyon",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/lightspeedhq/field-account-executive-hotels-lyon-418883",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-13T12:40:11+00:00",
-   "first_seen": "2026-12-13T19:39:53.206110+00:00"
-  },
-  {
-   "id": "07e5b245be3b",
-   "title": "Field Account Executive, Hotels",
-   "company": "Lightspeedhq",
-   "location": "Bordeaux",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/lightspeedhq/field-account-executive-hotels-bordeaux-462846",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-13T12:40:11+00:00",
-   "first_seen": "2026-12-13T19:39:53.206110+00:00"
-  },
-  {
-   "id": "06ecb577f3d5",
-   "title": "Werkstudent Healthcare Logistics (m/w/d)",
-   "company": "Audibenehearcom",
-   "location": "Berlin, Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/audibenehearcom/werkstudent-healthcare-logistics-berlin-berlin-433768",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-13T12:55:18+00:00",
-   "first_seen": "2026-12-13T19:39:53.206110+00:00"
   },
   {
    "id": "063c18e61b5b",
@@ -935,6 +840,24 @@
    ],
    "posted": "2026-12-20T09:55:20+00:00",
    "first_seen": "2026-12-20T18:58:51.680786+00:00"
+  },
+  {
+   "id": "1c6939570f86",
+   "title": "Chef de projet Design - CDI Paris - Theodo Experience",
+   "company": "Theodo",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/chef-de-projet-design-cdi-paris-theodo-experience-204720",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-20T21:07:46+00:00",
+   "first_seen": "2026-12-20T22:59:28.495703+00:00"
   },
   {
    "id": "d101c7ae0cc4",
@@ -1639,24 +1562,6 @@
    "first_seen": "2026-12-15T07:14:26.578944+00:00"
   },
   {
-   "id": "e156ce85a5da",
-   "title": "Senior AV Technician",
-   "company": "Kinly",
-   "location": "London, England, United Kingdom",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/kinly/senior-av-technician-london-108122",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-13T15:31:26+00:00",
-   "first_seen": "2026-12-13T19:39:53.206110+00:00"
-  },
-  {
    "id": "4565093f2db1",
    "title": "Responsable Qualité Stock / Chef de project Stock - H/F/X (CDI)",
    "company": "Veepee",
@@ -1691,24 +1596,6 @@
    ],
    "posted": "2026-12-14T00:40:17+00:00",
    "first_seen": "2026-12-14T08:51:04.468608+00:00"
-  },
-  {
-   "id": "c19676a8374f",
-   "title": "Logistics Co-Founder / CTO (100 % remote) (m/f/d)",
-   "company": "Ewor",
-   "location": "Rotterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ewor/logistics-co-founder-cto-100-remote-rotterdam-248667",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-13T00:55:20+00:00",
-   "first_seen": "2026-12-13T19:39:53.206110+00:00"
   }
  ],
  "expired": {
@@ -2157,6 +2044,14 @@
   "5e87cffc019c": "2026-12-20T03:06:26.313712+00:00",
   "cbfbfc9ed26d": "2026-12-20T03:06:26.313712+00:00",
   "23c013323869": "2026-12-20T03:06:26.313712+00:00",
-  "ab3bbcb21a2e": "2026-12-20T03:06:26.313712+00:00"
+  "ab3bbcb21a2e": "2026-12-20T03:06:26.313712+00:00",
+  "2f5ba91de914": "2026-12-20T22:59:28.495703+00:00",
+  "d39b787f28d4": "2026-12-20T22:59:28.495703+00:00",
+  "2734e3a5df29": "2026-12-20T22:59:28.495703+00:00",
+  "99cdd6316f5e": "2026-12-20T22:59:28.495703+00:00",
+  "07e5b245be3b": "2026-12-20T22:59:28.495703+00:00",
+  "06ecb577f3d5": "2026-12-20T22:59:28.495703+00:00",
+  "e156ce85a5da": "2026-12-20T22:59:28.495703+00:00",
+  "c19676a8374f": "2026-12-20T22:59:28.495703+00:00"
  }
 }
