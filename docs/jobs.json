@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:31:21.217961+00:00",
+ "updated": "2026-12-20T18:58:51.680786+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -128,26 +128,6 @@
    "first_seen": "2026-12-17T19:29:19.837674+00:00"
   },
   {
-   "id": "4ed2ee314246",
-   "title": "Senior Aircraft Engineer (EASA B1) - Heavy Maintenance",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-aircraft-engineer-easa-b1-heavy-maintenance-basel-449923",
-   "source": "Arbeitnow",
-   "score": 82,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-17T15:31:46+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
-  },
-  {
    "id": "41b3634237ef",
    "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
    "company": "OnTarget Communications",
@@ -166,6 +146,25 @@
    ],
    "posted": "2026-12-16T15:51:24+00:00",
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
+  },
+  {
+   "id": "4ed2ee314246",
+   "title": "Senior Aircraft Engineer (EASA B1) - Heavy Maintenance",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-aircraft-engineer-easa-b1-heavy-maintenance-basel-449923",
+   "source": "Arbeitnow",
+   "score": 75,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr"
+   ],
+   "posted": "2026-12-17T15:31:46+00:00",
+   "first_seen": "2026-12-17T19:29:19.837674+00:00"
   },
   {
    "id": "e63e3c166e43",
@@ -920,6 +919,24 @@
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
   },
   {
+   "id": "3f032b6ca233",
+   "title": "Alternance Chef de Projet Social Media & Influence F/H",
+   "company": "wppmedia",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/wppmedia/alternance-chef-de-projet-social-media-influence-f-h-paris-356058",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-20T09:55:20+00:00",
+   "first_seen": "2026-12-20T18:58:51.680786+00:00"
+  },
+  {
    "id": "d101c7ae0cc4",
    "title": "Account Executive, Logistics",
    "company": "Altanaai",
@@ -929,10 +946,10 @@
    "field": "Warehouse & Logistics",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/altanaai/account-executive-logistics-london-112803",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-19T15:55:28+00:00",
    "first_seen": "2026-12-19T18:58:33.647489+00:00"
