@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:06:26.313712+00:00",
+ "updated": "2026-12-20T10:31:21.217961+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -177,11 +177,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/ait-electrical-harness-technician-munich-132150",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-19T03:40:15+00:00",
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
@@ -196,11 +196,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-cnc-machinist-dusseldorf-100392",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-19T03:40:15+00:00",
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
@@ -215,11 +215,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/ait-mechanical-engineer-lunar-lander-bordeaux-491773",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-19T03:40:15+00:00",
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
@@ -503,24 +503,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-15T03:31:29+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "d2e7c5c4bae4",
-   "title": "INTESCIA - Responsable commercial / Account Executive - Construction et BTP (H/F) - CDI",
-   "company": "INTESCIA GROUP",
-   "location": "Issy-les-Moulineaux, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intescia-group/intescia-responsable-commercial-account-executive-construction-et-btp-h-f-cdi-issy-les-moulineaux-195746",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-19T06:31:52+00:00",
    "first_seen": "2026-12-15T07:14:26.578944+00:00"
   },
   {
@@ -920,42 +902,6 @@
    "first_seen": "2026-12-18T19:24:56.780622+00:00"
   },
   {
-   "id": "f6e41acf4d2d",
-   "title": "Köln-Düsseldorf: Mechanical Assistant (M/W/D)",
-   "company": "Roadsurfer",
-   "location": "Köln-Düsseldorf",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/koln-dusseldorf-mechanical-assistant-dormagen-17419",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-19T03:40:14+00:00",
-   "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "8eb856fe16d8",
-   "title": "KÖLN-BONN - Mechanical Assistant (m/w/d)",
-   "company": "Roadsurfer",
-   "location": "Köln-Bonn",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/koln-bonn-mechanical-assistant-erftstadt-325061",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-19T03:40:14+00:00",
-   "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
    "id": "d6259b5f3dd0",
    "title": "Robotics Lab Technician",
    "company": "Lumaai",
@@ -971,78 +917,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-19T06:40:16+00:00",
-   "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "c875bd28fa2b",
-   "title": "Stage: Maintenance industrielle (F/H)",
-   "company": "HEMERIA",
-   "location": "Toulouse, Occitanie, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-maintenance-industrielle-f-h-toulouse-492681",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-19T06:31:52+00:00",
-   "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "36fedbd5a87d",
-   "title": "Implementation Manager / Chef.fe de Projet Déploiement Technique e-santé",
-   "company": "Lifen",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/lifen/implementation-manager-cheffe-de-projet-deploiement-technique-e-sante-paris-102324",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-19T03:40:17+00:00",
-   "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "2dd5aae70b89",
-   "title": "Assistant(E) Chef(Fe) De Projet Influence Stage Ou Alternance",
-   "company": "Biggie",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/biggie/assistante-cheffe-de-projet-influence-stage-ou-alternance-paris-282942",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-19T03:06:50+00:00",
-   "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "a01e603b26b2",
-   "title": "Service Desk Technician",
-   "company": "Mollie",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/mollie/service-desk-technician-amsterdam-206447",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-19T03:40:17+00:00",
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
   },
   {
@@ -1062,6 +936,132 @@
    ],
    "posted": "2026-12-19T15:55:28+00:00",
    "first_seen": "2026-12-19T18:58:33.647489+00:00"
+  },
+  {
+   "id": "d2e7c5c4bae4",
+   "title": "INTESCIA - Responsable commercial / Account Executive - Construction et BTP (H/F) - CDI",
+   "company": "INTESCIA GROUP",
+   "location": "Issy-les-Moulineaux, Île-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Construction",
+   "url": "https://www.arbeitnow.fr/jobs/companies/intescia-group/intescia-responsable-commercial-account-executive-construction-et-btp-h-f-cdi-issy-les-moulineaux-195746",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-19T06:31:52+00:00",
+   "first_seen": "2026-12-15T07:14:26.578944+00:00"
+  },
+  {
+   "id": "f6e41acf4d2d",
+   "title": "Köln-Düsseldorf: Mechanical Assistant (M/W/D)",
+   "company": "Roadsurfer",
+   "location": "Köln-Düsseldorf",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/koln-dusseldorf-mechanical-assistant-dormagen-17419",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-19T03:40:14+00:00",
+   "first_seen": "2026-12-19T10:25:27.088044+00:00"
+  },
+  {
+   "id": "8eb856fe16d8",
+   "title": "KÖLN-BONN - Mechanical Assistant (m/w/d)",
+   "company": "Roadsurfer",
+   "location": "Köln-Bonn",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/koln-bonn-mechanical-assistant-erftstadt-325061",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-19T03:40:14+00:00",
+   "first_seen": "2026-12-19T10:25:27.088044+00:00"
+  },
+  {
+   "id": "c875bd28fa2b",
+   "title": "Stage: Maintenance industrielle (F/H)",
+   "company": "HEMERIA",
+   "location": "Toulouse, Occitanie, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-maintenance-industrielle-f-h-toulouse-492681",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-19T06:31:52+00:00",
+   "first_seen": "2026-12-19T10:25:27.088044+00:00"
+  },
+  {
+   "id": "36fedbd5a87d",
+   "title": "Implementation Manager / Chef.fe de Projet Déploiement Technique e-santé",
+   "company": "Lifen",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/lifen/implementation-manager-cheffe-de-projet-deploiement-technique-e-sante-paris-102324",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-19T03:40:17+00:00",
+   "first_seen": "2026-12-19T10:25:27.088044+00:00"
+  },
+  {
+   "id": "2dd5aae70b89",
+   "title": "Assistant(E) Chef(Fe) De Projet Influence Stage Ou Alternance",
+   "company": "Biggie",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/biggie/assistante-cheffe-de-projet-influence-stage-ou-alternance-paris-282942",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-19T03:06:50+00:00",
+   "first_seen": "2026-12-19T10:25:27.088044+00:00"
+  },
+  {
+   "id": "a01e603b26b2",
+   "title": "Service Desk Technician",
+   "company": "Mollie",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/mollie/service-desk-technician-amsterdam-206447",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-19T03:40:17+00:00",
+   "first_seen": "2026-12-19T10:25:27.088044+00:00"
   },
   {
    "id": "0abae6390c9f",
