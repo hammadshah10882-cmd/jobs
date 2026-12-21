@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:29:22.922200+00:00",
+ "updated": "2026-12-21T12:31:06.964943+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -1560,42 +1560,6 @@
    ],
    "posted": "2026-12-14T12:31:29+00:00",
    "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "4565093f2db1",
-   "title": "Responsable Qualité Stock / Chef de project Stock - H/F/X (CDI)",
-   "company": "Veepee",
-   "location": "Mitry-Mory",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/veepee/responsable-qualite-stock-chef-de-project-stock-cdi-mitry-mory-439616",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-14T06:27:44+00:00",
-   "first_seen": "2026-12-14T08:51:04.468608+00:00"
-  },
-  {
-   "id": "2ef4e058f1d5",
-   "title": "Quantum Hardware Assembly Technician",
-   "company": "Quantware",
-   "location": "Delft",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/quantware/quantum-hardware-assembly-technician-delft-471233",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-14T00:40:17+00:00",
-   "first_seen": "2026-12-14T08:51:04.468608+00:00"
   }
  ],
  "expired": {
@@ -2052,6 +2016,8 @@
   "07e5b245be3b": "2026-12-20T22:59:28.495703+00:00",
   "06ecb577f3d5": "2026-12-20T22:59:28.495703+00:00",
   "e156ce85a5da": "2026-12-20T22:59:28.495703+00:00",
-  "c19676a8374f": "2026-12-20T22:59:28.495703+00:00"
+  "c19676a8374f": "2026-12-20T22:59:28.495703+00:00",
+  "4565093f2db1": "2026-12-21T12:31:06.964943+00:00",
+  "2ef4e058f1d5": "2026-12-21T12:31:06.964943+00:00"
  }
 }
