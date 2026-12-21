@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:31:06.964943+00:00",
+ "updated": "2026-12-21T22:19:47.633742+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -97,12 +97,12 @@
    "field": "Warehouse & Logistics",
    "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/logistics-coordinator-germany-26623",
    "source": "Arbeitnow",
-   "score": 90,
+   "score": 82,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-20T18:40:13+00:00",
    "first_seen": "2026-12-20T22:59:28.495703+00:00"
@@ -842,6 +842,78 @@
    "first_seen": "2026-12-20T18:58:51.680786+00:00"
   },
   {
+   "id": "5bed7d47fa68",
+   "title": "Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI",
+   "company": "OSCAR GmbH",
+   "location": "Cologne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.com/jobs/companies/oscar-gmbh/junior-data-engineer-schwerpunkt-data-warehouse-und-ki-cologne-370005",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-21T19:17:33+00:00",
+   "first_seen": "2026-12-21T22:19:47.633742+00:00"
+  },
+  {
+   "id": "4c65e9538c78",
+   "title": "Working Student (f/m/x) Robot Remote Operator",
+   "company": "Magazino GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-21T14:31:04+00:00",
+   "first_seen": "2026-12-21T22:19:47.633742+00:00"
+  },
+  {
+   "id": "fe2253c523df",
+   "title": "Werkstudent (w/m/x) Robot Remote Operator",
+   "company": "Magazino GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-21T14:31:03+00:00",
+   "first_seen": "2026-12-21T22:19:47.633742+00:00"
+  },
+  {
+   "id": "74085169d550",
+   "title": "Laboratory technician",
+   "company": "Orakl Oncology",
+   "location": "Villejuif",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/orakl-oncology/laboratory-technician-villejuif-149369",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-21T18:40:26+00:00",
+   "first_seen": "2026-12-21T22:19:47.633742+00:00"
+  },
+  {
    "id": "1c6939570f86",
    "title": "Chef de projet Design - CDI Paris - Theodo Experience",
    "company": "Theodo",
@@ -851,10 +923,10 @@
    "field": "Hospitality & Kitchen",
    "url": "https://www.arbeitnow.fr/jobs/companies/theodo/chef-de-projet-design-cdi-paris-theodo-experience-204720",
    "source": "Arbeitnow",
-   "score": 40,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-20T21:07:46+00:00",
    "first_seen": "2026-12-20T22:59:28.495703+00:00"
