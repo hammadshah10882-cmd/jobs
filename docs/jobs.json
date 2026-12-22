@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:19:47.633742+00:00",
+ "updated": "2026-12-22T05:03:18.979929+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -335,6 +335,25 @@
    ],
    "posted": "2026-12-18T18:40:14+00:00",
    "first_seen": "2026-12-18T23:15:47.277587+00:00"
+  },
+  {
+   "id": "58acbea3b25b",
+   "title": "Principal Product Manager, AI Software Factory",
+   "company": "gitlab",
+   "location": "Remote",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-principal-product-manager-ai-software-factory-154554",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-22T03:55:24+00:00",
+   "first_seen": "2026-12-22T05:03:18.979929+00:00"
   },
   {
    "id": "9d6db4571754",
@@ -912,6 +931,24 @@
    ],
    "posted": "2026-12-21T18:40:26+00:00",
    "first_seen": "2026-12-21T22:19:47.633742+00:00"
+  },
+  {
+   "id": "7b77afaade4c",
+   "title": "(Mid/Senior) Robotics or Mechatronics Technician/Engineer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/mid-senior-robotics-or-mechatronics-technician-engineer-munich-bavaria-399113",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-22T03:55:26+00:00",
+   "first_seen": "2026-12-22T05:03:18.979929+00:00"
   },
   {
    "id": "1c6939570f86",
