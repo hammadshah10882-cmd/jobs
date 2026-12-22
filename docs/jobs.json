@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:03:18.979929+00:00",
+ "updated": "2026-12-22T17:20:39.259106+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -373,150 +373,6 @@
    ],
    "posted": "2026-12-16T21:27:28+00:00",
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "063c18e61b5b",
-   "title": "Senior Mechanical Engineer (f/m/d)",
-   "company": "Focused",
-   "location": "Darmstadt, DE",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-mechanical-engineer-darmstadt-384960",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-14T21:40:10+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "23fcd555d05d",
-   "title": "Senior Mechanical Engineer – Design & Simulation (f/m/d)",
-   "company": "Focused",
-   "location": "Darmstadt, DE",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-mechanical-engineer-design-simulation-darmstadt-377899",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-14T21:40:10+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "d1fdbdc98d01",
-   "title": "Technicien de Maintenance IRVE / Field Engineer",
-   "company": "Fastned",
-   "location": "Remote job",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/fastned/remote-technicien-de-maintenance-irve-field-engineer-sud-est-60421",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-15T03:31:29+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "bbb227467f38",
-   "title": "Schweißer/ Konstruktionsmechaniker/ Schlosser (m/w/d) als Teamleiter im Bereich Anarbeitung Metall- und Anlagenbau Freital in Vollzeit",
-   "company": "VEAXO Unternehmensgruppe",
-   "location": "Freital, Sachsen, Deutschland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Welding & Fabrication",
-   "url": "https://www.arbeitnow.com/jobs/companies/veaxo-unternehmensgruppe/schweisser-konstruktionsmechaniker-schlosser-als-teamleiter-im-bereich-anarbeitung-metall-und-anlagenbau-freital-in-vollzeit-360763",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-14T18:31:23+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "644f8fd14cfd",
-   "title": "Geschäftsführender Gesellschafter Zerspanungstechnik CNC (m/w/d)",
-   "company": "WIEMEYER & partners",
-   "location": "Kiel",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/wiemeyer-partners/geschaftsfuhrender-gesellschafter-zerspanungstechnik-cnc-kiel-280730",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-14T17:00:52+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "e321836abd58",
-   "title": "Chef d'Équipe H/F",
-   "company": "RH Partners",
-   "location": "Saint-Martin-de-Crau, Provence-Alpes-Côte d'Azur, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/chef-dequipe-h-f-saint-martin-de-crau-434270",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-14T15:51:32+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "77be62a2ca0e",
-   "title": "Technicien de maintenance informatique (h/f)",
-   "company": "Prestinfo maintenance",
-   "location": "Caen",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/prestinfo-maintenance/technicien-de-maintenance-informatique-h-f-caen-46360",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-14T15:01:04+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "77bd2d067117",
-   "title": "Chef(fe) de projet R&D agroalimentaire - CDI",
-   "company": "Varachaux",
-   "location": "Wissous",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/varachaux/cheffe-de-projet-rd-agroalimentaire-cdi-wissous-476055",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-14T18:17:26+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
   },
   {
    "id": "78541967d5b6",
@@ -951,6 +807,96 @@
    "first_seen": "2026-12-22T05:03:18.979929+00:00"
   },
   {
+   "id": "4e1eac577ad8",
+   "title": "HANNOVER - Car Cleaner Tourism Industry (m/f/d)",
+   "company": "Roadsurfer",
+   "location": "Hannover",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Cleaning & Laundry",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-car-cleaner-tourism-industry-411670",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-22T15:40:19+00:00",
+   "first_seen": "2026-12-22T17:20:39.259106+00:00"
+  },
+  {
+   "id": "5a485cc003d6",
+   "title": "Mechanical Engineer, Reactor Systems (m/w/d)",
+   "company": "Starforge",
+   "location": "Munich (Garching)",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/starforge/mechanical-engineer-reactor-systems-munich-250360",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-22T12:40:13+00:00",
+   "first_seen": "2026-12-22T17:20:39.259106+00:00"
+  },
+  {
+   "id": "88e7b53b0654",
+   "title": "Mechanical Technician (m/w/d)",
+   "company": "Starforge",
+   "location": "Munich (Garching)",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/starforge/mechanical-technician-munich-81609",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-22T12:40:13+00:00",
+   "first_seen": "2026-12-22T17:20:39.259106+00:00"
+  },
+  {
+   "id": "f7f841c1ce74",
+   "title": "Senior Staff R&D Mechanical Engineer",
+   "company": "Sava.health",
+   "location": "London HQ",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/savahealth/senior-staff-rd-mechanical-engineer-london-230009",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-22T15:40:21+00:00",
+   "first_seen": "2026-12-22T17:20:39.259106+00:00"
+  },
+  {
+   "id": "a6d0e5ca2b00",
+   "title": "Workshop / Laboratory Technician",
+   "company": "Sava.health",
+   "location": "London HQ",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/savahealth/workshop-laboratory-technician-london-264823",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-22T15:40:21+00:00",
+   "first_seen": "2026-12-22T17:20:39.259106+00:00"
+  },
+  {
    "id": "1c6939570f86",
    "title": "Chef de projet Design - CDI Paris - Theodo Experience",
    "company": "Theodo",
@@ -985,24 +931,6 @@
    ],
    "posted": "2026-12-19T15:55:28+00:00",
    "first_seen": "2026-12-19T18:58:33.647489+00:00"
-  },
-  {
-   "id": "d2e7c5c4bae4",
-   "title": "INTESCIA - Responsable commercial / Account Executive - Construction et BTP (H/F) - CDI",
-   "company": "INTESCIA GROUP",
-   "location": "Issy-les-Moulineaux, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intescia-group/intescia-responsable-commercial-account-executive-construction-et-btp-h-f-cdi-issy-les-moulineaux-195746",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-19T06:31:52+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
   },
   {
    "id": "f6e41acf4d2d",
@@ -1597,78 +1525,6 @@
    ],
    "posted": "2026-12-15T15:40:22+00:00",
    "first_seen": "2026-12-16T04:37:19.817601+00:00"
-  },
-  {
-   "id": "3e4c3330bd43",
-   "title": "Ingénieur Avionique Senior (EASA B2) - Maintenance Lourde",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-avionique-senior-easa-b2-maintenance-lourde-basel-140523",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-15T00:31:38+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "3f024110ba62",
-   "title": "Ingénieur Aéronautique (EASA B1) - Maintenance Lourde",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-aeronautique-easa-b1-maintenance-lourde-basel-73971",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-15T00:31:38+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "9d02fef41e4d",
-   "title": "Senior Data Warehouse Pentaho / Engineer (76085)",
-   "company": "IQ Plus AG",
-   "location": "Zürich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-data-warehouse-pentaho-engineer-76085-zurich-146244",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-14T11:30:49+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
-  },
-  {
-   "id": "7525b05f5b25",
-   "title": "Chief Information Security Officer (CISO)",
-   "company": "Itility B.V.",
-   "location": "Eindhoven, Noord-Brabant, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/chief-information-security-officer-ciso-eindhoven-58369",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-14T12:31:29+00:00",
-   "first_seen": "2026-12-15T07:14:26.578944+00:00"
   }
  ],
  "expired": {
@@ -2127,6 +1983,19 @@
   "e156ce85a5da": "2026-12-20T22:59:28.495703+00:00",
   "c19676a8374f": "2026-12-20T22:59:28.495703+00:00",
   "4565093f2db1": "2026-12-21T12:31:06.964943+00:00",
-  "2ef4e058f1d5": "2026-12-21T12:31:06.964943+00:00"
+  "2ef4e058f1d5": "2026-12-21T12:31:06.964943+00:00",
+  "063c18e61b5b": "2026-12-22T17:20:39.259106+00:00",
+  "23fcd555d05d": "2026-12-22T17:20:39.259106+00:00",
+  "d1fdbdc98d01": "2026-12-22T17:20:39.259106+00:00",
+  "bbb227467f38": "2026-12-22T17:20:39.259106+00:00",
+  "644f8fd14cfd": "2026-12-22T17:20:39.259106+00:00",
+  "e321836abd58": "2026-12-22T17:20:39.259106+00:00",
+  "77be62a2ca0e": "2026-12-22T17:20:39.259106+00:00",
+  "77bd2d067117": "2026-12-22T17:20:39.259106+00:00",
+  "d2e7c5c4bae4": "2026-12-22T17:20:39.259106+00:00",
+  "3e4c3330bd43": "2026-12-22T17:20:39.259106+00:00",
+  "3f024110ba62": "2026-12-22T17:20:39.259106+00:00",
+  "9d02fef41e4d": "2026-12-22T17:20:39.259106+00:00",
+  "7525b05f5b25": "2026-12-22T17:20:39.259106+00:00"
  }
 }
