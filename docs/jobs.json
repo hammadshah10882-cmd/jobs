@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:57:09.555003+00:00",
+ "updated": "2026-12-23T20:22:07.904957+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -47,26 +47,6 @@
   "Welding & Fabrication"
  ],
  "jobs": [
-  {
-   "id": "b87fbf737edf",
-   "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
-   "company": "OnTarget Communications",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-heavy-maintenance-berlin-169061",
-   "source": "Arbeitnow",
-   "score": 90,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T12:20:08+00:00",
-   "first_seen": "2026-12-16T15:44:06.450657+00:00"
-  },
   {
    "id": "893d12de5344",
    "title": "Senior Aircraft Engineer (EASA B1) - Heavy Maintenance",
@@ -375,25 +355,6 @@
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
   },
   {
-   "id": "c111eb50b45e",
-   "title": "EMEA Logistics and Fulfillment Manager",
-   "company": "Ouster",
-   "location": "Europe | Netherland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ouster/emea-logistics-and-fulfillment-manager-europe-netherland-95954",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-22T18:40:17+00:00",
-   "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
    "id": "adb906bcde7d",
    "title": "Tennis Systems Operator",
    "company": "Hawkeyeinnovations",
@@ -410,6 +371,25 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-22T18:40:12+00:00",
+   "first_seen": "2026-12-23T00:05:29.431686+00:00"
+  },
+  {
+   "id": "c111eb50b45e",
+   "title": "EMEA Logistics and Fulfillment Manager",
+   "company": "Ouster",
+   "location": "Europe | Netherland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/ouster/emea-logistics-and-fulfillment-manager-europe-netherland-95954",
+   "source": "Arbeitnow",
+   "score": 42,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-22T18:40:17+00:00",
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
   },
   {
@@ -430,42 +410,6 @@
    ],
    "posted": "2026-12-16T21:27:28+00:00",
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "512f9ee474a8",
-   "title": "Chief Information Security Officer (CISO)",
-   "company": "Cordaan",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/cordaan/chief-information-security-officer-ciso-amsterdam-342929",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T06:31:56+00:00",
-   "first_seen": "2026-12-16T15:44:06.450657+00:00"
-  },
-  {
-   "id": "26e3f2cdbade",
-   "title": "Senior SAP® Logistics Consultant (m/w/d) – S/4HANA, Add-ons, KI-gestützte Entwicklung",
-   "company": "24-LOG GmbH",
-   "location": "Homeoffice",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/24-log-gmbh/remote-senior-sap-logistics-consultant-s-4hana-add-ons-ki-gestutzte-entwicklung-passau-367101",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T06:31:52+00:00",
-   "first_seen": "2026-12-16T15:44:06.450657+00:00"
   },
   {
    "id": "273101069dfb",
@@ -934,6 +878,96 @@
    ],
    "posted": "2026-12-23T03:31:51+00:00",
    "first_seen": "2026-12-23T11:57:09.555003+00:00"
+  },
+  {
+   "id": "38044ccb31c9",
+   "title": "Werkstudent (m/w/d)  als Fahrer / Chauffeur der Geschäftsführung",
+   "company": "60 seconds to napoli Holding GmbH",
+   "location": "Dortmund, Nordrhein-Westfalen, Deutschland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Driving & Transport",
+   "url": "https://www.arbeitnow.com/jobs/companies/60-seconds-to-napoli-holding-gmbh/werkstudent-als-fahrer-chauffeur-der-geschaftsfuhrung-dortmund-4658",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T12:32:00+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
+  },
+  {
+   "id": "af5edf4f927d",
+   "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
+   "company": "Imnoo AG",
+   "location": "Remote job",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T18:31:30+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
+  },
+  {
+   "id": "5dd739170584",
+   "title": "(Senior) Software Engineer – Logistics",
+   "company": "Brack.Alltron AG",
+   "location": "Mägenwil, Aargau, Schweiz",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/senior-software-engineer-logistics-magenwil-40332",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T15:31:34+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
+  },
+  {
+   "id": "030fb477761a",
+   "title": "Chief Information Security Officer (CISO)",
+   "company": "Yellowtail Conclusion",
+   "location": "Naarden, Noord-Holland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/chief-information-security-officer-ciso-naarden-459829",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T18:31:36+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
+  },
+  {
+   "id": "d503599a2844",
+   "title": "Technical Information Security Officer",
+   "company": "Robin Radar",
+   "location": "Delft",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/technical-information-security-officer-the-hague-146485",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T15:40:27+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
   },
   {
    "id": "74085169d550",
@@ -1528,24 +1562,6 @@
    ],
    "posted": "2026-12-16T15:51:26+00:00",
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "2a5f5c9b988d",
-   "title": "Data Warehouse & BI Developer",
-   "company": "Talmatch GmbH",
-   "location": "Zürich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/talmatch-gmbh/data-warehouse-bi-developer-zurich-26710",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-16T10:00:55+00:00",
-   "first_seen": "2026-12-16T15:44:06.450657+00:00"
   }
  ],
  "expired": {
@@ -2023,6 +2039,10 @@
   "1d2e0e7f8eeb": "2026-12-23T11:57:09.555003+00:00",
   "c2e89c5b1a3f": "2026-12-23T11:57:09.555003+00:00",
   "15b90d729a3b": "2026-12-23T11:57:09.555003+00:00",
-  "34ab58174da3": "2026-12-23T11:57:09.555003+00:00"
+  "34ab58174da3": "2026-12-23T11:57:09.555003+00:00",
+  "b87fbf737edf": "2026-12-23T20:22:07.904957+00:00",
+  "512f9ee474a8": "2026-12-23T20:22:07.904957+00:00",
+  "26e3f2cdbade": "2026-12-23T20:22:07.904957+00:00",
+  "2a5f5c9b988d": "2026-12-23T20:22:07.904957+00:00"
  }
 }
