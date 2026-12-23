@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:05:29.431686+00:00",
+ "updated": "2026-12-23T11:57:09.555003+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -432,78 +432,6 @@
    "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
-   "id": "78541967d5b6",
-   "title": "Fleet Reliability and Maintenance Working Student",
-   "company": "Qwello.eu",
-   "location": "Munich, Bavaria",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/qwelloeu/fleet-reliability-and-maintenance-working-student-munich-bavaria-374854",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-15T18:27:30+00:00",
-   "first_seen": "2026-12-16T04:37:19.817601+00:00"
-  },
-  {
-   "id": "c379027cfbfb",
-   "title": "Data Center Technician (m/f/d)",
-   "company": "CBRE Global Workplace Solutions / Data Center Solutions",
-   "location": "Hanau",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/data-center-technician-hanau-66150",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-15T17:00:46+00:00",
-   "first_seen": "2026-12-16T04:37:19.817601+00:00"
-  },
-  {
-   "id": "1d2e0e7f8eeb",
-   "title": "SAP Logistics Consultant",
-   "company": "Accenture",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/accenture/sap-logistics-consultant-berlin-377291",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-15T07:30:43+00:00",
-   "first_seen": "2026-12-16T04:37:19.817601+00:00"
-  },
-  {
-   "id": "c2e89c5b1a3f",
-   "title": "Chef d'équipe Paysagiste H/F",
-   "company": "E-Consullting RH",
-   "location": "Samer, Hauts-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/e-consullting-rh/chef-dequipe-paysagiste-h-f-samer-7214",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-15T12:51:32+00:00",
-   "first_seen": "2026-12-16T04:37:19.817601+00:00"
-  },
-  {
    "id": "512f9ee474a8",
    "title": "Chief Information Security Officer (CISO)",
    "company": "Cordaan",
@@ -934,6 +862,78 @@
    ],
    "posted": "2026-12-22T15:40:21+00:00",
    "first_seen": "2026-12-22T17:20:39.259106+00:00"
+  },
+  {
+   "id": "08a73df0204b",
+   "title": "STAGE : Machine learning appliqué à la maintenance prédictive des équipements satellite",
+   "company": "HEMERIA",
+   "location": "Toulouse, Occitanie, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-machine-learning-applique-a-la-maintenance-predictive-des-equipements-satellite-toulouse-305674",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T09:31:27+00:00",
+   "first_seen": "2026-12-23T11:57:09.555003+00:00"
+  },
+  {
+   "id": "46ba27021c62",
+   "title": "Chef d'équipe logistique / Team Leader H/F, LESQUIN - Forfait jours",
+   "company": "Le Fourgon",
+   "location": "Lesquin, Hauts-de-France, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/le-fourgon/chef-dequipe-logistique-team-leader-h-f-lesquin-forfait-jours-302125",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T03:31:49+00:00",
+   "first_seen": "2026-12-23T11:57:09.555003+00:00"
+  },
+  {
+   "id": "c7cdd44f7203",
+   "title": "Maintenance Project Engineer / Project Manager",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/maintenance-project-engineer-project-manager-basel-66243",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T06:31:33+00:00",
+   "first_seen": "2026-12-23T11:57:09.555003+00:00"
+  },
+  {
+   "id": "8a3aa2097508",
+   "title": "Meewerkend Teamleider Warehouse Apeldoorn",
+   "company": "Topgeschenken Nederland B.V.",
+   "location": "Apeldoorn, Gelderland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/topgeschenken-nederland-bv/meewerkend-teamleider-warehouse-apeldoorn-346860",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T03:31:51+00:00",
+   "first_seen": "2026-12-23T11:57:09.555003+00:00"
   },
   {
    "id": "74085169d550",
@@ -1546,42 +1546,6 @@
    ],
    "posted": "2026-12-16T10:00:55+00:00",
    "first_seen": "2026-12-16T15:44:06.450657+00:00"
-  },
-  {
-   "id": "15b90d729a3b",
-   "title": "Senior Data Scientist - Agricultural Commodities",
-   "company": "Quberesearchandtechnologies",
-   "location": "Geneva",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Agriculture & Farm",
-   "url": "https://www.arbeitnow.ch/jobs/companies/quberesearchandtechnologies/senior-data-scientist-agricultural-commodities-geneva-286725",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-15T12:55:18+00:00",
-   "first_seen": "2026-12-16T04:37:19.817601+00:00"
-  },
-  {
-   "id": "34ab58174da3",
-   "title": "Microfluidic Chip Production Technician",
-   "company": "Rivercell",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/rivercell/microfluidic-chip-production-technician-paris-469318",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-15T15:40:22+00:00",
-   "first_seen": "2026-12-16T04:37:19.817601+00:00"
   }
  ],
  "expired": {
@@ -2053,6 +2017,12 @@
   "3e4c3330bd43": "2026-12-22T17:20:39.259106+00:00",
   "3f024110ba62": "2026-12-22T17:20:39.259106+00:00",
   "9d02fef41e4d": "2026-12-22T17:20:39.259106+00:00",
-  "7525b05f5b25": "2026-12-22T17:20:39.259106+00:00"
+  "7525b05f5b25": "2026-12-22T17:20:39.259106+00:00",
+  "78541967d5b6": "2026-12-23T11:57:09.555003+00:00",
+  "c379027cfbfb": "2026-12-23T11:57:09.555003+00:00",
+  "1d2e0e7f8eeb": "2026-12-23T11:57:09.555003+00:00",
+  "c2e89c5b1a3f": "2026-12-23T11:57:09.555003+00:00",
+  "15b90d729a3b": "2026-12-23T11:57:09.555003+00:00",
+  "34ab58174da3": "2026-12-23T11:57:09.555003+00:00"
  }
 }
