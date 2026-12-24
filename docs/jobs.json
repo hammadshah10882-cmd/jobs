@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:01:55.722174+00:00",
+ "updated": "2026-12-24T20:25:14.179744+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -47,26 +47,6 @@
   "Welding & Fabrication"
  ],
  "jobs": [
-  {
-   "id": "893d12de5344",
-   "title": "Senior Aircraft Engineer (EASA B1) - Heavy Maintenance",
-   "company": "OnTarget Communications",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/ontarget-communications/senior-aircraft-engineer-easa-b1-heavy-maintenance-berlin-48578",
-   "source": "Arbeitnow",
-   "score": 90,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T16:20:09+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
-  },
   {
    "id": "64e010781ec4",
    "title": "In-Orbit Services Mechanical Architect [ISOS Host]",
@@ -128,25 +108,6 @@
    "first_seen": "2026-12-20T22:59:28.495703+00:00"
   },
   {
-   "id": "4ed2ee314246",
-   "title": "Senior Aircraft Engineer (EASA B1) - Heavy Maintenance",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-aircraft-engineer-easa-b1-heavy-maintenance-basel-449923",
-   "source": "Arbeitnow",
-   "score": 75,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr"
-   ],
-   "posted": "2026-12-17T15:31:46+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
-  },
-  {
    "id": "e63e3c166e43",
    "title": "AIT Electrical/Harness Technician",
    "company": "The Exploration Company",
@@ -202,25 +163,6 @@
    ],
    "posted": "2026-12-19T03:40:15+00:00",
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "8798ee77265f",
-   "title": "Senior Manager, Mechanical Engineering",
-   "company": "Volta",
-   "location": "United Kingdom - Remote",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-manager-mechanical-engineering-london-48032",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T12:40:17+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
   },
   {
    "id": "84764abfaf6f",
@@ -392,24 +334,6 @@
    ],
    "posted": "2026-12-22T18:40:17+00:00",
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
-   "id": "33916131575f",
-   "title": "Senior Information Security Officer",
-   "company": "Avk",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/avk/senior-information-security-officer-london-76539",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T12:40:11+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
   },
   {
    "id": "bc40c51ca262",
@@ -736,96 +660,6 @@
    "first_seen": "2026-12-23T11:57:09.555003+00:00"
   },
   {
-   "id": "38044ccb31c9",
-   "title": "Werkstudent (m/w/d)  als Fahrer / Chauffeur der Geschäftsführung",
-   "company": "60 seconds to napoli Holding GmbH",
-   "location": "Dortmund, Nordrhein-Westfalen, Deutschland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Driving & Transport",
-   "url": "https://www.arbeitnow.com/jobs/companies/60-seconds-to-napoli-holding-gmbh/werkstudent-als-fahrer-chauffeur-der-geschaftsfuhrung-dortmund-4658",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T12:32:00+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
-   "id": "af5edf4f927d",
-   "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
-   "company": "Imnoo AG",
-   "location": "Remote job",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T18:31:30+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
-   "id": "5dd739170584",
-   "title": "(Senior) Software Engineer – Logistics",
-   "company": "Brack.Alltron AG",
-   "location": "Mägenwil, Aargau, Schweiz",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/senior-software-engineer-logistics-magenwil-40332",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T15:31:34+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
-   "id": "030fb477761a",
-   "title": "Chief Information Security Officer (CISO)",
-   "company": "Yellowtail Conclusion",
-   "location": "Naarden, Noord-Holland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/chief-information-security-officer-ciso-naarden-459829",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T18:31:36+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
-   "id": "d503599a2844",
-   "title": "Technical Information Security Officer",
-   "company": "Robin Radar",
-   "location": "Delft",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/technical-information-security-officer-the-hague-146485",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T15:40:27+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
    "id": "4b0d4886415d",
    "title": "Senior Red Team Operator, Applications (CREST Certified)",
    "company": "Armadin",
@@ -1004,6 +838,132 @@
    ],
    "posted": "2026-12-24T03:55:29+00:00",
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
+  },
+  {
+   "id": "865fb792dc84",
+   "title": "Design Mechanical Engineer",
+   "company": "Eh Energy",
+   "location": "Nyon",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/design-mechanical-engineer-nyon-319411",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T15:40:16+00:00",
+   "first_seen": "2026-12-24T20:25:14.179744+00:00"
+  },
+  {
+   "id": "81c0dc800fb7",
+   "title": "Créez votre emploi chez sanu : chef·fe de projet senior (50 à 80 %)",
+   "company": "sanu future learning ag",
+   "location": "Biel/Bienne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.ch/jobs/companies/sanu-future-learning-ag/creez-votre-emploi-chez-sanu-cheffe-de-projet-senior-50-a-80-biel-bienne-388856",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T17:47:19+00:00",
+   "first_seen": "2026-12-24T20:25:14.179744+00:00"
+  },
+  {
+   "id": "38044ccb31c9",
+   "title": "Werkstudent (m/w/d)  als Fahrer / Chauffeur der Geschäftsführung",
+   "company": "60 seconds to napoli Holding GmbH",
+   "location": "Dortmund, Nordrhein-Westfalen, Deutschland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Driving & Transport",
+   "url": "https://www.arbeitnow.com/jobs/companies/60-seconds-to-napoli-holding-gmbh/werkstudent-als-fahrer-chauffeur-der-geschaftsfuhrung-dortmund-4658",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-23T12:32:00+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
+  },
+  {
+   "id": "af5edf4f927d",
+   "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
+   "company": "Imnoo AG",
+   "location": "Remote job",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-23T18:31:30+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
+  },
+  {
+   "id": "5dd739170584",
+   "title": "(Senior) Software Engineer – Logistics",
+   "company": "Brack.Alltron AG",
+   "location": "Mägenwil, Aargau, Schweiz",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/senior-software-engineer-logistics-magenwil-40332",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-23T15:31:34+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
+  },
+  {
+   "id": "030fb477761a",
+   "title": "Chief Information Security Officer (CISO)",
+   "company": "Yellowtail Conclusion",
+   "location": "Naarden, Noord-Holland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/chief-information-security-officer-ciso-naarden-459829",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-23T18:31:36+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
+  },
+  {
+   "id": "d503599a2844",
+   "title": "Technical Information Security Officer",
+   "company": "Robin Radar",
+   "location": "Delft",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/technical-information-security-officer-the-hague-146485",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-23T15:40:27+00:00",
+   "first_seen": "2026-12-23T20:22:07.904957+00:00"
   },
   {
    "id": "c7cdd44f7203",
@@ -1454,60 +1414,6 @@
    ],
    "posted": "2026-12-18T00:40:27+00:00",
    "first_seen": "2026-12-18T03:30:24.723624+00:00"
-  },
-  {
-   "id": "4cec4af0e6a8",
-   "title": "Stage - Assistant.e Chef.fe de projet IT H/F",
-   "company": "AMI PARIS",
-   "location": "Paris, Île-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-cheffe-de-projet-it-h-f-paris-286290",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-17T12:51:22+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
-  },
-  {
-   "id": "5591d0e4730c",
-   "title": "Senior Data Warehouse Engineer / Pentaho Spezialist",
-   "company": "Coopers Group AG",
-   "location": "Zürich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-data-warehouse-engineer-pentaho-spezialist-zurich-257192",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-17T11:01:20+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
-  },
-  {
-   "id": "44cc6f294ad1",
-   "title": "Senior Mechanical Engineer (R&D Engineer)",
-   "company": "NX Filtration",
-   "location": "Hengelo, Overijssel, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nx-filtration/senior-mechanical-engineer-rd-engineer-hengelo-301076",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-17T12:51:27+00:00",
-   "first_seen": "2026-12-17T19:29:19.837674+00:00"
   },
   {
    "id": "abde60a47d32",
@@ -2022,6 +1928,13 @@
   "9070bc616c51": "2026-12-24T12:01:55.722174+00:00",
   "941e51eb1284": "2026-12-24T12:01:55.722174+00:00",
   "9aa61952de6d": "2026-12-24T12:01:55.722174+00:00",
-  "b7aec417691d": "2026-12-24T12:01:55.722174+00:00"
+  "b7aec417691d": "2026-12-24T12:01:55.722174+00:00",
+  "893d12de5344": "2026-12-24T20:25:14.179744+00:00",
+  "4ed2ee314246": "2026-12-24T20:25:14.179744+00:00",
+  "8798ee77265f": "2026-12-24T20:25:14.179744+00:00",
+  "33916131575f": "2026-12-24T20:25:14.179744+00:00",
+  "4cec4af0e6a8": "2026-12-24T20:25:14.179744+00:00",
+  "5591d0e4730c": "2026-12-24T20:25:14.179744+00:00",
+  "44cc6f294ad1": "2026-12-24T20:25:14.179744+00:00"
  }
 }
