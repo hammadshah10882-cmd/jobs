@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:26:47.412592+00:00",
+ "updated": "2026-12-24T12:01:55.722174+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -66,6 +66,46 @@
    ],
    "posted": "2026-12-17T16:20:09+00:00",
    "first_seen": "2026-12-17T19:29:19.837674+00:00"
+  },
+  {
+   "id": "64e010781ec4",
+   "title": "In-Orbit Services Mechanical Architect [ISOS Host]",
+   "company": "The Exploration Company",
+   "location": "Munich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/in-orbit-services-mechanical-architect-isos-host-munich-290960",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T09:40:16+00:00",
+   "first_seen": "2026-12-24T12:01:55.722174+00:00"
+  },
+  {
+   "id": "c6a44dcea5d5",
+   "title": "Non-Destructive Testing Technician – Level 2",
+   "company": "The Exploration Company",
+   "location": "Munich",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/non-destructive-testing-technician-level-2-munich-182359",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T09:40:16+00:00",
+   "first_seen": "2026-12-24T12:01:55.722174+00:00"
   },
   {
    "id": "9f8170680b33",
@@ -162,25 +202,6 @@
    ],
    "posted": "2026-12-19T03:40:15+00:00",
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "4403b2f9923a",
-   "title": "Mechanical Analyses Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mechanical-analyses-engineer-munich-339776",
-   "source": "Arbeitnow",
-   "score": 72,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-17T09:40:11+00:00",
-   "first_seen": "2026-12-17T11:23:31.653010+00:00"
   },
   {
    "id": "8798ee77265f",
@@ -335,6 +356,25 @@
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
   },
   {
+   "id": "2ac6e5b13de4",
+   "title": "Senior Test Engineer – Mechanical Flight Control System (all genders)",
+   "company": "væridion",
+   "location": "EDMO Manufacturing & Testing Facility",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-test-engineer-mechanical-flight-control-system-all-genders-munich-242298",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T09:40:14+00:00",
+   "first_seen": "2026-12-24T12:01:55.722174+00:00"
+  },
+  {
    "id": "c111eb50b45e",
    "title": "EMEA Logistics and Fulfillment Manager",
    "company": "Ouster",
@@ -352,42 +392,6 @@
    ],
    "posted": "2026-12-22T18:40:17+00:00",
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
-   "id": "9070bc616c51",
-   "title": "Senior Sous Chef - 76 Dean Street",
-   "company": "Sohohouseco",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/sohohouseco/senior-sous-chef-76-dean-street-227608",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T06:55:16+00:00",
-   "first_seen": "2026-12-17T11:23:31.653010+00:00"
-  },
-  {
-   "id": "941e51eb1284",
-   "title": "Industry Solutions Specialist, Construction - EMEA",
-   "company": "Mitti",
-   "location": "Manchester",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/mitti/industry-solutions-specialist-construction-emea-manchester-481739",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T00:40:11+00:00",
-   "first_seen": "2026-12-17T11:23:31.653010+00:00"
   },
   {
    "id": "33916131575f",
@@ -732,24 +736,6 @@
    "first_seen": "2026-12-23T11:57:09.555003+00:00"
   },
   {
-   "id": "c7cdd44f7203",
-   "title": "Maintenance Project Engineer / Project Manager",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/maintenance-project-engineer-project-manager-basel-66243",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T06:31:33+00:00",
-   "first_seen": "2026-12-23T11:57:09.555003+00:00"
-  },
-  {
    "id": "38044ccb31c9",
    "title": "Werkstudent (m/w/d)  als Fahrer / Chauffeur der Geschäftsführung",
    "company": "60 seconds to napoli Holding GmbH",
@@ -1000,6 +986,42 @@
    ],
    "posted": "2026-12-23T21:40:10+00:00",
    "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "d3dbd4d8ea01",
+   "title": "Senior Manufacturing Technician",
+   "company": "Infinitesima",
+   "location": "Abingdon",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/infinitesima/senior-manufacturing-technician-abingdon-125899",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T03:55:29+00:00",
+   "first_seen": "2026-12-24T12:01:55.722174+00:00"
+  },
+  {
+   "id": "c7cdd44f7203",
+   "title": "Maintenance Project Engineer / Project Manager",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/maintenance-project-engineer-project-manager-basel-66243",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-23T06:31:33+00:00",
+   "first_seen": "2026-12-23T11:57:09.555003+00:00"
   },
   {
    "id": "8a3aa2097508",
@@ -1504,42 +1526,6 @@
    ],
    "posted": "2026-12-17T18:31:29+00:00",
    "first_seen": "2026-12-17T23:16:59.738694+00:00"
-  },
-  {
-   "id": "9aa61952de6d",
-   "title": "Werkstattprogrammierer (m/w/d) CNC-Fräsen",
-   "company": "FIBRO Rundtische GmbH",
-   "location": "Weinsberg, Baden-Württemberg, Deutschland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/fibro-rundtische-gmbh/werkstattprogrammierer-cnc-frasen-weinsberg-148404",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-17T09:31:47+00:00",
-   "first_seen": "2026-12-17T11:23:31.653010+00:00"
-  },
-  {
-   "id": "b7aec417691d",
-   "title": "STAGE - Chef de projet PMO F/H - Février 2027",
-   "company": "FLEURY MICHON",
-   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/stage-chef-de-projet-pmo-f-h-fevrier-2027-la-meilleraie-tillay-413561",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-17T09:31:50+00:00",
-   "first_seen": "2026-12-17T11:23:31.653010+00:00"
   }
  ],
  "expired": {
@@ -2031,6 +2017,11 @@
   "402b46a1753c": "2026-12-24T04:26:47.412592+00:00",
   "8f4a2b749b20": "2026-12-24T04:26:47.412592+00:00",
   "01fe57c5a717": "2026-12-24T04:26:47.412592+00:00",
-  "4dfca38a7cde": "2026-12-24T04:26:47.412592+00:00"
+  "4dfca38a7cde": "2026-12-24T04:26:47.412592+00:00",
+  "4403b2f9923a": "2026-12-24T12:01:55.722174+00:00",
+  "9070bc616c51": "2026-12-24T12:01:55.722174+00:00",
+  "941e51eb1284": "2026-12-24T12:01:55.722174+00:00",
+  "9aa61952de6d": "2026-12-24T12:01:55.722174+00:00",
+  "b7aec417691d": "2026-12-24T12:01:55.722174+00:00"
  }
 }
