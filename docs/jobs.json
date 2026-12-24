@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:22:07.904957+00:00",
+ "updated": "2026-12-24T04:26:47.412592+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -86,26 +86,6 @@
    ],
    "posted": "2026-12-20T18:40:13+00:00",
    "first_seen": "2026-12-20T22:59:28.495703+00:00"
-  },
-  {
-   "id": "41b3634237ef",
-   "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-heavy-maintenance-basel-190860",
-   "source": "Arbeitnow",
-   "score": 82,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-16T15:51:24+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
    "id": "4ed2ee314246",
@@ -201,25 +181,6 @@
    ],
    "posted": "2026-12-17T09:40:11+00:00",
    "first_seen": "2026-12-17T11:23:31.653010+00:00"
-  },
-  {
-   "id": "1e9bd63859f5",
-   "title": "Senior Propulsion Design Engineer - Thrust Chamber Assembly",
-   "company": "isaraerospace",
-   "location": "Parsdorf, Bavaria",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-propulsion-design-engineer-thrust-chamber-assembly-parsdorf-bavaria-487143",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T15:55:22+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
    "id": "8798ee77265f",
@@ -391,79 +352,6 @@
    ],
    "posted": "2026-12-22T18:40:17+00:00",
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
-   "id": "9d6db4571754",
-   "title": "Senior Mechanical Engineer",
-   "company": "CesiumAstro",
-   "location": "Munich, Germany",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-16T21:27:28+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "273101069dfb",
-   "title": "Afstudeerstage Predictive Maintenance",
-   "company": "Friday Recruitment",
-   "location": "Harderwijk, Gelderland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-predictive-maintenance-harderwijk-227386",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T21:31:50+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "d1b27599cbf3",
-   "title": "Afstudeerstage Maintenance Processen en Data",
-   "company": "Friday Recruitment",
-   "location": "Harderwijk, Gelderland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/afstudeerstage-maintenance-processen-en-data-harderwijk-492745",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T21:31:50+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "57fbea9433dd",
-   "title": "Chief Information Security Officer",
-   "company": "Ockto",
-   "location": "Naarden, Noord-Holland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ockto/chief-information-security-officer-naarden-254931",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-16T15:51:26+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
   },
   {
    "id": "9070bc616c51",
@@ -862,24 +750,6 @@
    "first_seen": "2026-12-23T11:57:09.555003+00:00"
   },
   {
-   "id": "8a3aa2097508",
-   "title": "Meewerkend Teamleider Warehouse Apeldoorn",
-   "company": "Topgeschenken Nederland B.V.",
-   "location": "Apeldoorn, Gelderland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/topgeschenken-nederland-bv/meewerkend-teamleider-warehouse-apeldoorn-346860",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T03:31:51+00:00",
-   "first_seen": "2026-12-23T11:57:09.555003+00:00"
-  },
-  {
    "id": "38044ccb31c9",
    "title": "Werkstudent (m/w/d)  als Fahrer / Chauffeur der Geschäftsführung",
    "company": "60 seconds to napoli Holding GmbH",
@@ -968,6 +838,186 @@
    ],
    "posted": "2026-12-23T15:40:27+00:00",
    "first_seen": "2026-12-23T20:22:07.904957+00:00"
+  },
+  {
+   "id": "4b0d4886415d",
+   "title": "Senior Red Team Operator, Applications (CREST Certified)",
+   "company": "Armadin",
+   "location": "United Kingdom",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/armadin/senior-red-team-operator-applications-crest-certified-united-kingdom-170334",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T00:40:14+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "7877162fbd5e",
+   "title": "Principal Thermo-Mechanical Engineer- Paris/Grenoble",
+   "company": "Vinci",
+   "location": "Paris / Grenoble",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/vinci/principal-thermo-mechanical-engineer-paris-grenoble-62731",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T00:40:13+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "5c1b5ccf7134",
+   "title": "Cdi - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
+   "company": "JACQUEMUS",
+   "location": "Paris HQ, Île de France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-responsable-chef-de-produit-chaine-et-trame-femme-h-f-paris-hq-ile-de-france-93749",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T00:27:15+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "5e428e7f4fe0",
+   "title": "CDI - CHEF DE PRODUIT JERSEY JUNIOR (H/F)",
+   "company": "JACQUEMUS",
+   "location": "Paris HQ, Île de France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-jersey-junior-h-f-paris-hq-ile-de-france-432764",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T00:27:15+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "e7d5c6ece955",
+   "title": "Opérateur CNC / Programmeur FAO",
+   "company": "Isembard",
+   "location": "Wissous",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/isembard/operateur-cnc-programmeur-fao-wissous-294540",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T21:40:12+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "19d72f0d10c4",
+   "title": "Maintenance Project Engineer / Project Manager - Aerospace",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/maintenance-project-engineer-project-manager-aerospace-basel-489205",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T21:31:54+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "1b7b864e5219",
+   "title": "Franchise Owner-Operator",
+   "company": "Isembard",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/franchise-owner-operator-london-161655",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T21:40:10+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "125727ea832e",
+   "title": "CNC Machinist Talent Pool",
+   "company": "Isembard",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/cnc-machinist-talent-pool-london-115207",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T21:40:10+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "f51770bd822d",
+   "title": "Factory Advisor",
+   "company": "Isembard",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/factory-advisor-london-439307",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-23T21:40:10+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "8a3aa2097508",
+   "title": "Meewerkend Teamleider Warehouse Apeldoorn",
+   "company": "Topgeschenken Nederland B.V.",
+   "location": "Apeldoorn, Gelderland, Nederland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/topgeschenken-nederland-bv/meewerkend-teamleider-warehouse-apeldoorn-346860",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-23T03:31:51+00:00",
+   "first_seen": "2026-12-23T11:57:09.555003+00:00"
   },
   {
    "id": "74085169d550",
@@ -1490,78 +1540,6 @@
    ],
    "posted": "2026-12-17T09:31:50+00:00",
    "first_seen": "2026-12-17T11:23:31.653010+00:00"
-  },
-  {
-   "id": "402b46a1753c",
-   "title": "Teamleider | IHT & Volwassenenpsychiatrie Oss",
-   "company": "GGZ Oost Brabant",
-   "location": "Oss, Noord-Brabant, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Care & Support",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/teamleider-iht-volwassenenpsychiatrie-oss-137723",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-16T21:31:50+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "8f4a2b749b20",
-   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-   "company": "databricks",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.fr/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-paris-497320",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-16T18:55:20+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "01fe57c5a717",
-   "title": "Stage de découverte - Technique - Maintenance / Ingénierie /  Contrôle - Qualité",
-   "company": "Getlink",
-   "location": "Coquelles, Hauts-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-de-decouverte-technique-maintenance-ingenierie-controle-qualite-coquelles-35782",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-16T15:51:26+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
-  },
-  {
-   "id": "4dfca38a7cde",
-   "title": "Stage opérationnel - Technique - Maintenance / Ingénierie /  Contrôle - Qualité",
-   "company": "Getlink",
-   "location": "Coquelles, Hauts-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/stage-operationnel-technique-maintenance-ingenierie-controle-qualite-coquelles-33547",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-16T15:51:26+00:00",
-   "first_seen": "2026-12-17T01:14:30.627078+00:00"
   }
  ],
  "expired": {
@@ -2043,6 +2021,16 @@
   "b87fbf737edf": "2026-12-23T20:22:07.904957+00:00",
   "512f9ee474a8": "2026-12-23T20:22:07.904957+00:00",
   "26e3f2cdbade": "2026-12-23T20:22:07.904957+00:00",
-  "2a5f5c9b988d": "2026-12-23T20:22:07.904957+00:00"
+  "2a5f5c9b988d": "2026-12-23T20:22:07.904957+00:00",
+  "41b3634237ef": "2026-12-24T04:26:47.412592+00:00",
+  "1e9bd63859f5": "2026-12-24T04:26:47.412592+00:00",
+  "9d6db4571754": "2026-12-24T04:26:47.412592+00:00",
+  "273101069dfb": "2026-12-24T04:26:47.412592+00:00",
+  "d1b27599cbf3": "2026-12-24T04:26:47.412592+00:00",
+  "57fbea9433dd": "2026-12-24T04:26:47.412592+00:00",
+  "402b46a1753c": "2026-12-24T04:26:47.412592+00:00",
+  "8f4a2b749b20": "2026-12-24T04:26:47.412592+00:00",
+  "01fe57c5a717": "2026-12-24T04:26:47.412592+00:00",
+  "4dfca38a7cde": "2026-12-24T04:26:47.412592+00:00"
  }
 }
