@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:25:14.179744+00:00",
+ "updated": "2026-12-25T04:05:23.995438+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -336,42 +336,6 @@
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
   },
   {
-   "id": "bc40c51ca262",
-   "title": "Mechanical Engineer - Equipment Engineering",
-   "company": "Proxima Fusion GmbH",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/mechanical-engineer-equipment-engineering-munich-14760",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T21:40:18+00:00",
-   "first_seen": "2026-12-17T23:16:59.738694+00:00"
-  },
-  {
-   "id": "b27446920679",
-   "title": "Enterprise Account Executive - Construction",
-   "company": "Xyz Reality",
-   "location": "London Office",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Construction",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/enterprise-account-executive-construction-london-81980",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-17T21:40:19+00:00",
-   "first_seen": "2026-12-17T23:16:59.738694+00:00"
-  },
-  {
    "id": "d604ce88e000",
    "title": "Senior Linux Kernel Driver Engineer",
    "company": "Fractile",
@@ -678,96 +642,6 @@
    "first_seen": "2026-12-24T04:26:47.412592+00:00"
   },
   {
-   "id": "7877162fbd5e",
-   "title": "Principal Thermo-Mechanical Engineer- Paris/Grenoble",
-   "company": "Vinci",
-   "location": "Paris / Grenoble",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/vinci/principal-thermo-mechanical-engineer-paris-grenoble-62731",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-24T00:40:13+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "5c1b5ccf7134",
-   "title": "Cdi - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
-   "company": "JACQUEMUS",
-   "location": "Paris HQ, Île de France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-responsable-chef-de-produit-chaine-et-trame-femme-h-f-paris-hq-ile-de-france-93749",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-24T00:27:15+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "5e428e7f4fe0",
-   "title": "CDI - CHEF DE PRODUIT JERSEY JUNIOR (H/F)",
-   "company": "JACQUEMUS",
-   "location": "Paris HQ, Île de France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-jersey-junior-h-f-paris-hq-ile-de-france-432764",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-24T00:27:15+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "e7d5c6ece955",
-   "title": "Opérateur CNC / Programmeur FAO",
-   "company": "Isembard",
-   "location": "Wissous",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/isembard/operateur-cnc-programmeur-fao-wissous-294540",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T21:40:12+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "19d72f0d10c4",
-   "title": "Maintenance Project Engineer / Project Manager - Aerospace",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/maintenance-project-engineer-project-manager-aerospace-basel-489205",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T21:31:54+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
    "id": "1b7b864e5219",
    "title": "Franchise Owner-Operator",
    "company": "Isembard",
@@ -874,6 +748,150 @@
    ],
    "posted": "2026-12-24T17:47:19+00:00",
    "first_seen": "2026-12-24T20:25:14.179744+00:00"
+  },
+  {
+   "id": "225d33dd056b",
+   "title": "Principal Mechanical Engineer I",
+   "company": "CesiumAstro",
+   "location": "Cambridge, United Kingdom",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/principal-mechanical-engineer-i-cambridge-united-kingdom-413457",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T03:07:32+00:00",
+   "first_seen": "2026-12-25T04:05:23.995438+00:00"
+  },
+  {
+   "id": "ce5e48634eb9",
+   "title": "Senior AV Technician - Iconic client site (central London)",
+   "company": "Kinly",
+   "location": "London, England, United Kingdom",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/kinly/senior-av-technician-iconic-client-site-central-london-74256",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-24T21:31:41+00:00",
+   "first_seen": "2026-12-25T04:05:23.995438+00:00"
+  },
+  {
+   "id": "103df56bbbe5",
+   "title": "Senior Business Developer - Ports & Logistics",
+   "company": "All Your BI",
+   "location": "Rotterdam, Zuid-Holland, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/senior-business-developer-ports-logistics-rotterdam-379586",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T00:31:35+00:00",
+   "first_seen": "2026-12-25T04:05:23.995438+00:00"
+  },
+  {
+   "id": "7877162fbd5e",
+   "title": "Principal Thermo-Mechanical Engineer- Paris/Grenoble",
+   "company": "Vinci",
+   "location": "Paris / Grenoble",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/vinci/principal-thermo-mechanical-engineer-paris-grenoble-62731",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-24T00:40:13+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "5c1b5ccf7134",
+   "title": "Cdi - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
+   "company": "JACQUEMUS",
+   "location": "Paris HQ, Île de France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-responsable-chef-de-produit-chaine-et-trame-femme-h-f-paris-hq-ile-de-france-93749",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-24T00:27:15+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "5e428e7f4fe0",
+   "title": "CDI - CHEF DE PRODUIT JERSEY JUNIOR (H/F)",
+   "company": "JACQUEMUS",
+   "location": "Paris HQ, Île de France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-jersey-junior-h-f-paris-hq-ile-de-france-432764",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-24T00:27:15+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "e7d5c6ece955",
+   "title": "Opérateur CNC / Programmeur FAO",
+   "company": "Isembard",
+   "location": "Wissous",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/isembard/operateur-cnc-programmeur-fao-wissous-294540",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-23T21:40:12+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
+  },
+  {
+   "id": "19d72f0d10c4",
+   "title": "Maintenance Project Engineer / Project Manager - Aerospace",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/maintenance-project-engineer-project-manager-aerospace-basel-489205",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-23T21:31:54+00:00",
+   "first_seen": "2026-12-24T04:26:47.412592+00:00"
   },
   {
    "id": "38044ccb31c9",
@@ -1396,42 +1414,6 @@
    ],
    "posted": "2026-12-18T06:55:22+00:00",
    "first_seen": "2026-12-18T10:54:09.177478+00:00"
-  },
-  {
-   "id": "5a2e548430d9",
-   "title": "Technicien de Maintenance Junior (H/F)",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Orly",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/technicien-de-maintenance-junior-h-f-orly-23428",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T00:40:27+00:00",
-   "first_seen": "2026-12-18T03:30:24.723624+00:00"
-  },
-  {
-   "id": "abde60a47d32",
-   "title": "Red Team Operator (junior - senior)",
-   "company": "Northwave Cyber Security",
-   "location": "Utrecht, Utrecht, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/red-team-operator-junior-senior-utrecht-306929",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-17T18:31:29+00:00",
-   "first_seen": "2026-12-17T23:16:59.738694+00:00"
   }
  ],
  "expired": {
@@ -1935,6 +1917,10 @@
   "33916131575f": "2026-12-24T20:25:14.179744+00:00",
   "4cec4af0e6a8": "2026-12-24T20:25:14.179744+00:00",
   "5591d0e4730c": "2026-12-24T20:25:14.179744+00:00",
-  "44cc6f294ad1": "2026-12-24T20:25:14.179744+00:00"
+  "44cc6f294ad1": "2026-12-24T20:25:14.179744+00:00",
+  "bc40c51ca262": "2026-12-25T04:05:23.995438+00:00",
+  "b27446920679": "2026-12-25T04:05:23.995438+00:00",
+  "5a2e548430d9": "2026-12-25T04:05:23.995438+00:00",
+  "abde60a47d32": "2026-12-25T04:05:23.995438+00:00"
  }
 }
