@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:54:09.006866+00:00",
+ "updated": "2026-12-25T20:21:23.671086+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -279,6 +279,120 @@
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
   },
   {
+   "id": "923d20e5bbc9",
+   "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
+   "company": "Nebius",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T15:55:33+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "590933ece409",
+   "title": "Data Center IT Technician",
+   "company": "Nebius",
+   "location": "Béthune, Pas-de-Calais",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/nebius/data-center-it-technician-bethune-pas-de-calais-72397",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T15:55:34+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "3828416ecae4",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T12:40:25+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "835d49d70d0c",
+   "title": "Drone System Reliability Technician and Pilot",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Orly",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/drone-system-reliability-technician-and-pilot-orly-388817",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T12:40:25+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "6e98498cd225",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T12:40:24+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "7012608b496c",
+   "title": "Data Center Warehouse Specialist",
+   "company": "Nebius",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/data-center-warehouse-specialist-amsterdam-220778",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T15:55:33+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
    "id": "2ac6e5b13de4",
    "title": "Senior Test Engineer – Mechanical Flight Control System (all genders)",
    "company": "væridion",
@@ -315,42 +429,6 @@
    ],
    "posted": "2026-12-22T18:40:17+00:00",
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
-   "id": "941e0a9b4362",
-   "title": "Director, Global Logistics Standards",
-   "company": "hellofresh",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/director-global-logistics-standards-london-223007",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T15:55:24+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "2ec868b696eb",
-   "title": "Cleaning Operative",
-   "company": "Hargreaves Lansdown",
-   "location": "Bristol",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Cleaning & Laundry",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/cleaning-operative-bristol-443121",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T12:40:17+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
   },
   {
    "id": "d6259b5f3dd0",
@@ -677,42 +755,6 @@
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
   },
   {
-   "id": "865fb792dc84",
-   "title": "Design Mechanical Engineer",
-   "company": "Eh Energy",
-   "location": "Nyon",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/design-mechanical-engineer-nyon-319411",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-24T15:40:16+00:00",
-   "first_seen": "2026-12-24T20:25:14.179744+00:00"
-  },
-  {
-   "id": "81c0dc800fb7",
-   "title": "Créez votre emploi chez sanu : chef·fe de projet senior (50 à 80 %)",
-   "company": "sanu future learning ag",
-   "location": "Biel/Bienne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.ch/jobs/companies/sanu-future-learning-ag/creez-votre-emploi-chez-sanu-cheffe-de-projet-senior-50-a-80-biel-bienne-388856",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-24T17:47:19+00:00",
-   "first_seen": "2026-12-24T20:25:14.179744+00:00"
-  },
-  {
    "id": "225d33dd056b",
    "title": "Principal Mechanical Engineer I",
    "company": "CesiumAstro",
@@ -783,6 +825,42 @@
    ],
    "posted": "2026-12-25T09:40:15+00:00",
    "first_seen": "2026-12-25T11:54:09.006866+00:00"
+  },
+  {
+   "id": "865fb792dc84",
+   "title": "Design Mechanical Engineer",
+   "company": "Eh Energy",
+   "location": "Nyon",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/design-mechanical-engineer-nyon-319411",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-24T15:40:16+00:00",
+   "first_seen": "2026-12-24T20:25:14.179744+00:00"
+  },
+  {
+   "id": "81c0dc800fb7",
+   "title": "Créez votre emploi chez sanu : chef·fe de projet senior (50 à 80 %)",
+   "company": "sanu future learning ag",
+   "location": "Biel/Bienne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.ch/jobs/companies/sanu-future-learning-ag/creez-votre-emploi-chez-sanu-cheffe-de-projet-senior-50-a-80-biel-bienne-388856",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-24T17:47:19+00:00",
+   "first_seen": "2026-12-24T20:25:14.179744+00:00"
   },
   {
    "id": "7877162fbd5e",
@@ -1233,96 +1311,6 @@
    ],
    "posted": "2026-12-18T22:20:13+00:00",
    "first_seen": "2026-12-19T03:26:27.115543+00:00"
-  },
-  {
-   "id": "c19d9de44e6b",
-   "title": "Director, Global Logistics Standards",
-   "company": "hellofresh",
-   "location": "Berlin, Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-global-logistics-standards-berlin-berlin-146212",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T15:55:23+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "cc390de1a721",
-   "title": "Director, Global Logistics Standards",
-   "company": "hellofresh",
-   "location": "Paris, Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hellofresh/director-global-logistics-standards-paris-paris-42303",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T15:55:24+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "5e88a8adbae4",
-   "title": "Métreur Poseur futur Chef d'équipe H/F (68)",
-   "company": "UNAFERM",
-   "location": "Haut-Rhin, Grand Est, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/unaferm/metreur-poseur-futur-chef-dequipe-h-f-68-haut-rhin-450",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T15:31:37+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "d38f5dcc0e2e",
-   "title": "Director, Global Logistics Standards",
-   "company": "hellofresh",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/director-global-logistics-standards-amsterdam-250545",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T15:55:24+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
-  },
-  {
-   "id": "740dabaae523",
-   "title": "Working Student Mechanical Engineering - Drone Defense (m/w/d)",
-   "company": "Alpineeagle",
-   "location": "Karlsruhe, Baden-Württemberg",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/working-student-mechanical-engineering-drone-defense-karlsruhe-baden-wurttemberg-436129",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T12:55:20+00:00",
-   "first_seen": "2026-12-18T19:24:56.780622+00:00"
   },
   {
    "id": "91e820bf4243",
@@ -1871,6 +1859,13 @@
   "e14a51ae0a1d": "2026-12-25T11:54:09.006866+00:00",
   "d604ce88e000": "2026-12-25T11:54:09.006866+00:00",
   "48e56ed22c0b": "2026-12-25T11:54:09.006866+00:00",
-  "df7fbbf0a491": "2026-12-25T11:54:09.006866+00:00"
+  "df7fbbf0a491": "2026-12-25T11:54:09.006866+00:00",
+  "941e0a9b4362": "2026-12-25T20:21:23.671086+00:00",
+  "2ec868b696eb": "2026-12-25T20:21:23.671086+00:00",
+  "c19d9de44e6b": "2026-12-25T20:21:23.671086+00:00",
+  "cc390de1a721": "2026-12-25T20:21:23.671086+00:00",
+  "5e88a8adbae4": "2026-12-25T20:21:23.671086+00:00",
+  "d38f5dcc0e2e": "2026-12-25T20:21:23.671086+00:00",
+  "740dabaae523": "2026-12-25T20:21:23.671086+00:00"
  }
 }
