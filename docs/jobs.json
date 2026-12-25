@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:05:23.995438+00:00",
+ "updated": "2026-12-25T11:54:09.006866+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -57,12 +57,12 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/in-orbit-services-mechanical-architect-isos-host-munich-290960",
    "source": "Arbeitnow",
-   "score": 90,
+   "score": 82,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-24T09:40:16+00:00",
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
@@ -77,12 +77,12 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/non-destructive-testing-technician-level-2-munich-182359",
    "source": "Arbeitnow",
-   "score": 90,
+   "score": 82,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-24T09:40:16+00:00",
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
@@ -106,6 +106,25 @@
    ],
    "posted": "2026-12-20T18:40:13+00:00",
    "first_seen": "2026-12-20T22:59:28.495703+00:00"
+  },
+  {
+   "id": "df245cef768f",
+   "title": "Robotics Operator - Working Student (20hrs / week)",
+   "company": "Sensmore",
+   "location": "Berlin Office",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
+   "source": "Arbeitnow",
+   "score": 80,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T06:40:13+00:00",
+   "first_seen": "2026-12-25T11:54:09.006866+00:00"
   },
   {
    "id": "e63e3c166e43",
@@ -163,44 +182,6 @@
    ],
    "posted": "2026-12-19T03:40:15+00:00",
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "84764abfaf6f",
-   "title": "Factory Software Integration Engineering Intern (April - September 2027)",
-   "company": "Rivianvw.tech",
-   "location": "Berlin",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/factory-software-integration-engineering-intern-april-september-2027-berlin-279845",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T09:40:11+00:00",
-   "first_seen": "2026-12-18T10:54:09.177478+00:00"
-  },
-  {
-   "id": "e14a51ae0a1d",
-   "title": "Data Center Warehouse Specialist",
-   "company": "Nebius",
-   "location": "Harlow",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/data-center-warehouse-specialist-harlow-465263",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T03:55:25+00:00",
-   "first_seen": "2026-12-18T10:54:09.177478+00:00"
   },
   {
    "id": "d96261a46ca5",
@@ -307,11 +288,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-test-engineer-mechanical-flight-control-system-all-genders-munich-242298",
    "source": "Arbeitnow",
-   "score": 50,
+   "score": 42,
    "sponsor": false,
    "reasons": [
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-24T09:40:14+00:00",
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
@@ -334,24 +315,6 @@
    ],
    "posted": "2026-12-22T18:40:17+00:00",
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
-   "id": "d604ce88e000",
-   "title": "Senior Linux Kernel Driver Engineer",
-   "company": "Fractile",
-   "location": "London, UK",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Driving & Transport",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/fractile/senior-linux-kernel-driver-engineer-london-467410",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T03:40:18+00:00",
-   "first_seen": "2026-12-18T10:54:09.177478+00:00"
   },
   {
    "id": "941e0a9b4362",
@@ -802,6 +765,24 @@
    ],
    "posted": "2026-12-25T00:31:35+00:00",
    "first_seen": "2026-12-25T04:05:23.995438+00:00"
+  },
+  {
+   "id": "71289f62652e",
+   "title": "Mechanical Engineering Director (f/m/d)",
+   "company": "Focused",
+   "location": "Darmstadt, DE",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/mechanical-engineering-director-darmstadt-289004",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-25T09:40:15+00:00",
+   "first_seen": "2026-12-25T11:54:09.006866+00:00"
   },
   {
    "id": "7877162fbd5e",
@@ -1378,42 +1359,6 @@
    ],
    "posted": "2026-12-18T18:55:37+00:00",
    "first_seen": "2026-12-18T23:15:47.277587+00:00"
-  },
-  {
-   "id": "48e56ed22c0b",
-   "title": "Responsable Qualité Fruits et Légumes",
-   "company": "Teampicnic",
-   "location": "Paris, Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Agriculture & Farm",
-   "url": "https://www.arbeitnow.fr/jobs/companies/teampicnic/responsable-qualite-fruits-et-legumes-paris-paris-273190",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T06:55:25+00:00",
-   "first_seen": "2026-12-18T10:54:09.177478+00:00"
-  },
-  {
-   "id": "df7fbbf0a491",
-   "title": "Senior Logistics Consultant | Microsoft Dynamics 365 | AI",
-   "company": "Hsogroupbv",
-   "location": "Veenendaal",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/senior-logistics-consultant-microsoft-dynamics-365-ai-veenendaal-407230",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T06:55:22+00:00",
-   "first_seen": "2026-12-18T10:54:09.177478+00:00"
   }
  ],
  "expired": {
@@ -1921,6 +1866,11 @@
   "bc40c51ca262": "2026-12-25T04:05:23.995438+00:00",
   "b27446920679": "2026-12-25T04:05:23.995438+00:00",
   "5a2e548430d9": "2026-12-25T04:05:23.995438+00:00",
-  "abde60a47d32": "2026-12-25T04:05:23.995438+00:00"
+  "abde60a47d32": "2026-12-25T04:05:23.995438+00:00",
+  "84764abfaf6f": "2026-12-25T11:54:09.006866+00:00",
+  "e14a51ae0a1d": "2026-12-25T11:54:09.006866+00:00",
+  "d604ce88e000": "2026-12-25T11:54:09.006866+00:00",
+  "48e56ed22c0b": "2026-12-25T11:54:09.006866+00:00",
+  "df7fbbf0a491": "2026-12-25T11:54:09.006866+00:00"
  }
 }
