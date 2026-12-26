@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:24:01.914282+00:00",
+ "updated": "2026-12-26T19:14:35.592222+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -184,120 +184,6 @@
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
   },
   {
-   "id": "923d20e5bbc9",
-   "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
-   "company": "Nebius",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-25T15:55:33+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "590933ece409",
-   "title": "Data Center IT Technician",
-   "company": "Nebius",
-   "location": "Béthune, Pas-de-Calais",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/nebius/data-center-it-technician-bethune-pas-de-calais-72397",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-25T15:55:34+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "3828416ecae4",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-25T12:40:25+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "835d49d70d0c",
-   "title": "Drone System Reliability Technician and Pilot",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Orly",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/drone-system-reliability-technician-and-pilot-orly-388817",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-25T12:40:25+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "6e98498cd225",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-25T12:40:24+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "7012608b496c",
-   "title": "Data Center Warehouse Specialist",
-   "company": "Nebius",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/data-center-warehouse-specialist-amsterdam-220778",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-25T15:55:33+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
    "id": "945c935f3c96",
    "title": "Mechanical Systems Engineer - Landing Gear (all genders)",
    "company": "væridion",
@@ -315,6 +201,120 @@
    ],
    "posted": "2026-12-26T03:40:15+00:00",
    "first_seen": "2026-12-26T11:24:01.914282+00:00"
+  },
+  {
+   "id": "923d20e5bbc9",
+   "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
+   "company": "Nebius",
+   "location": "London",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105",
+   "source": "Arbeitnow",
+   "score": 42,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-25T15:55:33+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "590933ece409",
+   "title": "Data Center IT Technician",
+   "company": "Nebius",
+   "location": "Béthune, Pas-de-Calais",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/nebius/data-center-it-technician-bethune-pas-de-calais-72397",
+   "source": "Arbeitnow",
+   "score": 42,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-25T15:55:34+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "3828416ecae4",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
+   "source": "Arbeitnow",
+   "score": 42,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-25T12:40:25+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "835d49d70d0c",
+   "title": "Drone System Reliability Technician and Pilot",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Orly",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/drone-system-reliability-technician-and-pilot-orly-388817",
+   "source": "Arbeitnow",
+   "score": 42,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-25T12:40:25+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "6e98498cd225",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
+   "source": "Arbeitnow",
+   "score": 42,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-25T12:40:24+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "7012608b496c",
+   "title": "Data Center Warehouse Specialist",
+   "company": "Nebius",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/data-center-warehouse-specialist-amsterdam-220778",
+   "source": "Arbeitnow",
+   "score": 42,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-25T15:55:33+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
   },
   {
    "id": "2ac6e5b13de4",
@@ -1037,24 +1037,6 @@
    ],
    "posted": "2026-12-20T21:07:46+00:00",
    "first_seen": "2026-12-20T22:59:28.495703+00:00"
-  },
-  {
-   "id": "d101c7ae0cc4",
-   "title": "Account Executive, Logistics",
-   "company": "Altanaai",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/altanaai/account-executive-logistics-london-112803",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-19T15:55:28+00:00",
-   "first_seen": "2026-12-19T18:58:33.647489+00:00"
   }
  ],
  "expired": {
@@ -1592,6 +1574,7 @@
   "c875bd28fa2b": "2026-12-26T11:24:01.914282+00:00",
   "36fedbd5a87d": "2026-12-26T11:24:01.914282+00:00",
   "2dd5aae70b89": "2026-12-26T11:24:01.914282+00:00",
-  "a01e603b26b2": "2026-12-26T11:24:01.914282+00:00"
+  "a01e603b26b2": "2026-12-26T11:24:01.914282+00:00",
+  "d101c7ae0cc4": "2026-12-26T19:14:35.592222+00:00"
  }
 }
