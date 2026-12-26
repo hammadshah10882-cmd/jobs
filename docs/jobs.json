@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:21:23.671086+00:00",
+ "updated": "2026-12-26T04:03:22.881192+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -182,44 +182,6 @@
    ],
    "posted": "2026-12-19T03:40:15+00:00",
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "d96261a46ca5",
-   "title": "Engineering Manager, Guardian",
-   "company": "Openai",
-   "location": "London, UK",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/engineering-manager-guardian-london-348320",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T21:40:13+00:00",
-   "first_seen": "2026-12-18T23:15:47.277587+00:00"
-  },
-  {
-   "id": "2ec53b00a507",
-   "title": "Account Executive (Hotels)",
-   "company": "Lightspeedhq",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/lightspeedhq/account-executive-hotels-london-25832",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-18T18:40:14+00:00",
-   "first_seen": "2026-12-18T23:15:47.277587+00:00"
   },
   {
    "id": "58acbea3b25b",
@@ -755,24 +717,6 @@
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
   },
   {
-   "id": "225d33dd056b",
-   "title": "Principal Mechanical Engineer I",
-   "company": "CesiumAstro",
-   "location": "Cambridge, United Kingdom",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/principal-mechanical-engineer-i-cambridge-united-kingdom-413457",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-25T03:07:32+00:00",
-   "first_seen": "2026-12-25T04:05:23.995438+00:00"
-  },
-  {
    "id": "ce5e48634eb9",
    "title": "Senior AV Technician - Iconic client site (central London)",
    "company": "Kinly",
@@ -788,24 +732,6 @@
     "Bilkul nayi (24 ghante)"
    ],
    "posted": "2026-12-24T21:31:41+00:00",
-   "first_seen": "2026-12-25T04:05:23.995438+00:00"
-  },
-  {
-   "id": "103df56bbbe5",
-   "title": "Senior Business Developer - Ports & Logistics",
-   "company": "All Your BI",
-   "location": "Rotterdam, Zuid-Holland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/senior-business-developer-ports-logistics-rotterdam-379586",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-25T00:31:35+00:00",
    "first_seen": "2026-12-25T04:05:23.995438+00:00"
   },
   {
@@ -825,6 +751,60 @@
    ],
    "posted": "2026-12-25T09:40:15+00:00",
    "first_seen": "2026-12-25T11:54:09.006866+00:00"
+  },
+  {
+   "id": "ba43ccf16616",
+   "title": "Sondeur - Chef d'équipe F/H",
+   "company": "Groupe Fondasol",
+   "location": "Montbéliard, Bourgogne-Franche-Comté, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-f-h-montbeliard-301921",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-26T00:31:38+00:00",
+   "first_seen": "2026-12-26T04:03:22.881192+00:00"
+  },
+  {
+   "id": "225d33dd056b",
+   "title": "Principal Mechanical Engineer I",
+   "company": "CesiumAstro",
+   "location": "Cambridge, United Kingdom",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/principal-mechanical-engineer-i-cambridge-united-kingdom-413457",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-25T03:07:32+00:00",
+   "first_seen": "2026-12-25T04:05:23.995438+00:00"
+  },
+  {
+   "id": "103df56bbbe5",
+   "title": "Senior Business Developer - Ports & Logistics",
+   "company": "All Your BI",
+   "location": "Rotterdam, Zuid-Holland, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/senior-business-developer-ports-logistics-rotterdam-379586",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-25T00:31:35+00:00",
+   "first_seen": "2026-12-25T04:05:23.995438+00:00"
   },
   {
    "id": "865fb792dc84",
@@ -1239,114 +1219,6 @@
    ],
    "posted": "2026-12-19T03:40:17+00:00",
    "first_seen": "2026-12-19T10:25:27.088044+00:00"
-  },
-  {
-   "id": "0abae6390c9f",
-   "title": "Senior SAP Business Consultant Logistics & AI",
-   "company": "Aveniq AG",
-   "location": "Baden, Aargau, Schweiz",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/aveniq-ag/senior-sap-business-consultant-logistics-ai-baden-142149",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T21:31:36+00:00",
-   "first_seen": "2026-12-18T23:15:47.277587+00:00"
-  },
-  {
-   "id": "c4c5186fef5a",
-   "title": "C005823 Principal Technician (ICT Systems) (CTS) - THU 14 Jan",
-   "company": "Emw",
-   "location": "The Hague, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005823-principal-technician-ict-systems-cts-thu-14-jan-the-hague-169781",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T22:20:13+00:00",
-   "first_seen": "2026-12-19T03:26:27.115543+00:00"
-  },
-  {
-   "id": "56e04c8f4c20",
-   "title": "C005819 Principal Technician (ICT Systems) (NS) - TUE 12 Jan",
-   "company": "Emw",
-   "location": "The Hague, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005819-principal-technician-ict-systems-ns-tue-12-jan-the-hague-221031",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T22:20:13+00:00",
-   "first_seen": "2026-12-19T03:26:27.115543+00:00"
-  },
-  {
-   "id": "11ec055f3d16",
-   "title": "C005817 Principal Technician (ICT Systems) (NS) - THU 14 Jan",
-   "company": "Emw",
-   "location": "The Hague, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005817-principal-technician-ict-systems-ns-thu-14-jan-the-hague-477636",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T22:20:13+00:00",
-   "first_seen": "2026-12-19T03:26:27.115543+00:00"
-  },
-  {
-   "id": "91e820bf4243",
-   "title": "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d)",
-   "company": "Ewor",
-   "location": "Duisburg",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-duisburg-221120",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T18:55:37+00:00",
-   "first_seen": "2026-12-18T23:15:47.277587+00:00"
-  },
-  {
-   "id": "ba2db6125326",
-   "title": "Mechanical QC Inspector | Germany",
-   "company": "Kirbygroupengineering",
-   "location": "",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/mechanical-qc-inspector-germany-20745",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-18T18:55:37+00:00",
-   "first_seen": "2026-12-18T23:15:47.277587+00:00"
   }
  ],
  "expired": {
@@ -1866,6 +1738,14 @@
   "cc390de1a721": "2026-12-25T20:21:23.671086+00:00",
   "5e88a8adbae4": "2026-12-25T20:21:23.671086+00:00",
   "d38f5dcc0e2e": "2026-12-25T20:21:23.671086+00:00",
-  "740dabaae523": "2026-12-25T20:21:23.671086+00:00"
+  "740dabaae523": "2026-12-25T20:21:23.671086+00:00",
+  "d96261a46ca5": "2026-12-26T04:03:22.881192+00:00",
+  "2ec53b00a507": "2026-12-26T04:03:22.881192+00:00",
+  "0abae6390c9f": "2026-12-26T04:03:22.881192+00:00",
+  "c4c5186fef5a": "2026-12-26T04:03:22.881192+00:00",
+  "56e04c8f4c20": "2026-12-26T04:03:22.881192+00:00",
+  "11ec055f3d16": "2026-12-26T04:03:22.881192+00:00",
+  "91e820bf4243": "2026-12-26T04:03:22.881192+00:00",
+  "ba2db6125326": "2026-12-26T04:03:22.881192+00:00"
  }
 }
