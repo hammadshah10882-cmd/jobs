@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:21:27.998323+00:00",
+ "updated": "2026-12-27T23:24:49.328792+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -88,24 +88,42 @@
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
   },
   {
-   "id": "9f8170680b33",
-   "title": "Logistics Coordinator",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
+   "id": "093885ecd39e",
+   "title": "CNC Turner / Tourneur CNC",
+   "company": "The Exploration Company",
+   "location": "Bordeaux",
    "country": "Germany",
    "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/logistics-coordinator-germany-26623",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/cnc-turner-tourneur-cnc-bordeaux-55097",
    "source": "Arbeitnow",
-   "score": 82,
+   "score": 80,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
+    "Bilkul nayi (24 ghante)"
    ],
-   "posted": "2026-12-20T18:40:13+00:00",
-   "first_seen": "2026-12-20T22:59:28.495703+00:00"
+   "posted": "2026-12-27T21:40:20+00:00",
+   "first_seen": "2026-12-27T23:24:49.328792+00:00"
+  },
+  {
+   "id": "cad70fd504cd",
+   "title": "Welding Engineer",
+   "company": "The Exploration Company",
+   "location": "Bordeaux",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Welding & Fabrication",
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
+   "source": "Arbeitnow",
+   "score": 80,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-27T21:40:20+00:00",
+   "first_seen": "2026-12-27T23:24:49.328792+00:00"
   },
   {
    "id": "df245cef768f",
@@ -220,6 +238,25 @@
    ],
    "posted": "2026-12-27T15:55:29+00:00",
    "first_seen": "2026-12-27T19:21:27.998323+00:00"
+  },
+  {
+   "id": "e451de97369f",
+   "title": "Software Engineer, Guardian",
+   "company": "Openai",
+   "location": "London, UK",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Security",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/software-engineer-guardian-london-453619",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-27T18:40:13+00:00",
+   "first_seen": "2026-12-27T23:24:49.328792+00:00"
   },
   {
    "id": "945c935f3c96",
@@ -1039,24 +1076,6 @@
    ],
    "posted": "2026-12-21T18:40:26+00:00",
    "first_seen": "2026-12-21T22:19:47.633742+00:00"
-  },
-  {
-   "id": "1c6939570f86",
-   "title": "Chef de projet Design - CDI Paris - Theodo Experience",
-   "company": "Theodo",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/chef-de-projet-design-cdi-paris-theodo-experience-204720",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-20T21:07:46+00:00",
-   "first_seen": "2026-12-20T22:59:28.495703+00:00"
   }
  ],
  "expired": {
@@ -1596,6 +1615,8 @@
   "2dd5aae70b89": "2026-12-26T11:24:01.914282+00:00",
   "a01e603b26b2": "2026-12-26T11:24:01.914282+00:00",
   "d101c7ae0cc4": "2026-12-26T19:14:35.592222+00:00",
-  "3f032b6ca233": "2026-12-27T19:21:27.998323+00:00"
+  "3f032b6ca233": "2026-12-27T19:21:27.998323+00:00",
+  "9f8170680b33": "2026-12-27T23:24:49.328792+00:00",
+  "1c6939570f86": "2026-12-27T23:24:49.328792+00:00"
  }
 }
