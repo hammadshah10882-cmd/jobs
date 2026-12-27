@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:31:57.656150+00:00",
+ "updated": "2026-12-27T19:21:27.998323+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -184,6 +184,44 @@
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
   },
   {
+   "id": "2b5d764c552b",
+   "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
+   "company": "Nebius",
+   "location": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Factory & Production",
+   "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-27T15:55:28+00:00",
+   "first_seen": "2026-12-27T19:21:27.998323+00:00"
+  },
+  {
+   "id": "e6d17e8c83d9",
+   "title": "Data Center IT Technician",
+   "company": "Nebius",
+   "location": "Harlow",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/data-center-it-technician-harlow-449238",
+   "source": "Arbeitnow",
+   "score": 50,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-27T15:55:29+00:00",
+   "first_seen": "2026-12-27T19:21:27.998323+00:00"
+  },
+  {
    "id": "945c935f3c96",
    "title": "Mechanical Systems Engineer - Landing Gear (all genders)",
    "company": "væridion",
@@ -353,24 +391,6 @@
    ],
    "posted": "2026-12-22T18:40:17+00:00",
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
-   "id": "3f032b6ca233",
-   "title": "Alternance Chef de Projet Social Media & Influence F/H",
-   "company": "wppmedia",
-   "location": "Paris",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/wppmedia/alternance-chef-de-projet-social-media-influence-f-h-paris-356058",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-20T09:55:20+00:00",
-   "first_seen": "2026-12-20T18:58:51.680786+00:00"
   },
   {
    "id": "5bed7d47fa68",
@@ -1575,6 +1595,7 @@
   "36fedbd5a87d": "2026-12-26T11:24:01.914282+00:00",
   "2dd5aae70b89": "2026-12-26T11:24:01.914282+00:00",
   "a01e603b26b2": "2026-12-26T11:24:01.914282+00:00",
-  "d101c7ae0cc4": "2026-12-26T19:14:35.592222+00:00"
+  "d101c7ae0cc4": "2026-12-26T19:14:35.592222+00:00",
+  "3f032b6ca233": "2026-12-27T19:21:27.998323+00:00"
  }
 }
