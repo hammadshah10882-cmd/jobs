@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:01:29.163718+00:00",
+ "updated": "2026-12-29T13:14:16.597161+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -143,25 +143,6 @@
    ],
    "posted": "2026-12-25T06:40:13+00:00",
    "first_seen": "2026-12-25T11:54:09.006866+00:00"
-  },
-  {
-   "id": "58acbea3b25b",
-   "title": "Principal Product Manager, AI Software Factory",
-   "company": "gitlab",
-   "location": "Remote",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-principal-product-manager-ai-software-factory-154554",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-22T03:55:24+00:00",
-   "first_seen": "2026-12-22T05:03:18.979929+00:00"
   },
   {
    "id": "876f9e2248c6",
@@ -333,24 +314,6 @@
    ],
    "posted": "2026-12-22T18:40:17+00:00",
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
-   "id": "7b77afaade4c",
-   "title": "(Mid/Senior) Robotics or Mechatronics Technician/Engineer (m/f/d)",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/mid-senior-robotics-or-mechatronics-technician-engineer-munich-bavaria-399113",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-22T03:55:26+00:00",
-   "first_seen": "2026-12-22T05:03:18.979929+00:00"
   },
   {
    "id": "4e1eac577ad8",
@@ -585,6 +548,24 @@
    ],
    "posted": "2026-12-24T21:31:41+00:00",
    "first_seen": "2026-12-25T04:05:23.995438+00:00"
+  },
+  {
+   "id": "83ab01adf8ef",
+   "title": "CDI - Chef de produit F/H",
+   "company": "FLEURY MICHON",
+   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/cdi-chef-de-produit-f-h-la-meilleraie-tillay-462481",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-29T09:31:31+00:00",
+   "first_seen": "2026-12-29T13:14:16.597161+00:00"
   },
   {
    "id": "590933ece409",
@@ -1544,6 +1525,8 @@
   "5bed7d47fa68": "2026-12-29T00:01:29.163718+00:00",
   "4c65e9538c78": "2026-12-29T00:01:29.163718+00:00",
   "fe2253c523df": "2026-12-29T00:01:29.163718+00:00",
-  "74085169d550": "2026-12-29T00:01:29.163718+00:00"
+  "74085169d550": "2026-12-29T00:01:29.163718+00:00",
+  "58acbea3b25b": "2026-12-29T13:14:16.597161+00:00",
+  "7b77afaade4c": "2026-12-29T13:14:16.597161+00:00"
  }
 }
