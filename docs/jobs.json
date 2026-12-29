@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:50:22.450620+00:00",
+ "updated": "2026-12-29T00:01:29.163718+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -97,11 +97,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/cnc-turner-tourneur-cnc-bordeaux-55097",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-27T21:40:20+00:00",
    "first_seen": "2026-12-27T23:24:49.328792+00:00"
@@ -116,11 +116,11 @@
    "field": "Welding & Fabrication",
    "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-27T21:40:20+00:00",
    "first_seen": "2026-12-27T23:24:49.328792+00:00"
@@ -211,11 +211,11 @@
    "field": "Factory & Production",
    "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731",
    "source": "Arbeitnow",
-   "score": 50,
+   "score": 42,
    "sponsor": false,
    "reasons": [
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-27T15:55:28+00:00",
    "first_seen": "2026-12-27T19:21:27.998323+00:00"
@@ -230,11 +230,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/data-center-it-technician-harlow-449238",
    "source": "Arbeitnow",
-   "score": 50,
+   "score": 42,
    "sponsor": false,
    "reasons": [
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-27T15:55:29+00:00",
    "first_seen": "2026-12-27T19:21:27.998323+00:00"
@@ -249,11 +249,11 @@
    "field": "Security",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/software-engineer-guardian-london-453619",
    "source": "Arbeitnow",
-   "score": 50,
+   "score": 42,
    "sponsor": false,
    "reasons": [
     "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-27T18:40:13+00:00",
    "first_seen": "2026-12-27T23:24:49.328792+00:00"
@@ -286,44 +286,6 @@
    "region": "Europe",
    "field": "Factory & Production",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-25T15:55:33+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "590933ece409",
-   "title": "Data Center IT Technician",
-   "company": "Nebius",
-   "location": "Béthune, Pas-de-Calais",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/nebius/data-center-it-technician-bethune-pas-de-calais-72397",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-25T15:55:34+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "7012608b496c",
-   "title": "Data Center Warehouse Specialist",
-   "company": "Nebius",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/data-center-warehouse-specialist-amsterdam-220778",
    "source": "Arbeitnow",
    "score": 42,
    "sponsor": false,
@@ -371,60 +333,6 @@
    ],
    "posted": "2026-12-22T18:40:17+00:00",
    "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
-   "id": "5bed7d47fa68",
-   "title": "Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI",
-   "company": "OSCAR GmbH",
-   "location": "Cologne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.com/jobs/companies/oscar-gmbh/junior-data-engineer-schwerpunkt-data-warehouse-und-ki-cologne-370005",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-21T19:17:33+00:00",
-   "first_seen": "2026-12-21T22:19:47.633742+00:00"
-  },
-  {
-   "id": "4c65e9538c78",
-   "title": "Working Student (f/m/x) Robot Remote Operator",
-   "company": "Magazino GmbH",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-21T14:31:04+00:00",
-   "first_seen": "2026-12-21T22:19:47.633742+00:00"
-  },
-  {
-   "id": "fe2253c523df",
-   "title": "Werkstudent (w/m/x) Robot Remote Operator",
-   "company": "Magazino GmbH",
-   "location": "Munich",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-21T14:31:03+00:00",
-   "first_seen": "2026-12-21T22:19:47.633742+00:00"
   },
   {
    "id": "7b77afaade4c",
@@ -677,6 +585,42 @@
    ],
    "posted": "2026-12-24T21:31:41+00:00",
    "first_seen": "2026-12-25T04:05:23.995438+00:00"
+  },
+  {
+   "id": "590933ece409",
+   "title": "Data Center IT Technician",
+   "company": "Nebius",
+   "location": "Béthune, Pas-de-Calais",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/nebius/data-center-it-technician-bethune-pas-de-calais-72397",
+   "source": "Arbeitnow",
+   "score": 35,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr"
+   ],
+   "posted": "2026-12-25T15:55:34+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "7012608b496c",
+   "title": "Data Center Warehouse Specialist",
+   "company": "Nebius",
+   "location": "Amsterdam",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/data-center-warehouse-specialist-amsterdam-220778",
+   "source": "Arbeitnow",
+   "score": 35,
+   "sponsor": false,
+   "reasons": [
+    "Rehaish ya safar ka zikr"
+   ],
+   "posted": "2026-12-25T15:55:33+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
   },
   {
    "id": "3828416ecae4",
@@ -1055,24 +999,6 @@
    ],
    "posted": "2026-12-23T03:31:51+00:00",
    "first_seen": "2026-12-23T11:57:09.555003+00:00"
-  },
-  {
-   "id": "74085169d550",
-   "title": "Laboratory technician",
-   "company": "Orakl Oncology",
-   "location": "Villejuif",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/orakl-oncology/laboratory-technician-villejuif-149369",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-21T18:40:26+00:00",
-   "first_seen": "2026-12-21T22:19:47.633742+00:00"
   }
  ],
  "expired": {
@@ -1614,6 +1540,10 @@
   "d101c7ae0cc4": "2026-12-26T19:14:35.592222+00:00",
   "3f032b6ca233": "2026-12-27T19:21:27.998323+00:00",
   "9f8170680b33": "2026-12-27T23:24:49.328792+00:00",
-  "1c6939570f86": "2026-12-27T23:24:49.328792+00:00"
+  "1c6939570f86": "2026-12-27T23:24:49.328792+00:00",
+  "5bed7d47fa68": "2026-12-29T00:01:29.163718+00:00",
+  "4c65e9538c78": "2026-12-29T00:01:29.163718+00:00",
+  "fe2253c523df": "2026-12-29T00:01:29.163718+00:00",
+  "74085169d550": "2026-12-29T00:01:29.163718+00:00"
  }
 }
