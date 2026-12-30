@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:28:58.663800+00:00",
+ "updated": "2026-12-30T12:28:16.438346+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -278,42 +278,6 @@
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
   },
   {
-   "id": "08a73df0204b",
-   "title": "STAGE : Machine learning appliqué à la maintenance prédictive des équipements satellite",
-   "company": "HEMERIA",
-   "location": "Toulouse, Occitanie, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-machine-learning-applique-a-la-maintenance-predictive-des-equipements-satellite-toulouse-305674",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T09:31:27+00:00",
-   "first_seen": "2026-12-23T11:57:09.555003+00:00"
-  },
-  {
-   "id": "46ba27021c62",
-   "title": "Chef d'équipe logistique / Team Leader H/F, LESQUIN - Forfait jours",
-   "company": "Le Fourgon",
-   "location": "Lesquin, Hauts-de-France, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/le-fourgon/chef-dequipe-logistique-team-leader-h-f-lesquin-forfait-jours-302125",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T03:31:49+00:00",
-   "first_seen": "2026-12-23T11:57:09.555003+00:00"
-  },
-  {
    "id": "4b0d4886415d",
    "title": "Senior Red Team Operator, Applications (CREST Certified)",
    "company": "Armadin",
@@ -422,24 +386,6 @@
    "first_seen": "2026-12-25T04:05:23.995438+00:00"
   },
   {
-   "id": "83ab01adf8ef",
-   "title": "CDI - Chef de produit F/H",
-   "company": "FLEURY MICHON",
-   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/cdi-chef-de-produit-f-h-la-meilleraie-tillay-462481",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-29T09:31:31+00:00",
-   "first_seen": "2026-12-29T13:14:16.597161+00:00"
-  },
-  {
    "id": "3116598cc031",
    "title": "Chef de projet Copier",
    "company": "Icam",
@@ -530,6 +476,24 @@
    "first_seen": "2026-12-30T04:28:58.663800+00:00"
   },
   {
+   "id": "0cd18d18ac81",
+   "title": "Senior Logistics Manager",
+   "company": "Full Stack Supply Co",
+   "location": "Chamonix, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.fr/jobs/companies/full-stack-supply-co/senior-logistics-manager-chamonix-175900",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-30T08:20:07+00:00",
+   "first_seen": "2026-12-30T12:28:16.438346+00:00"
+  },
+  {
    "id": "590933ece409",
    "title": "Data Center IT Technician",
    "company": "Nebius",
@@ -618,6 +582,24 @@
    ],
    "posted": "2026-12-25T12:40:24+00:00",
    "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "83ab01adf8ef",
+   "title": "CDI - Chef de produit F/H",
+   "company": "FLEURY MICHON",
+   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/cdi-chef-de-produit-f-h-la-meilleraie-tillay-462481",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-29T09:31:31+00:00",
+   "first_seen": "2026-12-29T13:14:16.597161+00:00"
   },
   {
    "id": "ba43ccf16616",
@@ -906,42 +888,6 @@
    ],
    "posted": "2026-12-23T15:40:27+00:00",
    "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
-   "id": "c7cdd44f7203",
-   "title": "Maintenance Project Engineer / Project Manager",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/maintenance-project-engineer-project-manager-basel-66243",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-23T06:31:33+00:00",
-   "first_seen": "2026-12-23T11:57:09.555003+00:00"
-  },
-  {
-   "id": "8a3aa2097508",
-   "title": "Meewerkend Teamleider Warehouse Apeldoorn",
-   "company": "Topgeschenken Nederland B.V.",
-   "location": "Apeldoorn, Gelderland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/topgeschenken-nederland-bv/meewerkend-teamleider-warehouse-apeldoorn-346860",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-23T03:31:51+00:00",
-   "first_seen": "2026-12-23T11:57:09.555003+00:00"
   }
  ],
  "expired": {
@@ -1497,6 +1443,10 @@
   "a6d0e5ca2b00": "2026-12-29T21:40:28.576910+00:00",
   "876f9e2248c6": "2026-12-30T04:28:58.663800+00:00",
   "adb906bcde7d": "2026-12-30T04:28:58.663800+00:00",
-  "c111eb50b45e": "2026-12-30T04:28:58.663800+00:00"
+  "c111eb50b45e": "2026-12-30T04:28:58.663800+00:00",
+  "08a73df0204b": "2026-12-30T12:28:16.438346+00:00",
+  "46ba27021c62": "2026-12-30T12:28:16.438346+00:00",
+  "c7cdd44f7203": "2026-12-30T12:28:16.438346+00:00",
+  "8a3aa2097508": "2026-12-30T12:28:16.438346+00:00"
  }
 }
