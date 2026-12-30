@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:28:16.438346+00:00",
+ "updated": "2026-12-30T20:59:21.264178+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -97,11 +97,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-mechanical-engineer-amsterdam-256640",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-29T15:51:48+00:00",
    "first_seen": "2026-12-29T21:40:28.576910+00:00"
@@ -404,42 +404,6 @@
    "first_seen": "2026-12-29T21:40:28.576910+00:00"
   },
   {
-   "id": "6c60fd05db8b",
-   "title": "Chef de projet",
-   "company": "Icam",
-   "location": "Schiltigheim",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/icam/chef-de-projet-schiltigheim-278355",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-29T14:30:45+00:00",
-   "first_seen": "2026-12-29T21:40:28.576910+00:00"
-  },
-  {
-   "id": "82dd28702e65",
-   "title": "Mechanical Engineer - Actuator Engineer",
-   "company": "Coprod",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/mechanical-engineer-actuator-engineer-lausanne-163318",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-29T15:40:19+00:00",
-   "first_seen": "2026-12-29T21:40:28.576910+00:00"
-  },
-  {
    "id": "49d1b06d3112",
    "title": "Senior Logistics Manager",
    "company": "Full Stack Supply Co",
@@ -492,6 +456,42 @@
    ],
    "posted": "2026-12-30T08:20:07+00:00",
    "first_seen": "2026-12-30T12:28:16.438346+00:00"
+  },
+  {
+   "id": "81c0dc800fb7",
+   "title": "Créez votre emploi chez sanu : chef·fe de projet senior (50 à 80 %)",
+   "company": "sanu future learning ag",
+   "location": "Biel/Bienne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.ch/jobs/companies/sanu-future-learning-ag/creez-votre-emploi-chez-sanu-cheffe-de-projet-senior-50-a-80-biel-bienne-388856",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-30T12:32:24+00:00",
+   "first_seen": "2026-12-24T20:25:14.179744+00:00"
+  },
+  {
+   "id": "bbe545e46b7f",
+   "title": "Senior Data Analyst, Driver Supply",
+   "company": "Relay",
+   "location": "London - Hybrid",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Driving & Transport",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/relay/senior-data-analyst-driver-supply-london-210641",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-30T18:40:14+00:00",
+   "first_seen": "2026-12-30T20:59:21.264178+00:00"
   },
   {
    "id": "590933ece409",
@@ -582,6 +582,42 @@
    ],
    "posted": "2026-12-25T12:40:24+00:00",
    "first_seen": "2026-12-25T20:21:23.671086+00:00"
+  },
+  {
+   "id": "6c60fd05db8b",
+   "title": "Chef de projet",
+   "company": "Icam",
+   "location": "Schiltigheim",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Hospitality & Kitchen",
+   "url": "https://www.arbeitnow.fr/jobs/companies/icam/chef-de-projet-schiltigheim-278355",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-29T14:30:45+00:00",
+   "first_seen": "2026-12-29T21:40:28.576910+00:00"
+  },
+  {
+   "id": "82dd28702e65",
+   "title": "Mechanical Engineer - Actuator Engineer",
+   "company": "Coprod",
+   "location": "Lausanne",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/mechanical-engineer-actuator-engineer-lausanne-163318",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-29T15:40:19+00:00",
+   "first_seen": "2026-12-29T21:40:28.576910+00:00"
   },
   {
    "id": "83ab01adf8ef",
@@ -692,24 +728,6 @@
    "first_seen": "2026-12-24T20:25:14.179744+00:00"
   },
   {
-   "id": "81c0dc800fb7",
-   "title": "Créez votre emploi chez sanu : chef·fe de projet senior (50 à 80 %)",
-   "company": "sanu future learning ag",
-   "location": "Biel/Bienne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.ch/jobs/companies/sanu-future-learning-ag/creez-votre-emploi-chez-sanu-cheffe-de-projet-senior-50-a-80-biel-bienne-388856",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-24T17:47:19+00:00",
-   "first_seen": "2026-12-24T20:25:14.179744+00:00"
-  },
-  {
    "id": "7877162fbd5e",
    "title": "Principal Thermo-Mechanical Engineer- Paris/Grenoble",
    "company": "Vinci",
@@ -798,96 +816,6 @@
    ],
    "posted": "2026-12-23T21:31:54+00:00",
    "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "38044ccb31c9",
-   "title": "Werkstudent (m/w/d)  als Fahrer / Chauffeur der Geschäftsführung",
-   "company": "60 seconds to napoli Holding GmbH",
-   "location": "Dortmund, Nordrhein-Westfalen, Deutschland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Driving & Transport",
-   "url": "https://www.arbeitnow.com/jobs/companies/60-seconds-to-napoli-holding-gmbh/werkstudent-als-fahrer-chauffeur-der-geschaftsfuhrung-dortmund-4658",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-23T12:32:00+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
-   "id": "af5edf4f927d",
-   "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
-   "company": "Imnoo AG",
-   "location": "Remote job",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-23T18:31:30+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
-   "id": "5dd739170584",
-   "title": "(Senior) Software Engineer – Logistics",
-   "company": "Brack.Alltron AG",
-   "location": "Mägenwil, Aargau, Schweiz",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/senior-software-engineer-logistics-magenwil-40332",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-23T15:31:34+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
-   "id": "030fb477761a",
-   "title": "Chief Information Security Officer (CISO)",
-   "company": "Yellowtail Conclusion",
-   "location": "Naarden, Noord-Holland, Nederland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/chief-information-security-officer-ciso-naarden-459829",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-23T18:31:36+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
-  },
-  {
-   "id": "d503599a2844",
-   "title": "Technical Information Security Officer",
-   "company": "Robin Radar",
-   "location": "Delft",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Security",
-   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/technical-information-security-officer-the-hague-146485",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-23T15:40:27+00:00",
-   "first_seen": "2026-12-23T20:22:07.904957+00:00"
   }
  ],
  "expired": {
@@ -1447,6 +1375,11 @@
   "08a73df0204b": "2026-12-30T12:28:16.438346+00:00",
   "46ba27021c62": "2026-12-30T12:28:16.438346+00:00",
   "c7cdd44f7203": "2026-12-30T12:28:16.438346+00:00",
-  "8a3aa2097508": "2026-12-30T12:28:16.438346+00:00"
+  "8a3aa2097508": "2026-12-30T12:28:16.438346+00:00",
+  "38044ccb31c9": "2026-12-30T20:59:21.264178+00:00",
+  "af5edf4f927d": "2026-12-30T20:59:21.264178+00:00",
+  "5dd739170584": "2026-12-30T20:59:21.264178+00:00",
+  "030fb477761a": "2026-12-30T20:59:21.264178+00:00",
+  "d503599a2844": "2026-12-30T20:59:21.264178+00:00"
  }
 }
