@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:40:28.576910+00:00",
+ "updated": "2026-12-30T04:28:58.663800+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -164,44 +164,6 @@
    "first_seen": "2026-12-25T11:54:09.006866+00:00"
   },
   {
-   "id": "876f9e2248c6",
-   "title": "Principal Mechanical Commissioning Engineer",
-   "company": "Volta",
-   "location": "United Kingdom - Remote",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/principal-mechanical-commissioning-engineer-london-429176",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-22T21:40:12+00:00",
-   "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
-   "id": "adb906bcde7d",
-   "title": "Tennis Systems Operator",
-   "company": "Hawkeyeinnovations",
-   "location": "UK Based with Global Travel",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hawkeyeinnovations/tennis-systems-operator-london-1553",
-   "source": "Arbeitnow",
-   "score": 50,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-22T18:40:12+00:00",
-   "first_seen": "2026-12-23T00:05:29.431686+00:00"
-  },
-  {
    "id": "2b5d764c552b",
    "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
    "company": "Nebius",
@@ -314,25 +276,6 @@
    ],
    "posted": "2026-12-24T09:40:14+00:00",
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
-  },
-  {
-   "id": "c111eb50b45e",
-   "title": "EMEA Logistics and Fulfillment Manager",
-   "company": "Ouster",
-   "location": "Europe | Netherland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/ouster/emea-logistics-and-fulfillment-manager-europe-netherland-95954",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-22T18:40:17+00:00",
-   "first_seen": "2026-12-23T00:05:29.431686+00:00"
   },
   {
    "id": "08a73df0204b",
@@ -549,6 +492,42 @@
    ],
    "posted": "2026-12-29T15:40:19+00:00",
    "first_seen": "2026-12-29T21:40:28.576910+00:00"
+  },
+  {
+   "id": "49d1b06d3112",
+   "title": "Senior Logistics Manager",
+   "company": "Full Stack Supply Co",
+   "location": "Lausanne, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/senior-logistics-manager-lausanne-473099",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-30T03:20:09+00:00",
+   "first_seen": "2026-12-30T04:28:58.663800+00:00"
+  },
+  {
+   "id": "ed76f053893d",
+   "title": "Senior Logistics Manager",
+   "company": "Full Stack Supply Co",
+   "location": "Bagnes, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/senior-logistics-manager-bagnes-74492",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-30T03:20:09+00:00",
+   "first_seen": "2026-12-30T04:28:58.663800+00:00"
   },
   {
    "id": "590933ece409",
@@ -1515,6 +1494,9 @@
   "5a485cc003d6": "2026-12-29T21:40:28.576910+00:00",
   "88e7b53b0654": "2026-12-29T21:40:28.576910+00:00",
   "f7f841c1ce74": "2026-12-29T21:40:28.576910+00:00",
-  "a6d0e5ca2b00": "2026-12-29T21:40:28.576910+00:00"
+  "a6d0e5ca2b00": "2026-12-29T21:40:28.576910+00:00",
+  "876f9e2248c6": "2026-12-30T04:28:58.663800+00:00",
+  "adb906bcde7d": "2026-12-30T04:28:58.663800+00:00",
+  "c111eb50b45e": "2026-12-30T04:28:58.663800+00:00"
  }
 }
