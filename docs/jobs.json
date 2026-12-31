@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:59:21.264178+00:00",
+ "updated": "2026-12-31T04:38:04.086536+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -278,78 +278,6 @@
    "first_seen": "2026-12-24T12:01:55.722174+00:00"
   },
   {
-   "id": "4b0d4886415d",
-   "title": "Senior Red Team Operator, Applications (CREST Certified)",
-   "company": "Armadin",
-   "location": "United Kingdom",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/armadin/senior-red-team-operator-applications-crest-certified-united-kingdom-170334",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-24T00:40:14+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "1b7b864e5219",
-   "title": "Franchise Owner-Operator",
-   "company": "Isembard",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/franchise-owner-operator-london-161655",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T21:40:10+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "125727ea832e",
-   "title": "CNC Machinist Talent Pool",
-   "company": "Isembard",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/cnc-machinist-talent-pool-london-115207",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T21:40:10+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "f51770bd822d",
-   "title": "Factory Advisor",
-   "company": "Isembard",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/factory-advisor-london-439307",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-23T21:40:10+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
    "id": "d3dbd4d8ea01",
    "title": "Senior Manufacturing Technician",
    "company": "Infinitesima",
@@ -402,42 +330,6 @@
    ],
    "posted": "2026-12-29T14:30:45+00:00",
    "first_seen": "2026-12-29T21:40:28.576910+00:00"
-  },
-  {
-   "id": "49d1b06d3112",
-   "title": "Senior Logistics Manager",
-   "company": "Full Stack Supply Co",
-   "location": "Lausanne, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/senior-logistics-manager-lausanne-473099",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-30T03:20:09+00:00",
-   "first_seen": "2026-12-30T04:28:58.663800+00:00"
-  },
-  {
-   "id": "ed76f053893d",
-   "title": "Senior Logistics Manager",
-   "company": "Full Stack Supply Co",
-   "location": "Bagnes, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/senior-logistics-manager-bagnes-74492",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-30T03:20:09+00:00",
-   "first_seen": "2026-12-30T04:28:58.663800+00:00"
   },
   {
    "id": "0cd18d18ac81",
@@ -584,6 +476,42 @@
    "first_seen": "2026-12-25T20:21:23.671086+00:00"
   },
   {
+   "id": "49d1b06d3112",
+   "title": "Senior Logistics Manager",
+   "company": "Full Stack Supply Co",
+   "location": "Lausanne, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/senior-logistics-manager-lausanne-473099",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-30T03:20:09+00:00",
+   "first_seen": "2026-12-30T04:28:58.663800+00:00"
+  },
+  {
+   "id": "ed76f053893d",
+   "title": "Senior Logistics Manager",
+   "company": "Full Stack Supply Co",
+   "location": "Bagnes, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/senior-logistics-manager-bagnes-74492",
+   "source": "Arbeitnow",
+   "score": 32,
+   "sponsor": false,
+   "reasons": [
+    "Nayi (3 din)"
+   ],
+   "posted": "2026-12-30T03:20:09+00:00",
+   "first_seen": "2026-12-30T04:28:58.663800+00:00"
+  },
+  {
    "id": "6c60fd05db8b",
    "title": "Chef de projet",
    "company": "Icam",
@@ -726,96 +654,6 @@
    ],
    "posted": "2026-12-24T15:40:16+00:00",
    "first_seen": "2026-12-24T20:25:14.179744+00:00"
-  },
-  {
-   "id": "7877162fbd5e",
-   "title": "Principal Thermo-Mechanical Engineer- Paris/Grenoble",
-   "company": "Vinci",
-   "location": "Paris / Grenoble",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/vinci/principal-thermo-mechanical-engineer-paris-grenoble-62731",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-24T00:40:13+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "5c1b5ccf7134",
-   "title": "Cdi - Responsable Chef De Produit Chaine Et Trame Femme (H/F)",
-   "company": "JACQUEMUS",
-   "location": "Paris HQ, Île de France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-responsable-chef-de-produit-chaine-et-trame-femme-h-f-paris-hq-ile-de-france-93749",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-24T00:27:15+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "5e428e7f4fe0",
-   "title": "CDI - CHEF DE PRODUIT JERSEY JUNIOR (H/F)",
-   "company": "JACQUEMUS",
-   "location": "Paris HQ, Île de France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-jersey-junior-h-f-paris-hq-ile-de-france-432764",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-24T00:27:15+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "e7d5c6ece955",
-   "title": "Opérateur CNC / Programmeur FAO",
-   "company": "Isembard",
-   "location": "Wissous",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/isembard/operateur-cnc-programmeur-fao-wissous-294540",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-23T21:40:12+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
-  },
-  {
-   "id": "19d72f0d10c4",
-   "title": "Maintenance Project Engineer / Project Manager - Aerospace",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/maintenance-project-engineer-project-manager-aerospace-basel-489205",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-23T21:31:54+00:00",
-   "first_seen": "2026-12-24T04:26:47.412592+00:00"
   }
  ],
  "expired": {
@@ -1380,6 +1218,15 @@
   "af5edf4f927d": "2026-12-30T20:59:21.264178+00:00",
   "5dd739170584": "2026-12-30T20:59:21.264178+00:00",
   "030fb477761a": "2026-12-30T20:59:21.264178+00:00",
-  "d503599a2844": "2026-12-30T20:59:21.264178+00:00"
+  "d503599a2844": "2026-12-30T20:59:21.264178+00:00",
+  "4b0d4886415d": "2026-12-31T04:38:04.086536+00:00",
+  "1b7b864e5219": "2026-12-31T04:38:04.086536+00:00",
+  "125727ea832e": "2026-12-31T04:38:04.086536+00:00",
+  "f51770bd822d": "2026-12-31T04:38:04.086536+00:00",
+  "7877162fbd5e": "2026-12-31T04:38:04.086536+00:00",
+  "5c1b5ccf7134": "2026-12-31T04:38:04.086536+00:00",
+  "5e428e7f4fe0": "2026-12-31T04:38:04.086536+00:00",
+  "e7d5c6ece955": "2026-12-31T04:38:04.086536+00:00",
+  "19d72f0d10c4": "2026-12-31T04:38:04.086536+00:00"
  }
 }
