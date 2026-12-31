@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:49:46.831676+00:00",
+ "updated": "2026-12-31T21:09:18.259959+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -273,6 +273,42 @@
    "first_seen": "2026-12-30T20:59:21.264178+00:00"
   },
   {
+   "id": "074edaacff4e",
+   "title": "Ingénieur Aéronautique (EASA B1) - Maintenance en Base",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-aeronautique-easa-b1-maintenance-en-base-basel-491491",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-31T15:31:32+00:00",
+   "first_seen": "2026-12-31T21:09:18.259959+00:00"
+  },
+  {
+   "id": "6afc3659e83c",
+   "title": "Ingénieur Avionique Senior (EASA B2) - Maintenance en Base",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-avionique-senior-easa-b2-maintenance-en-base-basel-452048",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-31T15:31:32+00:00",
+   "first_seen": "2026-12-31T21:09:18.259959+00:00"
+  },
+  {
    "id": "590933ece409",
    "title": "Data Center IT Technician",
    "company": "Nebius",
@@ -379,24 +415,6 @@
    ],
    "posted": "2026-12-30T08:20:07+00:00",
    "first_seen": "2026-12-30T12:28:16.438346+00:00"
-  },
-  {
-   "id": "81c0dc800fb7",
-   "title": "Créez votre emploi chez sanu : chef·fe de projet senior (50 à 80 %)",
-   "company": "sanu future learning ag",
-   "location": "Biel/Bienne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.ch/jobs/companies/sanu-future-learning-ag/creez-votre-emploi-chez-sanu-cheffe-de-projet-senior-50-a-80-biel-bienne-388856",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-30T12:32:24+00:00",
-   "first_seen": "2026-12-24T20:25:14.179744+00:00"
   },
   {
    "id": "49d1b06d3112",
@@ -559,24 +577,6 @@
    ],
    "posted": "2026-12-25T00:31:35+00:00",
    "first_seen": "2026-12-25T04:05:23.995438+00:00"
-  },
-  {
-   "id": "865fb792dc84",
-   "title": "Design Mechanical Engineer",
-   "company": "Eh Energy",
-   "location": "Nyon",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/design-mechanical-engineer-nyon-319411",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-24T15:40:16+00:00",
-   "first_seen": "2026-12-24T20:25:14.179744+00:00"
   }
  ],
  "expired": {
@@ -1154,6 +1154,8 @@
   "64e010781ec4": "2026-12-31T12:49:46.831676+00:00",
   "c6a44dcea5d5": "2026-12-31T12:49:46.831676+00:00",
   "2ac6e5b13de4": "2026-12-31T12:49:46.831676+00:00",
-  "d3dbd4d8ea01": "2026-12-31T12:49:46.831676+00:00"
+  "d3dbd4d8ea01": "2026-12-31T12:49:46.831676+00:00",
+  "81c0dc800fb7": "2026-12-31T21:09:18.259959+00:00",
+  "865fb792dc84": "2026-12-31T21:09:18.259959+00:00"
  }
 }
