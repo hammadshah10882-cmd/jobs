@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:09:18.259959+00:00",
+ "updated": "2027-01-01T04:52:58.438483+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -47,6 +47,25 @@
   "Welding & Fabrication"
  ],
  "jobs": [
+  {
+   "id": "154474a37381",
+   "title": "Data Center Technician (all genders)",
+   "company": "Contabo",
+   "location": "Lauterbourg",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.fr/jobs/companies/contabo/data-center-technician-all-genders-lauterbourg-98886",
+   "source": "Arbeitnow",
+   "score": 80,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2026-12-31T21:32:37+00:00",
+   "first_seen": "2027-01-01T04:52:58.438483+00:00"
+  },
   {
    "id": "aa1ed96e6d5e",
    "title": "Senior Mechanical Engineer",
@@ -217,24 +236,6 @@
    ],
    "posted": "2026-12-25T15:55:33+00:00",
    "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "ce5e48634eb9",
-   "title": "Senior AV Technician - Iconic client site (central London)",
-   "company": "Kinly",
-   "location": "London, England, United Kingdom",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/kinly/senior-av-technician-iconic-client-site-central-london-74256",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-24T21:31:41+00:00",
-   "first_seen": "2026-12-25T04:05:23.995438+00:00"
   },
   {
    "id": "3116598cc031",
@@ -541,42 +542,6 @@
    ],
    "posted": "2026-12-25T09:40:15+00:00",
    "first_seen": "2026-12-25T11:54:09.006866+00:00"
-  },
-  {
-   "id": "225d33dd056b",
-   "title": "Principal Mechanical Engineer I",
-   "company": "CesiumAstro",
-   "location": "Cambridge, United Kingdom",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/principal-mechanical-engineer-i-cambridge-united-kingdom-413457",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-25T03:07:32+00:00",
-   "first_seen": "2026-12-25T04:05:23.995438+00:00"
-  },
-  {
-   "id": "103df56bbbe5",
-   "title": "Senior Business Developer - Ports & Logistics",
-   "company": "All Your BI",
-   "location": "Rotterdam, Zuid-Holland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/senior-business-developer-ports-logistics-rotterdam-379586",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-25T00:31:35+00:00",
-   "first_seen": "2026-12-25T04:05:23.995438+00:00"
   }
  ],
  "expired": {
@@ -1156,6 +1121,9 @@
   "2ac6e5b13de4": "2026-12-31T12:49:46.831676+00:00",
   "d3dbd4d8ea01": "2026-12-31T12:49:46.831676+00:00",
   "81c0dc800fb7": "2026-12-31T21:09:18.259959+00:00",
-  "865fb792dc84": "2026-12-31T21:09:18.259959+00:00"
+  "865fb792dc84": "2026-12-31T21:09:18.259959+00:00",
+  "ce5e48634eb9": "2027-01-01T04:52:58.438483+00:00",
+  "225d33dd056b": "2027-01-01T04:52:58.438483+00:00",
+  "103df56bbbe5": "2027-01-01T04:52:58.438483+00:00"
  }
 }
