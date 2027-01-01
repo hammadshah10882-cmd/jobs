@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:52:58.438483+00:00",
+ "updated": "2027-01-01T13:20:44.216421+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -122,25 +122,6 @@
    ],
    "posted": "2026-12-27T21:40:20+00:00",
    "first_seen": "2026-12-27T23:24:49.328792+00:00"
-  },
-  {
-   "id": "df245cef768f",
-   "title": "Robotics Operator - Working Student (20hrs / week)",
-   "company": "Sensmore",
-   "location": "Berlin Office",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
-   "source": "Arbeitnow",
-   "score": 72,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-25T06:40:13+00:00",
-   "first_seen": "2026-12-25T11:54:09.006866+00:00"
   },
   {
    "id": "2b5d764c552b",
@@ -310,6 +291,42 @@
    "first_seen": "2026-12-31T21:09:18.259959+00:00"
   },
   {
+   "id": "a2a3bbd71797",
+   "title": "Warehouse Supervisor - Randall Road",
+   "company": "Deliveroo",
+   "location": "London - Randall Road (Hop)",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/warehouse-supervisor-randall-road-london-353103",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2027-01-01T12:40:11+00:00",
+   "first_seen": "2027-01-01T13:20:44.216421+00:00"
+  },
+  {
+   "id": "256babd654c4",
+   "title": "Warehouse Associate (PT)",
+   "company": "Deliveroo",
+   "location": "Brighton - St Josephs Business Park (Hop)",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Warehouse & Logistics",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/warehouse-associate-pt-brighton-159332",
+   "source": "Arbeitnow",
+   "score": 40,
+   "sponsor": false,
+   "reasons": [
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2027-01-01T12:40:11+00:00",
+   "first_seen": "2027-01-01T13:20:44.216421+00:00"
+  },
+  {
    "id": "590933ece409",
    "title": "Data Center IT Technician",
    "company": "Nebius",
@@ -379,24 +396,6 @@
     "Rehaish ya safar ka zikr"
    ],
    "posted": "2026-12-25T12:40:25+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "6e98498cd225",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
-   "source": "Arbeitnow",
-   "score": 35,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr"
-   ],
-   "posted": "2026-12-25T12:40:24+00:00",
    "first_seen": "2026-12-25T20:21:23.671086+00:00"
   },
   {
@@ -526,22 +525,22 @@
    "first_seen": "2026-12-26T04:03:22.881192+00:00"
   },
   {
-   "id": "71289f62652e",
-   "title": "Mechanical Engineering Director (f/m/d)",
-   "company": "Focused",
-   "location": "Darmstadt, DE",
+   "id": "6e98498cd225",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
    "country": "Germany",
    "region": "Europe",
    "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/focused/mechanical-engineering-director-darmstadt-289004",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
    "source": "Arbeitnow",
-   "score": 32,
+   "score": 30,
    "sponsor": false,
    "reasons": [
-    "Nayi (3 din)"
+    "Rehaish ya safar ka zikr"
    ],
-   "posted": "2026-12-25T09:40:15+00:00",
-   "first_seen": "2026-12-25T11:54:09.006866+00:00"
+   "posted": "2026-12-25T12:40:24+00:00",
+   "first_seen": "2026-12-25T20:21:23.671086+00:00"
   }
  ],
  "expired": {
@@ -1124,6 +1123,8 @@
   "865fb792dc84": "2026-12-31T21:09:18.259959+00:00",
   "ce5e48634eb9": "2027-01-01T04:52:58.438483+00:00",
   "225d33dd056b": "2027-01-01T04:52:58.438483+00:00",
-  "103df56bbbe5": "2027-01-01T04:52:58.438483+00:00"
+  "103df56bbbe5": "2027-01-01T04:52:58.438483+00:00",
+  "df245cef768f": "2027-01-01T13:20:44.216421+00:00",
+  "71289f62652e": "2027-01-01T13:20:44.216421+00:00"
  }
 }
