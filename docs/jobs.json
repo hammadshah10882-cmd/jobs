@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:20:44.216421+00:00",
+ "updated": "2027-01-01T21:31:54.366998+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -67,25 +67,6 @@
    "first_seen": "2027-01-01T04:52:58.438483+00:00"
   },
   {
-   "id": "aa1ed96e6d5e",
-   "title": "Senior Mechanical Engineer",
-   "company": "Optics11",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-mechanical-engineer-amsterdam-256640",
-   "source": "Arbeitnow",
-   "score": 72,
-   "sponsor": true,
-   "reasons": [
-    "Sponsorship/relocation likha hai",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-29T15:51:48+00:00",
-   "first_seen": "2026-12-29T21:40:28.576910+00:00"
-  },
-  {
    "id": "093885ecd39e",
    "title": "CNC Turner / Tourneur CNC",
    "company": "The Exploration Company",
@@ -122,6 +103,24 @@
    ],
    "posted": "2026-12-27T21:40:20+00:00",
    "first_seen": "2026-12-27T23:24:49.328792+00:00"
+  },
+  {
+   "id": "aa1ed96e6d5e",
+   "title": "Senior Mechanical Engineer",
+   "company": "Optics11",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-mechanical-engineer-amsterdam-256640",
+   "source": "Arbeitnow",
+   "score": 65,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai"
+   ],
+   "posted": "2026-12-29T15:51:48+00:00",
+   "first_seen": "2026-12-29T21:40:28.576910+00:00"
   },
   {
    "id": "2b5d764c552b",
@@ -200,25 +199,6 @@
    "first_seen": "2026-12-26T11:24:01.914282+00:00"
   },
   {
-   "id": "923d20e5bbc9",
-   "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
-   "company": "Nebius",
-   "location": "London",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Factory & Production",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-25T15:55:33+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
    "id": "3116598cc031",
    "title": "Chef de projet Copier",
    "company": "Icam",
@@ -253,42 +233,6 @@
    ],
    "posted": "2026-12-30T18:40:14+00:00",
    "first_seen": "2026-12-30T20:59:21.264178+00:00"
-  },
-  {
-   "id": "074edaacff4e",
-   "title": "Ingénieur Aéronautique (EASA B1) - Maintenance en Base",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-aeronautique-easa-b1-maintenance-en-base-basel-491491",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-31T15:31:32+00:00",
-   "first_seen": "2026-12-31T21:09:18.259959+00:00"
-  },
-  {
-   "id": "6afc3659e83c",
-   "title": "Ingénieur Avionique Senior (EASA B2) - Maintenance en Base",
-   "company": "OnTarget Communications",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-avionique-senior-easa-b2-maintenance-en-base-basel-452048",
-   "source": "Arbeitnow",
-   "score": 40,
-   "sponsor": false,
-   "reasons": [
-    "Bilkul nayi (24 ghante)"
-   ],
-   "posted": "2026-12-31T15:31:32+00:00",
-   "first_seen": "2026-12-31T21:09:18.259959+00:00"
   },
   {
    "id": "a2a3bbd71797",
@@ -327,76 +271,40 @@
    "first_seen": "2027-01-01T13:20:44.216421+00:00"
   },
   {
-   "id": "590933ece409",
-   "title": "Data Center IT Technician",
-   "company": "Nebius",
-   "location": "Béthune, Pas-de-Calais",
+   "id": "074edaacff4e",
+   "title": "Ingénieur Aéronautique (EASA B1) - Maintenance en Base",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
    "country": "Germany",
    "region": "Europe",
    "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/nebius/data-center-it-technician-bethune-pas-de-calais-72397",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-aeronautique-easa-b1-maintenance-en-base-basel-491491",
    "source": "Arbeitnow",
-   "score": 35,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Rehaish ya safar ka zikr"
+    "Nayi (3 din)"
    ],
-   "posted": "2026-12-25T15:55:34+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+   "posted": "2026-12-31T15:31:32+00:00",
+   "first_seen": "2026-12-31T21:09:18.259959+00:00"
   },
   {
-   "id": "7012608b496c",
-   "title": "Data Center Warehouse Specialist",
-   "company": "Nebius",
-   "location": "Amsterdam",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Warehouse & Logistics",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/data-center-warehouse-specialist-amsterdam-220778",
-   "source": "Arbeitnow",
-   "score": 35,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr"
-   ],
-   "posted": "2026-12-25T15:55:33+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "3828416ecae4",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
+   "id": "6afc3659e83c",
+   "title": "Ingénieur Avionique Senior (EASA B2) - Maintenance en Base",
+   "company": "OnTarget Communications",
+   "location": "Basel, Basel-Stadt, Switzerland",
    "country": "Germany",
    "region": "Europe",
    "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
+   "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-avionique-senior-easa-b2-maintenance-en-base-basel-452048",
    "source": "Arbeitnow",
-   "score": 35,
+   "score": 32,
    "sponsor": false,
    "reasons": [
-    "Rehaish ya safar ka zikr"
+    "Nayi (3 din)"
    ],
-   "posted": "2026-12-25T12:40:25+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
-  },
-  {
-   "id": "835d49d70d0c",
-   "title": "Drone System Reliability Technician and Pilot",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Orly",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/drone-system-reliability-technician-and-pilot-orly-388817",
-   "source": "Arbeitnow",
-   "score": 35,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr"
-   ],
-   "posted": "2026-12-25T12:40:25+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
+   "posted": "2026-12-31T15:31:32+00:00",
+   "first_seen": "2026-12-31T21:09:18.259959+00:00"
   },
   {
    "id": "0cd18d18ac81",
@@ -523,24 +431,6 @@
    ],
    "posted": "2026-12-26T00:31:38+00:00",
    "first_seen": "2026-12-26T04:03:22.881192+00:00"
-  },
-  {
-   "id": "6e98498cd225",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
-   "source": "Arbeitnow",
-   "score": 30,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr"
-   ],
-   "posted": "2026-12-25T12:40:24+00:00",
-   "first_seen": "2026-12-25T20:21:23.671086+00:00"
   }
  ],
  "expired": {
@@ -1125,6 +1015,12 @@
   "225d33dd056b": "2027-01-01T04:52:58.438483+00:00",
   "103df56bbbe5": "2027-01-01T04:52:58.438483+00:00",
   "df245cef768f": "2027-01-01T13:20:44.216421+00:00",
-  "71289f62652e": "2027-01-01T13:20:44.216421+00:00"
+  "71289f62652e": "2027-01-01T13:20:44.216421+00:00",
+  "923d20e5bbc9": "2027-01-01T21:31:54.366998+00:00",
+  "590933ece409": "2027-01-01T21:31:54.366998+00:00",
+  "7012608b496c": "2027-01-01T21:31:54.366998+00:00",
+  "3828416ecae4": "2027-01-01T21:31:54.366998+00:00",
+  "835d49d70d0c": "2027-01-01T21:31:54.366998+00:00",
+  "6e98498cd225": "2027-01-01T21:31:54.366998+00:00"
  }
 }
