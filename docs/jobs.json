@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:23:27.530374+00:00",
+ "updated": "2027-01-02T11:53:29.578601+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -218,25 +218,6 @@
    ],
    "posted": "2026-12-27T18:40:13+00:00",
    "first_seen": "2026-12-27T23:24:49.328792+00:00"
-  },
-  {
-   "id": "945c935f3c96",
-   "title": "Mechanical Systems Engineer - Landing Gear (all genders)",
-   "company": "væridion",
-   "location": "Munich HQ",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Electrical & Mechanical",
-   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/mechanical-systems-engineer-landing-gear-all-genders-munich-409957",
-   "source": "Arbeitnow",
-   "score": 42,
-   "sponsor": false,
-   "reasons": [
-    "Rehaish ya safar ka zikr",
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-26T03:40:15+00:00",
-   "first_seen": "2026-12-26T11:24:01.914282+00:00"
   },
   {
    "id": "3116598cc031",
@@ -1044,6 +1025,7 @@
   "3828416ecae4": "2027-01-01T21:31:54.366998+00:00",
   "835d49d70d0c": "2027-01-01T21:31:54.366998+00:00",
   "6e98498cd225": "2027-01-01T21:31:54.366998+00:00",
-  "ba43ccf16616": "2027-01-02T04:23:27.530374+00:00"
+  "ba43ccf16616": "2027-01-02T04:23:27.530374+00:00",
+  "945c935f3c96": "2027-01-02T11:53:29.578601+00:00"
  }
 }
