@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:31:54.366998+00:00",
+ "updated": "2027-01-02T04:23:27.530374+00:00",
  "max_age_days": 7,
  "countries": [
   "Austria",
@@ -48,6 +48,46 @@
  ],
  "jobs": [
   {
+   "id": "a36582a0c093",
+   "title": "Mechanical engineering / Composite Structures internship (m/f/d)",
+   "company": "Stealthrocketrystartup",
+   "location": "Germany",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineering-composite-structures-internship-germany-447891",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2027-01-02T00:40:18+00:00",
+   "first_seen": "2027-01-02T04:23:27.530374+00:00"
+  },
+  {
+   "id": "fb1815dacb0c",
+   "title": "Internship- Mechanical Design & Integration",
+   "company": "Fiducial",
+   "location": "Delft",
+   "country": "Germany",
+   "region": "Europe",
+   "field": "Electrical & Mechanical",
+   "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-mechanical-design-integration-delft-360351",
+   "source": "Arbeitnow",
+   "score": 90,
+   "sponsor": true,
+   "reasons": [
+    "Sponsorship/relocation likha hai",
+    "Rehaish ya safar ka zikr",
+    "Bilkul nayi (24 ghante)"
+   ],
+   "posted": "2027-01-01T21:40:17+00:00",
+   "first_seen": "2027-01-02T04:23:27.530374+00:00"
+  },
+  {
    "id": "154474a37381",
    "title": "Data Center Technician (all genders)",
    "company": "Contabo",
@@ -57,11 +97,11 @@
    "field": "Electrical & Mechanical",
    "url": "https://www.arbeitnow.fr/jobs/companies/contabo/data-center-technician-all-genders-lauterbourg-98886",
    "source": "Arbeitnow",
-   "score": 80,
+   "score": 72,
    "sponsor": true,
    "reasons": [
     "Sponsorship/relocation likha hai",
-    "Bilkul nayi (24 ghante)"
+    "Nayi (3 din)"
    ],
    "posted": "2026-12-31T21:32:37+00:00",
    "first_seen": "2027-01-01T04:52:58.438483+00:00"
@@ -413,24 +453,6 @@
    ],
    "posted": "2026-12-29T09:31:31+00:00",
    "first_seen": "2026-12-29T13:14:16.597161+00:00"
-  },
-  {
-   "id": "ba43ccf16616",
-   "title": "Sondeur - Chef d'équipe F/H",
-   "company": "Groupe Fondasol",
-   "location": "Montbéliard, Bourgogne-Franche-Comté, France",
-   "country": "Germany",
-   "region": "Europe",
-   "field": "Hospitality & Kitchen",
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/sondeur-chef-dequipe-f-h-montbeliard-301921",
-   "source": "Arbeitnow",
-   "score": 32,
-   "sponsor": false,
-   "reasons": [
-    "Nayi (3 din)"
-   ],
-   "posted": "2026-12-26T00:31:38+00:00",
-   "first_seen": "2026-12-26T04:03:22.881192+00:00"
   }
  ],
  "expired": {
@@ -1021,6 +1043,7 @@
   "7012608b496c": "2027-01-01T21:31:54.366998+00:00",
   "3828416ecae4": "2027-01-01T21:31:54.366998+00:00",
   "835d49d70d0c": "2027-01-01T21:31:54.366998+00:00",
-  "6e98498cd225": "2027-01-01T21:31:54.366998+00:00"
+  "6e98498cd225": "2027-01-01T21:31:54.366998+00:00",
+  "ba43ccf16616": "2027-01-02T04:23:27.530374+00:00"
  }
 }
